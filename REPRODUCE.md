@@ -8,9 +8,7 @@ Run from the root of a checkout or the original archive, using the manifest supp
 
 ## 1. 文件一致性 / Integrity and recorded evidence
 
-```sh
-python3 -B tools/verify.py
-```
+`python3 -B tools/verify.py`
 
 Python 3.11 及以上，限标准库。按 [SHA256SUMS.txt](SHA256SUMS.txt) 校验文件，核对 Lean 源文件集合摘要、声明位置、公理清单、记录中的模块覆盖和公式索引。此命令解析已有记录，不执行 Lean。
 
@@ -21,7 +19,8 @@ Python 3.11+; no third-party modules. This checks hashes, declaration locations,
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install \
+python -m pip \
+  install \
   -r requirements.txt
 python -B \
   tools/reproduce.py
@@ -36,9 +35,7 @@ The reference interpreter is CPython 3.13.7. Do not use optimized Python: assert
 - [boundaries.py](tools/boundaries.py) — S6，探针对易条件与一阶规范的反例。Counterexamples for one-sided invariance and a change of gauge.
 - [overview.py](tools/overview.py) — 解析图形。单独运行下列命令生成[交换链能标图](figures/ring-scales.pdf)、[三联图](figures/overview.pdf)及其分图。Run this command for the finite-size scaling plot, the three-panel figure and the individual panels.
 
-```sh
-python -B tools/overview.py
-```
+`python -B tools/overview.py`
 
 离线图版：[下载首版资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
 
@@ -46,9 +43,7 @@ For interactive plots, extract the archive and open `exhibit/index.html` locally
 
 ## 3. 论文 / Manuscript
 
-```sh
-bash tools/build_paper.sh
-```
+`bash tools/build_paper.sh`
 
 需要 Bash、pdfLaTeX、BibTeX、REVTeX 4.2、AMS 数学宏包及常规 TeX Live 组件。分别执行 LaTeX、BibTeX 及两轮交叉引用更新。输出为 `work/paper/main.pdf` 和 `work/paper/supplement.pdf`。编译使用已归档的 `paper/chain.pdf`。
 
@@ -62,11 +57,7 @@ Use a fresh copy of the repository, Git, Python 3.11+ and the specified Lean too
 
 **在线取得依赖 / Public dependency retrieval**
 
-```sh
-python3 -B \
-  tools/audit_lean.py \
-  --fetch
-```
+`python3 -B tools/audit_lean.py --fetch`
 
 该选项在 `work/lean-replay/` 调用 `lake exe cache get` 获取公开依赖和缓存，依赖网络及相应缓存可用性。不运行 `lake update`。
 
@@ -78,10 +69,7 @@ This option requires network access to the public dependencies and compatible Ma
 
 Preload the exact Git checkouts and dependency caches in `work/lean-replay/.lake/packages/`. Preserve the Git metadata for revision checks. Do not copy the project build directory.
 
-```sh
-python3 -B \
-  tools/audit_lean.py
-```
+`python3 -B tools/audit_lean.py`
 
 该方式已在预载依赖副本上执行。脚本要求空项目构建目录，依次执行 `lake --no-cache build Checks`、`lake env lean -DwarningAsError=true Audit.lean` 和 `lake env leanchecker --verbose`（附全部模块列表）。输出位于 `work/lean-replay/`。复跑请另用新副本。
 
