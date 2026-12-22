@@ -1,0 +1,4 @@
+* -text
+*.pdf binary
+*.png binary
+*.lean linguist-language=Lean

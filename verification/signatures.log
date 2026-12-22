@@ -1,0 +1,2097 @@
+'LowWindow.backwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowWindow.zero_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowWindow.full_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowWindow.reduced_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowWindow.exact_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.metric_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Transport.step' depends on axioms: [propext]
+'Transport.radius_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scales.weighted_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scales.increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scales.fixed_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scales.right_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scales.finite_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scales.common_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Filters.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Filters.refilter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Filters.left_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Filters.two_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Energy.sharp_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.plus_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.minus_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.delta2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.cutoff_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.bound_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.bound_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.bound_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.spectral_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.single_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.compose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.all_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reduction.operational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reset.parity_sign' depends on axioms: [propext, Quot.sound]
+'Reset.extend_isometry' does not depend on any axioms
+'Reset.orthogonal_strings' does not depend on any axioms
+'Reset.split_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reset.copied_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reset.combined_boltzmann' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Bi.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Bi.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Bi.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Bi.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Bi.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Bi.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Bi.apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Near.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Near.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Near.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Near.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Near.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Weight.one_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Weight.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.bi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Exhausts.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.EntryLimit.bi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.EntryLimit.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.EntryLimit.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.geom_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.poly_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.pack_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.inverse_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.budget_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.RootBudget.0.ROne.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.RootBudget.0.ROne.inv_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.tail_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.sum_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.root_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.growth_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.BallLayers.0.ROne.ball_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.ball_bi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.pack_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BallData.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BallData.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BallData.row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Reference.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Reference.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Reference.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.of_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Col.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Packed.act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.InverseData.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BasisData.coeff_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BasisData.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BasisData.coeff_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BasisData.zero_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.gather_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.SiteFrame.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.SiteFrame.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.SiteFrame.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.SiteFrame.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Shells.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Shells.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.absorb_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.BallPropagation.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.hs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.htc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.scale_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.scale_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.threshold_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.need₁' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.need₂' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.narrower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.small_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.ref_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.error_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.error_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.error_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.InverseData.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.double_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.row_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Schedule.0.ROne.Schedule.initial_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.exists_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.radius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.u_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.u_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.u_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.r_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.Schedule.0.ROne.Schedule.pay_s' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.pay_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.MovingTail.0.ROne.Schedule.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.Valid.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.Valid.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.weight_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.total_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Schedule.exp_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.product_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.test_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Steps.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Steps.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Steps.unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Steps.compare_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Steps.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.LayerState.tail_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.LayerState.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.LayerState.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.LayerState.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Rule.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Joint.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Joint.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Joint.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Joint.nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Joint.idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Joint.unitBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Restricted.prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Restricted.qLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Restricted.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.scalar_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.InverseData.weighted_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.wide_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.cutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.Uniform.small_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ROne.conditional_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Chain.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Chain.target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Chain.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Chain.rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Short.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Short.recenter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Short.identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Short.localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.together_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Together.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Together.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Together.dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Together.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Together.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cell_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weight_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weight_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weight_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.row_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weight_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.detailed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.same_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.metric_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.fiber_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.full_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Diag.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Diag.good_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Diag.good_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.W_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.W_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.W_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.W_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.raise_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.raise_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.diagonal_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.raise_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.diag_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.outside_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.contact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.first_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.perturb_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.W_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.sum_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.all_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.defect_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.trunc_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cutting_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.trunc_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.trunc_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.trunc_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.gen_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.updated_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.exact_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.evolve_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.unit_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.flow_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.exp_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.evolve_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.vary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.second_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.actual_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.volume_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.sum_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.band_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.band_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.band_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.norm_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bound_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bound_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bracket_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bracket_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bracket_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.moving_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.outgoing_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.undo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.compare_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.change_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.change_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.norm_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.skew_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.annular_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Net.exp_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.q_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.selector_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.diag_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.W_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.number_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.part_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.good_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.raise_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.gen_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cap_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shell_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ball_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.contact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.double_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.small_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.updated_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.inlet_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ticket_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pay_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cut_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cut_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cut_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.variation_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mixer_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mixer_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.source_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.turns_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.local_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.approx_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.site_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.approx_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.turns_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.approx_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.approx_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.decay_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.sum_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spend_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shell_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.collect_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.outlet_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.far_inlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.fee_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.fee_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pay_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pay_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pay_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.common_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.common_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mass_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.balance_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.metric_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.diag_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.root_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.root_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ratio_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.add_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.weighted_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.comm_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.root_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.charge_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.lift_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.lift_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.step_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.scale_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.fourth_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pay_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.transport_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.transport_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.evaluated_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.atVector_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.atVector_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.probe_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.metric_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.free_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.hilbert_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Resolution.constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Resolution.unital' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Resolution.self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Resolution.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Resolution.single_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.complementary_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Resolution.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.physical_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.uniform_S7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.gather_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.gather_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.gather_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spectral_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spectral_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.root_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.transport_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.record_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.recorded_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.chain_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.chain_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.chain_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.entry_from_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.half_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.squeeze_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rotation_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.scale_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rotated_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.stop_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.constraint_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.stop_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.unit_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.stop_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.stopping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.stretch_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.stretch_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.interaction_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.interaction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.path_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.FlowWitness.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.uniform_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.form_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.form_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shifted_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shifted_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shifted_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.vanish_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.saturate_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.max_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shifted_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mismatch_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.inner_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.dual_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.sum_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.detector_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.detector_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.detector_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.detector_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cost_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.detector_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.half_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.signed_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bi_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.load_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.square_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.swapped_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.main_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.split_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rough_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.vector_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bare_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.sharp_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.resolve_vec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.proj_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.proj_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.proj_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spectral_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spectral_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.entry_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.down_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.below_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.charge_by_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rough_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.slice_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.slice_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.slice_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.slice_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.slice_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.support_sum_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.band_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bin_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.slice_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rough_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rough_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.RowTail.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.RowTail.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.sector_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spin_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spin_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.signed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.point_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.signed_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.sum_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.gradeFee_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.signed_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.signed_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.changed_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bare_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.signed_eq_graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spectral_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mismatch_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.local_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.loss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.local_detector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filter_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filter_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.block_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mismatch_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filter_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.cut_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mixed_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.driveFee_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.drive_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.drive_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.drive_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.drive_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ref_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mid_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mid_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.prop_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.initial_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.y_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.diff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.power_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.wide_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.label_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.error_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.site_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bare_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.origin_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.err_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.source_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filtered_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.lossFee_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.band_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.range_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.small_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.combine_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.combine_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.decrease_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.three_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.flowPrice_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.flow_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.detector_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.path_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.dress_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.free_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.low_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.radius_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.both_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.comparison_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.combine_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.comparison_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.coord_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.coord_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.coord_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.coord_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.line_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.line_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Ground.le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Ground.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.at_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spectral_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.unitary_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.Ground.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rotate_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.finite_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.centered_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.outside_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.window_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.no_pollution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pull_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pull_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pull_incl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pull_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pull_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.padded_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.padded_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.padded_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.padded_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.same_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.window_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.compression_function' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.real_of_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.calc_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.calc_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.calc_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.calc_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.calc_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.compression_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.mode_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shift_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.transfer_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.transition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rotated_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rotate_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ground_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.retain_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.good_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.retain_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.good_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shifted_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shift_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.compression_rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.spectral_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.physical_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.total_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.zero_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.free_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.free_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.zero_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.stable_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.invariant_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.invariant_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.preserve_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.inRegion_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.inRegion_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.local_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.bare_kills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.referenceH_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.referenceH_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.referenceH_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.referenceH_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filter_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filter_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.reaches_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.univ_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.refPath_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.build_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.extent_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.anchorFee_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.anchor_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.anchor_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.anchor_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.anchor_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.contact_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.shells_by_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filter_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.filter_shift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ballPath_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ballPath_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.ball_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.pair_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.rows_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.row_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.frame_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.row_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RTwo.from_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ROne.Restricted.reference.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {A : Type u_4}
+  [NormedRing A] [Fintype I] [DecidableEq J] [StarRing A] {Q : J → A} {G : ROne.Geometry I A} {C : I → A}
+  {center : I → J} {siteLoc : J → ℕ → Subring A} {m : ℝ} {p : ROne.Joint K Q} {c L : ℝ}
+  (b : ROne.Restricted G C center p c L) (f : ROne.SiteFrame G C center Q siteLoc m) : ROne.Reference G C center c L
+ROne.Reference.normalize.{u_1, u_2, u_3} {I : Type u_1} {A : Type u_2} {J : Type u_3} [Fintype I] [NormedRing A]
+  {G : ROne.Geometry I A} {d : ℕ} {V c s L : ℝ} [DecidableEq J] [StarRing A] {C : I → A} {center : I → J}
+  (p : ROne.Reference G C center c L) [DecidableEq I] [CompleteSpace A] (hg : ROne.Exhausts G) (bare : ROne.Bare G C)
+  (g : ROne.Growth G V d) (hs : 0 ≤ s) (hsc : s < c) (hl : 0 ≤ L) (hq : V * L * ROne.budget d (c - s) ≤ 1 / 2) :
+  ∃ T,
+    ROne.InverseData G (ROne.rootWeight s hs) p.matrix T (V * L * ROne.budget d (c - s)) ∧ (1 + T).mulVec p.column = C
+ROne.inverse_exists.{u_1, u_2} {I : Type u_1} {A : Type u_2} [Fintype I] [NormedRing A] {G : ROne.Geometry I A}
+  {w : ROne.Weight} {M : Matrix I I A} {q : ℝ} [DecidableEq I] [CompleteSpace A] (hg : ROne.Exhausts G)
+  (h : ROne.Packed G w M q) (hq : q ≤ 1 / 2) : ∃ T, ROne.InverseData G w M T q
+ROne.double_filter.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {A : Type u_4} [Fintype I]
+  [DecidableEq I] [DecidableEq J] [Fintype K] [DecidableEq K] [NormedRing A] [StarRing A] [CompleteSpace A]
+  (u : ROne.Uniform) {l : ℝ} (hl : 0 < l) (hsmall : l < u.threshold) (G : ROne.Geometry I A) (hg : ROne.Exhausts G)
+  (growth : ROne.Growth G u.V u.d) (C : I → A) (center : I → J) (Q : J → A) (siteLoc : J → ℕ → Subring A)
+  (frame : ROne.SiteFrame G C center Q siteLoc u.m) (p : ROne.BasisData K A) (ν : I → ℝ) (χ : ℝ → ℝ)
+  (hν : ∀ (i : I), u.g ≤ ν i) (hf : ∀ (t : ℝ), 1 < t → χ t = 0)
+  (n : ROne.Reference G C center u.c (u.refCost l (u.scale * l))) (w : ROne.Reference G C center u.c (u.refCost l u.η))
+  (en : ROne.Shells G.loc ((p.band ν χ (u.scale * l)) C - n.column) 0 u.c (u.errCost l (u.scale * l)))
+  (ew : ROne.Shells G.loc ((p.band ν χ u.η) C - w.column) 0 u.c (u.errCost l u.η))
+  (prop : ROne.BallPropagation G.loc (p.band ν χ u.η) u.p u.c u.B) :
+  ∃ T₁ T₂,
+    ROne.InverseData G u.w₁ n.matrix T₁ (u.price l (u.scale * l) u.s) ∧
+      ROne.InverseData G u.w₂ w.matrix T₂ (u.price l u.η u.t) ∧
+        (1 + T₁).mulVec n.column = C ∧
+          (1 + T₂).mulVec w.column = C ∧
+            have Y := (1 + T₁).mulVec ((p.band ν χ (u.scale * l)) C);
+            have Z := (1 + T₂).mulVec ((p.band ν χ u.η) Y);
+            have r := (ROne.gather C center).mulVec Z;
+            ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k) ∧
+              ROne.Col G.loc u.w₂ (Z - C) (u.zCost * l ^ u.k) ∧
+                ROne.Col siteLoc u.w₂ (Q - r) (u.finalCost * l ^ u.k) ∧
+                  (∀ (j : J), Q j * (Q - r) j = (Q - r) j) ∧ ∀ (j : J), r j * p.cut (u.g - u.scale * l) = 0
+ROne.LayerState.seed.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] {loc : J → ℕ → Subring A}
+  {Q : J → A} (u : ROne.Uniform) {l : ℝ} {r : J → A} (h : ROne.Col loc u.w₂ (Q - r) (u.finalCost * l ^ u.k))
+  (hleft : ∀ (j : J), Q j * (Q - r) j = (Q - r) j) (hQ : ∀ (j : J), Q j * Q j = Q j) (hsmall : ∀ (j : J), ‖Q j‖ ≤ 1)
+  (hlocal : ∀ (j : J) (n : ℕ), Q j ∈ loc j n) :
+  ∃ x, x.row = r ∧ x.size ≤ u.finalCost * l ^ u.k ∧ ∀ (t : ℝ), x.tail t ≤ u.finalCost * l ^ u.k * Real.exp (-(u.t * √t))
+ROne.Schedule.exists_schedule {C rate : ℝ} (hc : 0 ≤ C) (a : ℕ) (ht : 0 < rate) : Nonempty (ROne.Schedule C a rate)
+ROne.Schedule.all_scales {C rate : ℝ} {a : ℕ} {z : ROne.Schedule C a rate} {ε : ℕ → ℝ} {T : ℕ → ℝ → ℝ}
+  (step : z.OneStep ε T) {K : ℝ} (hk : 0 ≤ K) (hδ : K * Real.exp z.b ≤ 1) (hs : ε 0 ≤ K)
+  (ht : ∀ (s : ℝ), 1 / 8 ≤ s → T 0 s ≤ K * Real.exp (-(rate * √(z.R * s)))) (n : ℕ) : z.Valid (K * Real.exp z.b) ε T n
+ROne.Schedule.weighted {C rate : ℝ} {a : ℕ} {z : ROne.Schedule C a rate} {δ : ℝ} {ε : ℕ → ℝ} {T : ℕ → ℝ → ℝ}
+  (step : z.OneStep ε T) (all : ∀ (n : ℕ), z.Valid δ ε T n) (j : ℕ) (c r : ℝ) (hr : 0 ≤ r) (hr' : r < 3 / 2) :
+  (Summable fun n => z.radius n ^ j * Real.exp (c * r ^ n) * ε n) ∧
+    ∑' (n : ℕ), z.radius n ^ j * Real.exp (c * r ^ n) * ε n ≤
+      δ * ∑' (n : ℕ), z.radius n ^ j * Real.exp (c * r ^ n) * Real.exp (-z.u n)
+ROne.Rule.iterate.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] [StarRing A]
+  {loc : J → ℕ → Subring A} {Q : J → A} {F : (J → A) → ℝ} {C rate N : ℝ} {a : ℕ} {z : ROne.Schedule C a rate}
+  {Good : ROne.LayerState loc Q → Prop} [NormOneClass A] (hN : 0 ≤ N) (rule : ROne.Rule z N loc Q F Good)
+  (x : ROne.LayerState loc Q) (hx : Good x) :
+  ∃ b, b.r 0 = x.row ∧ b.ε 0 = x.size ∧ ∀ (s : ℝ), b.T 0 s = x.tail (z.R * s)
+ROne.Steps.common.{u_1, u_2} {J : Type u_1} {A : Type u_2} [NormedRing A] [Fintype J] {C rate : ℝ} {a : ℕ}
+  {z : ROne.Schedule C a rate} [StarRing A] {Q : J → A} {F : (J → A) → ℝ} (b : ROne.Steps z Q F) [NormOneClass A]
+  [CompleteSpace A] [ContinuousStar A] (hF : ∀ (x : J → A), 0 ≤ F x) (hc : Continuous F) {K : ℝ} (hk : 0 ≤ K)
+  (hδ : K * Real.exp z.b ≤ 1) (hs : b.ε 0 ≤ K)
+  (ht : ∀ (s : ℝ), 1 / 8 ≤ s → b.T 0 s ≤ K * Real.exp (-(rate * √(z.R * s)))) :
+  ∃ W,
+    Filter.Tendsto (ROne.rotations b.D) Filter.atTop (nhds W) ∧
+      star W * W = 1 ∧
+        W * star W = 1 ∧
+          (∀ (X : A),
+              F (ROne.test Q (W * X)) ≤
+                (1 + z.total * Real.exp z.total * (K * Real.exp z.b)) * F (ROne.test (b.r 0) X)) ∧
+            ∀ (X : A),
+              (∀ (j : J), b.r 0 j * X = 0) → ∀ (js : List J), (1 - (List.map (fun j => 1 - Q j) js).prod) * (W * X) = 0
+ROne.wide_linear.{u_1, u_2, u_3} {I : Type u_1} {A : Type u_2} {H : Type u_3} [Fintype I] [DecidableEq I] [NormedRing A]
+  [NormedAddCommGroup H] {G : ROne.Geometry I A} {w : ROne.Weight} {T M : Matrix I I A} (u : ROne.Uniform) {l : ℝ}
+  (hl : 0 < l) (hb : l < u.threshold) (h : ROne.InverseData G w M T (u.price l u.η u.t)) (ev : A →+ H)
+  (eval : ∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) (ν : I → ℝ) {top : ℝ} (ht : 0 ≤ top) (lower : ∀ (i : I), u.g ≤ ν i)
+  (upper : ∀ (i : I), ν i ≤ top) (x : I → A) :
+  ∑ i, ν i * ‖ev ((1 + T).mulVec x i)‖ ^ 2 ≤ (1 + u.schurCost top * l) * ∑ j, ν j * ‖ev (x j)‖ ^ 2
+ROne.conditional_window.{u_1, u_2, u_3, u_4, u_5} {C₀ : ℝ} {a : ℕ} {I : Type u_1} {J : Type u_2} {K : Type u_3}
+  {K₀ : Type u_4} {A : Type u_5} [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J] [Fintype K] [DecidableEq K]
+  [NormedRing A] [StarRing A] [NormOneClass A] [CompleteSpace A] [ContinuousStar A] (u : ROne.Uniform)
+  (z : ROne.Schedule C₀ a u.t) (hk : 1 ≤ u.k) {l : ℝ} (hl : 0 < l) (hsmall : l < u.cutoff z) (G : ROne.Geometry I A)
+  (hg : ROne.Exhausts G) (growth : ROne.Growth G u.V u.d) (C : I → A) (center : I → J) (Q : J → A)
+  (siteLoc : J → ℕ → Subring A) (frame : ROne.SiteFrame G C center Q siteLoc u.m) (joint : ROne.Joint K₀ Q)
+  (p : ROne.BasisData K A) (ν : I → ℝ) (χ : ℝ → ℝ) (hν : ∀ (i : I), u.g ≤ ν i) (hf : ∀ (t : ℝ), 1 < t → χ t = 0)
+  (n : ROne.Restricted G C center joint u.c (u.refCost l (u.scale * l)))
+  (w : ROne.Restricted G C center joint u.c (u.refCost l u.η))
+  (en : ROne.Shells G.loc ((p.band ν χ (u.scale * l)) C - n.R n.H) 0 u.c (u.errCost l (u.scale * l)))
+  (ew : ROne.Shells G.loc ((p.band ν χ u.η) C - w.R w.H) 0 u.c (u.errCost l u.η))
+  (prop : ROne.BallPropagation G.loc (p.band ν χ u.η) u.p u.c u.B) {N : ℝ} (hN : 0 ≤ N) (F : (J → A) → ℝ)
+  (hF : ∀ (v : J → A), 0 ≤ F v) (hc : Continuous F) (rule : ROne.Rule z N siteLoc Q F fun x => True) (V : A)
+  (hv : star V * V = 1) (hv' : V * star V = 1) :
+  ∃ r U,
+    ROne.Col siteLoc u.w₂ (Q - r) (u.finalCost * l ^ u.k) ∧
+      (∀ (j : J), r j * p.cut (u.g - u.scale * l) = 0) ∧
+        (∃ Y Z,
+            r = (ROne.gather C center).mulVec Z ∧
+              ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k) ∧
+                ROne.Col G.loc u.w₂ (Z - C) (u.zCost * l ^ u.k) ∧
+                  (∀ (i : I), (p.band ν χ u.η) Y i * p.cut (u.g - u.scale * l) = 0) ∧
+                    ∀ (H : Type) [inst : NormedAddCommGroup H] (ev : A →+ H),
+                      (∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) →
+                        ∀ (top : ℝ),
+                          0 ≤ top →
+                            (∀ (i : I), ν i ≤ top) →
+                              ∑ i, ν i * ‖ev (Z i)‖ ^ 2 ≤
+                                (1 + u.schurCost top * l) * ∑ i, ν i * ‖ev ((p.band ν χ u.η) Y i)‖ ^ 2) ∧
+          star U * U = 1 ∧
+            U * star U = 1 ∧
+              (∀ (X : A),
+                  F (ROne.test Q (U * X)) ≤
+                    (1 + z.total * Real.exp z.total * (u.finalCost * l ^ u.k * Real.exp z.b)) *
+                      F (ROne.test r (V * X))) ∧
+                ∀ (js : List J),
+                  (1 - (List.map (fun j => 1 - Q j) js).prod) * U * (star V * p.cut (u.g - u.scale * l) * V) = 0
+RTwo.weight_local.{u_1, u_2} {J : Type u_1} {A : Type u_2} [NormedRing A] {G : ROne.Geometry J A} {R : ℕ} {h k : J → ℝ}
+  {i j : J} [Fintype J] (eq : ∀ (u : J), G.d i u ≤ 2 * R → h u = k u) : RTwo.weight G R h j i = RTwo.weight G R k j i
+RTwo.weight_isolated.{u_1, u_2} {J : Type u_1} {A : Type u_2} [NormedRing A] {G : ROne.Geometry J A} {R : ℕ} {h : J → ℝ}
+  {i j : J} [Fintype J] (hi : 0 < h i) (out : ∀ (j : J), G.d i j ≤ 2 * R → 0 < h j → 4 * G.d i j ≤ R)
+  (hj : G.d i j ≤ 2 * R) : (if 0 < h j then 1 else 0) * RTwo.weight G R h i i = RTwo.weight G R h j i
+RTwo.full_contract.{u_1, u_2, u_3, u_4} {J : Type u_1} {A : Type u_2} [NormedRing A] [Fintype J] {g : ℝ} {H : Type u_3}
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] {K : Type u_4} [Fintype K] (G : ROne.Geometry J A) (R : ℕ)
+  (e : K → J → ℝ) (v : K → J → H) (hg : 0 ≤ g) :
+  ∑ j, ∑ k, RTwo.metric g (e k j) * ‖RTwo.project G R (e k) (v k) j‖ ^ 2 ≤ ∑ j, ∑ k, RTwo.metric g (e k j) * ‖v k j‖ ^ 2
+RTwo.raise_left.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A] {Q : J → A} [Fintype J]
+  (p : ROne.Joint K Q) (e : K → J → ℝ) (G : ROne.Geometry J A) (R : ℕ)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (Z : J → A) (i j : J) (hi : Q i * Z i = Z i)
+  (comm : ∀ (t : J), R < 4 * G.d i t → Q t * Z i = Z i * Q t) (hj : j ∈ RTwo.region G R i) :
+  Q j * RTwo.raiseBlock p e G R Z i = RTwo.W p e G R j i * RTwo.core p G R Z i
+RTwo.first_order.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A] [Fintype J] {Q : J → A}
+  (p : ROne.Joint K Q) (e : K → J → ℝ) (G : ROne.Geometry J A) (R : ℕ) (Z : J → A) [StarRing A] [DecidableEq J]
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (qstar : ∀ (j : J), star (Q j) = Q j)
+  (hi : ∀ (i : J), Q i * Z i = Z i) (comm : ∀ (i t : J), R < 4 * G.d i t → Q t * Z i = Z i * Q t) (D : J → A) (j : J) :
+  Q j + RTwo.bracket (Q j) (RTwo.generator p e G R Z) =
+    RTwo.remainder p e G R Z D j + (RTwo.W p e G R + RTwo.perturb p e G R Z).mulVec (Q - D) j
+RTwo.exact_step.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [Fintype J] [NormedRing A]
+  {G : ROne.Geometry J A} {Q : J → A} (x : ROne.LayerState G.loc Q) (R : ℕ) [StarRing A] (p : ROne.Joint K Q)
+  (e : K → J → ℝ) [DecidableEq J] (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i))
+  (qstar : ∀ (j : J), star (Q j) = Q j) (sep : ∀ (i j : J), ∀ r < G.d i j, ∀ v ∈ G.loc i r, Q j * v = v * Q j) (U : A)
+  (hu : star U * U = 1) (hu' : U * star U = 1) :
+  ROne.test (Q - RTwo.updated x R p e U) U = (RTwo.lifted x R p e U).mulVec x.row
+RTwo.actual_move.{u_1, u_2, u_3} {A : Type u_1} [NormedRing A] [NormedAlgebra ℝ A] [CompleteSpace A] [StarRing A]
+  [CStarRing A] [Nontrivial A] [StarModule ℝ A] {J : Type u_2} {K : Type u_3} [Fintype J] [DecidableEq J]
+  {G : ROne.Geometry J A} {Q : J → A} (x : ROne.LayerState G.loc Q) (R : ℕ) (p : ROne.Joint K Q) (e : K → J → ℝ)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (qstar : ∀ (j : J), star (Q j) = Q j)
+  (sep : ∀ (i j : J), ∀ r < G.d i j, ∀ v ∈ G.loc i r, Q j * v = v * Q j) (y : ROne.LayerState G.loc Q)
+  (rep : RTwo.defects y = RTwo.updated x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))) :
+  ROne.Move (↑(Fintype.card J) * 2) x y (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))
+    (RTwo.lifted x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R))))
+RTwo.second_cost.{u_1} {A : Type u_1} [NormedRing A] [NormedAlgebra ℝ A] [CompleteSpace A] [StarRing A] [CStarRing A]
+  [Nontrivial A] [StarModule ℝ A] {B : A} (hb : star B = -B) (q : A) :
+  ‖RTwo.second (NormedSpace.exp B) q B‖ ≤ ‖RTwo.bracket (RTwo.bracket q B) B‖
+RTwo.bound_B.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [Fintype J] [NormedRing A]
+  {G : ROne.Geometry J A} {Q : J → A} {V : ℝ} {d : ℕ} (growth : ROne.Growth G V d) (x : ROne.LayerState G.loc Q) (R : ℕ)
+  (p : ROne.Joint K Q) (e : K → J → ℝ) [StarRing A] [DecidableEq J] [NormedStarGroup A] :
+  ROne.Bi (RTwo.perturb p e G R (RTwo.trunc x R)) (RTwo.volume V d (4 * R) * (RTwo.volume V d (2 * R) * (2 * x.size)))
+RTwo.path_bound.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] {G : ROne.Geometry J A} {V : ℝ}
+  {d : ℕ} [StarRing A] {b : J → A} [NormedAlgebra ℝ A] [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A]
+  {R : ℕ} {ε : ℝ} (sep : RTwo.Separated G) (growth : ROne.Growth G V d) (sk : ∀ (i : J), star (b i) = -b i)
+  (support : ∀ (i : J), b i ∈ G.loc i (2 * R)) (hb : ∀ (i : J), ‖b i‖ ≤ 2 * ε) (he : 0 ≤ ε) {j : J} {h : ℕ} {q : A}
+  (hq : q ∈ G.loc j h) (S : Finset J) (n : ℕ) (k : J) (dist : n = 0 ∨ h + 2 * R + 4 * R * (n - 1) < G.d j k) {t : ℝ}
+  (ht : 0 ≤ t) (ht' : t ≤ 1) :
+  ‖RTwo.bracket (RTwo.evolve (∑ i ∈ S, b i) t q) (b k)‖ ≤ 4 * ε * ‖q‖ * (4 * ε * RTwo.volume V d (4 * R)) ^ n
+RTwo.annular_error.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] {G : ROne.Geometry J A} {V : ℝ}
+  {d : ℕ} [StarRing A] {b : J → A} [NormedAlgebra ℝ A] [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A]
+  {R : ℕ} {ε : ℝ} (sep : RTwo.Separated G) (growth : ROne.Growth G V d) (sk : ∀ (i : J), star (b i) = -b i)
+  (support : ∀ (i : J), b i ∈ G.loc i (2 * R)) (hb : ∀ (i : J), ‖b i‖ ≤ 2 * ε) (he : 0 ≤ ε) {j : J} {h : ℕ} {q : A}
+  (hq : q ∈ G.loc j h) {S T : Finset J} {r n : ℕ} (inside : T ⊆ S) (outside : S ⊆ ROne.ball G j r)
+  (gap : ∀ k ∈ S, k ∉ T → h + 2 * R + 4 * R * n < G.d j k) :
+  ‖RTwo.evolve (∑ i ∈ S, b i) 1 q - RTwo.evolve (∑ i ∈ T, b i) 1 q‖ ≤
+    RTwo.volume V d r * (4 * ε * ‖q‖ * (4 * ε * RTwo.volume V d (4 * R)) ^ (n + 1))
+RTwo.gen_mem.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A] {G : ROne.Geometry J A}
+  {Q : J → A} {p : ROne.Joint K Q} {e : K → J → ℝ} (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) [Fintype J] [Fintype K] (x : ROne.LayerState G.loc Q)
+  (R : ℕ) [StarRing A] [NormedAlgebra ℝ A] (net : RTwo.Net G) (i : J) :
+  RTwo.genPiece p e G R (RTwo.trunc x R) i ∈ G.loc i (2 * R)
+RTwo.double_contact.{u_1, u_3} {J : Type u_1} {A : Type u_3} [NormedRing A] [Fintype J] {G : ROne.Geometry J A} {V : ℝ}
+  {d R : ℕ} {ε : ℝ} (sep : RTwo.Separated G) (growth : ROne.Growth G V d) (hr : 1 ≤ R) {b : J → A}
+  (support : ∀ (i : J), b i ∈ G.loc i (2 * R)) (hb : ∀ (i : J), ‖b i‖ ≤ 2 * ε) (he : 0 ≤ ε) {j : J} {q : A}
+  (hq : q ∈ G.loc j 0) (hn : ‖q‖ ≤ 1) :
+  RTwo.bracket (RTwo.bracket q (∑ i, b i)) (∑ i, b i) ∈ G.loc j (8 * R) ∧
+    ‖RTwo.bracket (RTwo.bracket q (∑ i, b i)) (∑ i, b i)‖ ≤ 16 * RTwo.cap V d R ^ 2 * ε ^ 2
+RTwo.updated_cost.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A] [Fintype J]
+  {G : ROne.Geometry J A} {Q : J → A} {p : ROne.Joint K Q} {e : K → J → ℝ} {V : ℝ} {d R : ℕ} [StarRing A]
+  [NormedAlgebra ℝ A] [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A] [Fintype K] (net : RTwo.Net G)
+  (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (growth : ROne.Growth G V d)
+  (x : ROne.LayerState G.loc Q) (hr : 1 ≤ R) (j : J) :
+  ‖RTwo.updated x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R))) j‖ ≤
+    19 * RTwo.cap V d R ^ 2 * (x.size ^ 2 + x.tail (↑R / 4))
+RTwo.cut_variation.{u_1, u_3} {J : Type u_1} {A : Type u_3} [NormedRing A] [Fintype J] {G : ROne.Geometry J A}
+  {Q : J → A} (x : ROne.LayerState G.loc Q) (R : ℕ) (S : Finset ℕ) {s : ℝ} (keep : ∀ n ∈ S, s ≤ ↑(RTwo.inlet R n))
+  (i : J) : ∑ n ∈ S, ‖RTwo.cutRow x R (n + 1) i - RTwo.cutRow x R n i‖ ≤ x.tail s
+RTwo.mixer_near.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A] [Fintype J]
+  {G : ROne.Geometry J A} {Q : J → A} (x : ROne.LayerState G.loc Q) (R : ℕ) [DecidableEq J] [StarRing A]
+  [NormedAlgebra ℝ A] [Fintype K] {p : ROne.Joint K Q} {e : K → J → ℝ} (net : RTwo.Net G) (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) : ROne.Near G (4 * R) (RTwo.mixer x R p e)
+RTwo.approx_full.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A] [Fintype J]
+  {G : ROne.Geometry J A} {Q : J → A} [StarRing A] (x : ROne.LayerState G.loc Q) (R : ℕ) [NormedAlgebra ℝ A]
+  [DecidableEq J] {p : ROne.Joint K Q} {e : K → J → ℝ} (net : RTwo.Net G) (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) [CompleteSpace A] [CStarRing A] [StarModule ℝ A]
+  (qstar : ∀ (j : J), star (Q j) = Q j) (hr : 1 ≤ R) :
+  ∃ n, RTwo.approxRow x R p e n = RTwo.updated x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))
+RTwo.approx_step.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A] [Fintype J]
+  {G : ROne.Geometry J A} {Q : J → A} [StarRing A] (x : ROne.LayerState G.loc Q) (R : ℕ) [NormedAlgebra ℝ A]
+  [DecidableEq J] {p : ROne.Joint K Q} {e : K → J → ℝ} (net : RTwo.Net G) (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) [CompleteSpace A] [CStarRing A] [Nontrivial A]
+  [StarModule ℝ A] [Fintype K] {V : ℝ} {d : ℕ} (growth : ROne.Growth G V d) (n : ℕ) (j : J) :
+  ‖RTwo.approxRow x R p e (n + 1) j - RTwo.approxRow x R p e n j‖ ≤
+    ‖RTwo.source x R p e (n + 1) j - RTwo.source x R p e n j‖ +
+      RTwo.volume V d (RTwo.centers R (n + 1)) *
+        (4 * x.size * ‖RTwo.source x R p e n j‖ * (4 * x.size * RTwo.volume V d (4 * R)) ^ (n + 3 + 1))
+RTwo.increments.{u_1, u_2, u_3} {R d : ℕ} {V u r : ℝ} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A]
+  [Fintype J] {G : ROne.Geometry J A} {Q : J → A} [StarRing A] [NormedAlgebra ℝ A] [DecidableEq J] [Fintype K]
+  [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A] {p : ROne.Joint K Q} {e : K → J → ℝ}
+  (net : RTwo.Net G) (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i))
+  (growth : ROne.Growth G V d) (x : ROne.LayerState G.loc Q) (hr : 1 ≤ R) (hu : 1 ≤ u) (small : x.size ≤ 1)
+  (ready : 4 * x.size * RTwo.volume V d (4 * R) ≤ Real.exp (-(u / 4))) (S : Finset ℕ) {s : ℝ}
+  (keep : ∀ n ∈ S, s ≤ ↑(RTwo.inlet R n)) (far : ∀ n ∈ S, r ≤ ↑(RTwo.outlet R (n + 1))) (j : J) :
+  ∑ n ∈ S, ‖RTwo.approxRow x R p e (n + 1) j - RTwo.approxRow x R p e n j‖ ≤
+    4 * RTwo.cap V d R ^ 2 * x.tail s +
+      128 * RTwo.cap V d R ^ 4 * x.size ^ 2 * RTwo.decayAt u r R * ROne.budget d (1 / 16)
+RTwo.assemble.{u_1, u_2} {J : Type u_1} {A : Type u_2} [NormedRing A] {Q : J → A} [Fintype J] (N : ℕ) (tag : ℕ → ℕ)
+  (inc : Monotone tag) (v : ℕ → J → A) {G : ROne.Geometry J A} (inside : ∀ (n : ℕ) (j : J), v n j ∈ G.loc j (tag n))
+  (left : ∀ (n : ℕ) (j : J), Q j * v n j = v n j) :
+  ∃ y,
+    RTwo.defects y = v N ∧
+      (∀ (b : ℝ), 0 ≤ b → (∀ (j : J), ‖v N j‖ + 2 * ∑ n ∈ Finset.range N, ‖v (n + 1) j - v n j‖ ≤ b) → y.size ≤ b) ∧
+        ∀ (r b : ℝ),
+          ↑(tag 0) < r →
+            0 ≤ b → (∀ (j : J), ∑ n ∈ Finset.range N with r ≤ ↑(tag (n + 1)), ‖v (n + 1) j - v n j‖ ≤ b) → y.tail r ≤ b
+RTwo.common_tails.{u_1, u_2, u_3} {R d a : ℕ} {V C u : ℝ} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A]
+  [Fintype J] {G : ROne.Geometry J A} {Q : J → A} [StarRing A] [NormedAlgebra ℝ A] [DecidableEq J] [Fintype K]
+  [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A] {p : ROne.Joint K Q} {e : K → J → ℝ}
+  (net : RTwo.Net G) (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i))
+  (growth : ROne.Growth G V d) (x : ROne.LayerState G.loc Q) (hr : 1 ≤ R) (hu : 1 ≤ u) (ha : 4 * d ≤ a)
+  (hc : RTwo.tailFee V d ≤ C) (hz : C * ↑R ^ a * x.size * Real.exp (u / 4) ≤ 1) (qstar : ∀ (j : J), star (Q j) = Q j) :
+  ∃ y,
+    RTwo.defects y = RTwo.updated x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R))) ∧
+      y.size ≤ C * ↑R ^ a * (x.size ^ 2 + x.tail (↑R / 4)) ∧
+        ∀ (r : ℝ), 120 * ↑R ≤ r → y.tail r ≤ C * r ^ a * (x.tail (r / 4) + x.size * Real.exp (-(u * r / (64 * ↑R))))
+RTwo.common_move.{u_1, u_2, u_3} {R d a : ℕ} {V C u : ℝ} {J : Type u_1} {K : Type u_2} {A : Type u_3} [NormedRing A]
+  [Fintype J] {G : ROne.Geometry J A} {Q : J → A} [StarRing A] [NormedAlgebra ℝ A] [DecidableEq J] [Fintype K]
+  [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A] {p : ROne.Joint K Q} {e : K → J → ℝ}
+  (net : RTwo.Net G) (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i))
+  (growth : ROne.Growth G V d) (x : ROne.LayerState G.loc Q) (hr : 1 ≤ R) (hu : 1 ≤ u) (ha : 4 * d ≤ a)
+  (hc : RTwo.tailFee V d ≤ C) (hz : C * ↑R ^ a * x.size * Real.exp (u / 4) ≤ 1) (qstar : ∀ (j : J), star (Q j) = Q j) :
+  ∃ y,
+    ROne.Move (↑(Fintype.card J) * 2) x y (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))
+        (RTwo.lifted x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))) ∧
+      y.size ≤ C * ↑R ^ a * (x.size ^ 2 + x.tail (↑R / 4)) ∧
+        ∀ (r : ℝ), 120 * ↑R ≤ r → y.tail r ≤ C * r ^ a * (x.tail (r / 4) + x.size * Real.exp (-(u * r / (64 * ↑R))))
+RTwo.weighted_W.{u_1, u_2, u_3, u_4} {J : Type u_1} {K : Type u_2} {A : Type u_3} {H : Type u_4} [NormedRing A]
+  {Q : J → A} [StarRing A] [NormedAlgebra ℝ A] [NormedAddCommGroup H] [InnerProductSpace ℝ H] {p : ROne.Joint K Q}
+  {g : ℝ} {ev : A →L[ℝ] H} (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f)
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) (hg : 0 < g) [Fintype J]
+  (e : K → J → ℝ) (G : ROne.Geometry J A) (R : ℕ) (v : J → A) :
+  RTwo.weighted p e g ev ((RTwo.W p e G R).mulVec v) ≤ RTwo.weighted p e g ev v
+RTwo.weighted_mix.{u_1, u_2, u_3, u_4} {J : Type u_1} {K : Type u_2} {A : Type u_3} {H : Type u_4} [NormedRing A]
+  {Q : J → A} [NormedAlgebra ℝ A] [NormedAddCommGroup H] [InnerProductSpace ℝ H] {p : ROne.Joint K Q} {e : K → J → ℝ}
+  {g top : ℝ} {ev : A →L[ℝ] H} (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1)
+  (act : ∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) (hg : 0 < g) (gt : g ≤ top)
+  (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) [Fintype J] [StarRing A]
+  (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f)
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) {B : Matrix J J A} {b : ℝ}
+  (h : ROne.Bi B b) (G : ROne.Geometry J A) (R : ℕ) (v : J → A) :
+  RTwo.weighted p e g ev ((RTwo.W p e G R + B).mulVec v) ≤ (1 + RTwo.ratio g top * b) ^ 2 * RTwo.weighted p e g ev v
+RTwo.lift_square.{u_1, u_2, u_3, u_4} {A : Type u_1} [NormedRing A] [StarRing A] [NormedAlgebra ℝ A] [CStarRing A]
+  [Nontrivial A] [CompleteSpace A] [StarModule ℝ A] {J : Type u_2} {K : Type u_3} {H : Type u_4} [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] [Fintype J] [Fintype K] {G : ROne.Geometry J A} {Q : J → A} {V g top : ℝ} {R d : ℕ}
+  {p : ROne.Joint K Q} {e : K → J → ℝ} {ev : A →L[ℝ] H} (net : RTwo.Net G) (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (growth : ROne.Growth G V d)
+  (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1) (act : ∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) (hg : 0 < g)
+  (gt : g ≤ top) (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) (x : ROne.LayerState G.loc Q)
+  (hr : 1 ≤ R) [DecidableEq J] (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f)
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) (v : J → A) :
+  RTwo.weighted p e g ev ((RTwo.lifted x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))).mulVec v) ≤
+    (1 + 4 * RTwo.ratio g top * RTwo.cap V d R ^ 2 * x.size) ^ 4 * RTwo.weighted p e g ev v
+RTwo.transport_step.{u_1, u_2, u_3, u_4} {R d a : ℕ} {V C rate g top : ℝ} {J : Type u_1} {K : Type u_2} {A : Type u_3}
+  {H : Type u_4} [NormedRing A] [Fintype J] {G : ROne.Geometry J A} {Q : J → A} [StarRing A] [NormedAlgebra ℝ A]
+  [DecidableEq J] [Fintype K] [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A] [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] {p : ROne.Joint K Q} {e : K → J → ℝ} {ev : A →L[ℝ] H} (net : RTwo.Net G)
+  (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (growth : ROne.Growth G V d)
+  (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1) (act : ∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) (hg : 0 < g)
+  (gt : g ≤ top) (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top)
+  (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f)
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) (ha : 4 * d ≤ a)
+  (hc : RTwo.stepFee V d g top ≤ C) (z : ROne.Schedule C a rate) (n : ℕ) (x : ROne.LayerState G.loc Q)
+  (hz : ROne.Ready z n x) (hr : 1 ≤ R) (eq : z.radius n = ↑R) :
+  ∃ y,
+    ROne.Move (↑(Fintype.card J) * 2) x y (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))
+        (RTwo.lifted x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R)))) ∧
+      ROne.Estimate z (RTwo.weighted p e g ev) n x y
+        (RTwo.lifted x R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc x R))))
+RTwo.transport_rule.{u_1, u_2, u_3, u_4} {d a : ℕ} {V C rate g top : ℝ} {J : Type u_1} {K : Type u_2} {A : Type u_3}
+  {H : Type u_4} [NormedRing A] [Fintype J] {G : ROne.Geometry J A} {Q : J → A} [StarRing A] [NormedAlgebra ℝ A]
+  [DecidableEq J] [Fintype K] [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A] [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] {p : ROne.Joint K Q} {e : K → J → ℝ} {ev : A →L[ℝ] H} (net : RTwo.Net G)
+  (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (growth : ROne.Growth G V d)
+  (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1) (act : ∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) (hg : 0 < g)
+  (gt : g ≤ top) (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top)
+  (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f)
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) (ha : 4 * d ≤ a)
+  (hc : RTwo.stepFee V d g top ≤ C) (z : ROne.Schedule C a rate) :
+  ROne.Rule z (↑(Fintype.card J) * 2) G.loc Q (RTwo.weighted p e g ev) fun x => True
+RTwo.evaluated_transport.{u_1, u_2, u_3, u_4} {d a : ℕ} {V C rate g top : ℝ} {J : Type u_1} {K : Type u_2}
+  {A : Type u_3} {H : Type u_4} [NormedRing A] [Fintype J] {G : ROne.Geometry J A} {Q : J → A} [StarRing A]
+  [NormedAlgebra ℝ A] [DecidableEq J] [Fintype K] [CompleteSpace A] [CStarRing A] [Nontrivial A] [StarModule ℝ A]
+  [NormedAddCommGroup H] [InnerProductSpace ℝ H] {p : ROne.Joint K Q} {e : K → J → ℝ} {ev : A →L[ℝ] H}
+  (net : RTwo.Net G) (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i))
+  (growth : ROne.Growth G V d) (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1)
+  (act : ∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) (hg : 0 < g) (gt : g ≤ top)
+  (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f)
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) (ha : 4 * d ≤ a)
+  (hc : RTwo.stepFee V d g top ≤ C) (z : ROne.Schedule C a rate) (x : ROne.LayerState G.loc Q) {θ : ℝ} (pos : 0 ≤ θ)
+  (small : θ * Real.exp z.b ≤ 1) (hs : x.size ≤ θ) (ht : ∀ (r : ℝ), 0 ≤ r → x.tail r ≤ θ * Real.exp (-(rate * √r))) :
+  ∃ U,
+    star U * U = 1 ∧
+      U * star U = 1 ∧
+        (∀ (X : A),
+            RTwo.weighted p e g ev (ROne.test Q (U * X)) ≤
+              (1 + z.total * Real.exp z.total * (θ * Real.exp z.b)) * RTwo.weighted p e g ev (ROne.test x.row X)) ∧
+          ∀ (X : A),
+            (∀ (j : J), x.row j * X = 0) → ∀ (js : List J), (1 - (List.map (fun j => 1 - Q j) js).prod) * (U * X) = 0
+RTwo.probe_all.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] {ξ : H} (hξ : ξ ≠ 0) (v : H) :
+  ∃ X, (RTwo.atVector ξ) X = v
+RTwo.hilbert_transport.{u_1, u_2, u_3} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  {J : Type u_2} {K : Type u_3} [Fintype J] {Q : J → H →L[ℂ] H} {p : ROne.Joint K Q} {e : K → J → ℝ} {g top : ℝ}
+  (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f) (hg : 0 < g) [Nontrivial H] [Fintype K] [DecidableEq J]
+  {G : ROne.Geometry J (H →L[ℂ] H)} {V C rate : ℝ} {d a : ℕ} (net : RTwo.Net G) (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (growth : ROne.Growth G V d)
+  (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1) (gt : g ≤ top)
+  (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) (ha : 4 * d ≤ a) (hc : RTwo.stepFee V d g top ≤ C)
+  (z : ROne.Schedule C a rate) (x : ROne.LayerState G.loc Q) {θ : ℝ} (pos : 0 ≤ θ) (small : θ * Real.exp z.b ≤ 1)
+  (hs : x.size ≤ θ) (ht : ∀ (r : ℝ), 0 ≤ r → x.tail r ≤ θ * Real.exp (-(rate * √r))) :
+  ∃ U,
+    star U * U = 1 ∧
+      U * star U = 1 ∧
+        (∀ (v : H),
+            (inner ℂ (U v) ((RTwo.freeOp p e) (U v))).re ≤
+              (1 + z.total * Real.exp z.total * (θ * Real.exp z.b)) * RTwo.defectForm p e g x.row v) ∧
+          ∀ (X : H →L[ℂ] H),
+            (∀ (j : J), x.row j * X = 0) → ∀ (js : List J), (1 - (List.map (fun j => 1 - Q j) js).prod) * (U * X) = 0
+RTwo.Resolution.contract.{u_2, u_4} {K : Type u_2} [Fintype K] {H : Type u_4} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {P : K → H →L[ℂ] H} (h : RTwo.Resolution P) (f : K → ℝ)
+  (lo : ∀ (k : K), 0 ≤ f k) (hi : ∀ (k : K), f k ≤ 1) : ‖(RTwo.spectral P) f‖ ≤ 1
+RTwo.uniform_S7.{u, v, w} (V : ℝ) (d : ℕ) {g top rate : ℝ} (hg : 0 < g) (gt : g ≤ top) (ht : 0 < rate) :
+  ∃ c θ₀,
+    0 ≤ c ∧
+      0 < θ₀ ∧
+        ∀ {J : Type u} {K : Type v} {H : Type w} [inst : Fintype J] [DecidableEq J] [inst_2 : Fintype K]
+          [inst_3 : NormedAddCommGroup H] [inst_4 : InnerProductSpace ℂ H] [inst_5 : CompleteSpace H] [Nontrivial H]
+          {G : ROne.Geometry J (H →L[ℂ] H)} {P : K → H →L[ℂ] H} (e : K → J → ℝ),
+          RTwo.Net G →
+            ROne.Growth G V d →
+              RTwo.Resolution P →
+                (∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ G.loc j 0) →
+                  (∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) →
+                    ∀ (x : ROne.LayerState G.loc (RTwo.Resolution.flags P e)) (θ : ℝ),
+                      0 ≤ θ →
+                        θ ≤ θ₀ →
+                          (∀ (r : ℝ), 0 ≤ r → x.tail r ≤ θ * Real.exp (-(rate * √r))) →
+                            ∃ U,
+                              star U * U = 1 ∧
+                                U * star U = 1 ∧
+                                  (∀ (ψ : H),
+                                      (inner ℂ (U ψ) ((∑ j, RTwo.siteH P e j) (U ψ))).re ≤
+                                        (1 + c * θ) *
+                                          ∑ j,
+                                            (inner ℂ ((x.row j) ψ)
+                                                ((RTwo.siteH P e j + g • (1 - RTwo.Resolution.flags P e j))
+                                                  ((x.row j) ψ))).re) ∧
+                                    ∀ (X : H →L[ℂ] H),
+                                      (∀ (j : J), x.row j * X = 0) →
+                                        ∀ (js : List J),
+                                          (1 - (List.map (fun j => 1 - RTwo.Resolution.flags P e j) js).prod) *
+                                              (U * X) =
+                                            0
+RTwo.gather_contract.{u_1, u_2, u_4, u_5} {I : Type u_1} {J : Type u_2} {A : Type u_4} {H : Type u_5} [NormedRing A]
+  [StarRing A] [Fintype I] [DecidableEq J] [NormedAlgebra ℝ A] [NormedAddCommGroup H] [InnerProductSpace ℝ H]
+  {G : ROne.Geometry I A} {Q : J → A} {C : I → A} {center : I → J} {siteLoc : J → ℕ → Subring A} {m : ℝ}
+  (frame : ROne.SiteFrame G C center Q siteLoc m) {ev : A →L[ℝ] H}
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) [Fintype J] (v : I → A) :
+  ∑ j, ‖ev ((ROne.gather C center).mulVec v j)‖ ^ 2 ≤ ∑ i, ‖ev (v i)‖ ^ 2
+RTwo.gather_weighted.{u_1, u_2, u_3, u_4, u_5} {I : Type u_1} {J : Type u_2} {K : Type u_3} {A : Type u_4}
+  {H : Type u_5} [NormedRing A] [StarRing A] [Fintype I] [DecidableEq J] [NormedAlgebra ℝ A] [NormedAddCommGroup H]
+  [InnerProductSpace ℝ H] {G : ROne.Geometry I A} {Q : J → A} {C : I → A} {center : I → J} {siteLoc : J → ℕ → Subring A}
+  {m : ℝ} (frame : ROne.SiteFrame G C center Q siteLoc m) {ev : A →L[ℝ] H}
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) [Fintype J]
+  (p : ROne.Joint K Q) (e : K → J → ℝ) (g : ℝ) (ν : I → ℝ) (hν : ∀ (i : I), 0 ≤ ν i)
+  (eigen : ∀ (i : I), RTwo.rootMass p e g (center i) * star (C i) = √(ν i) • star (C i)) (v : I → A) :
+  RTwo.weighted p e g ev ((ROne.gather C center).mulVec v) ≤ ∑ i, ν i * ‖ev (v i)‖ ^ 2
+RTwo.root_eigen.{u_2, u_3, u_6} {J : Type u_2} {K : Type u_3} {E : Type u_6} [NormedAddCommGroup E]
+  [InnerProductSpace ℂ E] [CompleteSpace E] [Fintype K] {P : K → E →L[ℂ] E} (res : RTwo.Resolution P) (e : K → J → ℝ)
+  (g : ℝ) (j : J) (X : E →L[ℂ] E) {ν : ℝ} (hν : 0 < ν) (h : RTwo.siteH P e j * X = ν • X) :
+  RTwo.rootMass (res.joint e) e g j * X = √ν • X
+RTwo.transport_from_balls.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {K₀ : Type u_4} [Fintype I]
+  [DecidableEq I] [Fintype J] [DecidableEq J] [Fintype K] [DecidableEq K] [Fintype K₀] {H : Type} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] (u : ROne.Uniform) {V₀ top C₀ : ℝ} {a : ℕ}
+  (z : ROne.Schedule C₀ a u.t) (ha : 4 * u.d ≤ a) (hc : RTwo.stepFee V₀ u.d u.g top ≤ C₀) (hk : 1 ≤ u.k) {l : ℝ}
+  (hl : 0 < l) (hsmall : l < u.cutoff z) (Gs : ROne.Geometry J (H →L[ℂ] H)) (net : RTwo.Net Gs)
+  (gs : ROne.Growth Gs V₀ u.d) {P : K₀ → H →L[ℂ] H} (res : RTwo.Resolution P) (e : K₀ → J → ℝ)
+  (site : ∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ Gs.loc j 0) (gt : u.g ≤ top)
+  (levels : ∀ (k : K₀) (j : J), e k j = 0 ∨ u.g ≤ e k j ∧ e k j ≤ top) (G : ROne.Geometry I (H →L[ℂ] H))
+  (hg : ROne.Exhausts G) (growth : ROne.Growth G u.V u.d) (C : I → H →L[ℂ] H) (center : I → J)
+  (frame : ROne.SiteFrame G C center (RTwo.Resolution.flags P e) Gs.loc u.m) (p : ROne.BasisData K (H →L[ℂ] H))
+  (ν : I → ℝ) (χ : ℝ → ℝ) (hν : ∀ (i : I), u.g ≤ ν i) (hup : ∀ (i : I), ν i ≤ top)
+  (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i)) (hf : ∀ (t : ℝ), 1 < t → χ t = 0)
+  (n : ROne.Restricted G C center (res.joint e) u.c (u.refCost l (u.scale * l)))
+  (w : ROne.Restricted G C center (res.joint e) u.c (u.refCost l u.η))
+  (en : ROne.Shells G.loc ((p.band ν χ (u.scale * l)) C - n.R n.H) 0 u.c (u.errCost l (u.scale * l)))
+  (ew : ROne.Shells G.loc ((p.band ν χ u.η) C - w.R w.H) 0 u.c (u.errCost l u.η))
+  (prop : ROne.BallPropagation G.loc (p.band ν χ u.η) u.p u.c u.B) (V : H →L[ℂ] H) (hv : star V * V = 1)
+  (hv' : V * star V = 1) :
+  ∃ Y U,
+    ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k) ∧
+      (∀ (i : I), (p.band ν χ u.η) Y i * p.cut (u.g - u.scale * l) = 0) ∧
+        star U * U = 1 ∧
+          U * star U = 1 ∧
+            (∀ (ψ : H),
+                (inner ℂ (U ψ) ((∑ j, RTwo.siteH P e j) (U ψ))).re ≤
+                  (1 + z.total * Real.exp z.total * (u.finalCost * l ^ u.k * Real.exp z.b)) *
+                    ((1 + u.schurCost top * l) * ∑ i, ν i * ‖((p.band ν χ u.η) Y i) (V ψ)‖ ^ 2)) ∧
+              ∀ (js : List J),
+                (1 - (List.map (fun j => 1 - RTwo.Resolution.flags P e j) js).prod) * U *
+                    (star V * p.cut (u.g - u.scale * l) * V) =
+                  0
+RTwo.recorded_flow.{u_1, u_2, u_3, u_4} {J : Type u_1} {K : Type u_2} {A : Type u_3} [Fintype J] [NormedRing A]
+  [StarRing A] {Q : J → A} {C rate θ : ℝ} {a : ℕ} [NormedAlgebra ℝ A] [DecidableEq J] {G : ROne.Geometry J A}
+  {p : ROne.Joint K Q} {e : K → J → ℝ} {H : Type u_4} [Fintype K] [CompleteSpace A] [CStarRing A] [Nontrivial A]
+  [StarModule ℝ A] [NormedAddCommGroup H] [InnerProductSpace ℝ H] {ev : A →L[ℝ] H} {g top V : ℝ} {d : ℕ}
+  (net : RTwo.Net G) (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i))
+  (growth : ROne.Growth G V d) (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1)
+  (act : ∀ (X Y : A), ‖ev (X * Y)‖ ≤ ‖X‖ * ‖ev Y‖) (hg : 0 < g) (gt : g ≤ top)
+  (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) (adj : ∀ (f : K → ℝ), star (p.diag f) = p.diag f)
+  (dual : ∀ (X Y Z : A), inner ℝ (ev (X * Y)) (ev Z) = inner ℝ (ev Y) (ev (star X * Z))) (ha : 4 * d ≤ a)
+  (hc : RTwo.stepFee V d g top ≤ C) (z : ROne.Schedule C a rate) (x : ROne.LayerState G.loc Q) (pos : 0 ≤ θ)
+  (small : θ * Real.exp z.b ≤ 1) (tail : ∀ (r : ℝ), 0 ≤ r → x.tail r ≤ θ * Real.exp (-(rate * √r))) :
+  ∃ b,
+    b.r 0 = x.row ∧
+      b.ε 0 = x.size ∧
+        (∀ (s : ℝ), b.T 0 s = x.tail (z.R * s)) ∧
+          RTwo.Implements G p e b ∧ ∀ (n : ℕ), z.Valid (θ * Real.exp z.b) b.ε b.T n
+RTwo.chain_band.{u_1, u_2, u_3} {J : Type u_1} {A : Type u_2} {K : Type u_3} [Fintype J] [DecidableEq J] [NormedRing A]
+  [StarRing A] {Q : J → A} {C rate : ℝ} {a : ℕ} {z : ROne.Schedule C a rate} {F : (J → A) → ℝ} (b : ROne.Steps z Q F)
+  {G : ROne.Geometry J A} {p : ROne.Joint K Q} {e : K → J → ℝ} [NormedAlgebra ℝ A] (path : RTwo.Implements G p e b)
+  (n : ℕ) (j i : J) (far : z.radius n < ↑(G.d j i)) : RTwo.chainMatrix b n j i = 0
+RTwo.chain_cost.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [DecidableEq J] [NormedRing A] [StarRing A]
+  {Q : J → A} {C rate δ : ℝ} {a : ℕ} {z : ROne.Schedule C a rate} {F : (J → A) → ℝ} (b : ROne.Steps z Q F)
+  (ok : ∀ (n : ℕ), z.Valid δ b.ε b.T n) (hs : δ ≤ 1) (pos : ∀ (v : J → A), 0 ≤ F v) (v : J → A) (n : ℕ) :
+  F ((RTwo.chainMatrix b n).mulVec v) ≤ Real.exp z.total * F v
+RTwo.entry_from_column.{u_1, u_3, u_4} {J : Type u_1} {K : Type u_3} [Fintype J] [DecidableEq J] {e : K → J → ℝ}
+  {H : Type u_4} [NormedAddCommGroup H] [InnerProductSpace ℂ H] {Q₀ : J → H →L[ℂ] H} {p₀ : ROne.Joint K Q₀} {g top : ℝ}
+  {ξ : H} (scalars : ∀ (t : ℝ), (p₀.diag fun x => t) = t • 1) (hg : 0 < g) (gt : g ≤ top)
+  (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) (hξ : ξ ≠ 0) (M : Matrix J J (H →L[ℂ] H)) {c : ℝ}
+  (hc : 0 ≤ c)
+  (bound :
+    ∀ (v : J → H →L[ℂ] H),
+      RTwo.weighted p₀ e g (RTwo.atVector ξ) (M.mulVec v) ≤ c * RTwo.weighted p₀ e g (RTwo.atVector ξ) v)
+  (j i : J) : ‖M j i‖ ≤ √c * RTwo.ratio g top
+RTwo.stop_tail.{u_1, u_3} {C rate δ : ℝ} {a : ℕ} {z : ROne.Schedule C a rate} {J : Type u_1} {A : Type u_3} [Fintype J]
+  [NormedRing A] [StarRing A] [CStarRing A] [Nontrivial A] {Q : J → A} {F : (J → A) → ℝ} (b : ROne.Steps z Q F)
+  (ok : ∀ (n : ℕ), z.Valid δ b.ε b.T n) (pos : 0 ≤ δ) {U : A}
+  (lim : Filter.Tendsto (ROne.rotations b.D) Filter.atTop (nhds U)) (j : J)
+  (comm : ∀ (m : ℕ), ‖RTwo.bracket (Q j) (b.D m)‖ ≤ z.charge b.ε m) (n : ℕ) :
+  ‖star U * Q j * U - star (ROne.rotations b.D n) * Q j * ROne.rotations b.D n‖ ≤
+    δ * Real.exp (-(z.u n / 2)) / (1 - Real.exp (-(1 / 4)))
+RTwo.constraint_charge.{u_1, u_2, u_3} {C rate V : ℝ} {d a : ℕ} {z : ROne.Schedule C a rate} {J : Type u_1}
+  {K : Type u_2} {A : Type u_3} [Fintype J] [NormedRing A] [StarRing A] [CStarRing A] [Nontrivial A] {Q : J → A}
+  {F : (J → A) → ℝ} {G : ROne.Geometry J A} {p : ROne.Joint K Q} {e : K → J → ℝ} (b : ROne.Steps z Q F) [DecidableEq J]
+  [Fintype K] [NormedAlgebra ℝ A] [CompleteSpace A] [StarModule ℝ A] (net : RTwo.Net G) (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (growth : ROne.Growth G V d) (ha : 4 * d ≤ a)
+  (hc : RTwo.tailFee V d ≤ C) (path : RTwo.Implements G p e b) (j : J) (n : ℕ) :
+  ‖RTwo.bracket (Q j) (b.D n)‖ ≤ z.charge b.ε n
+RTwo.stop_error.{u_1, u_3} {C rate δ : ℝ} {a : ℕ} {z : ROne.Schedule C a rate} {J : Type u_1} {A : Type u_3} [Fintype J]
+  [DecidableEq J] [NormedRing A] [StarRing A] [CStarRing A] [Nontrivial A] {Q : J → A} {F : (J → A) → ℝ}
+  (b : ROne.Steps z Q F) (ok : ∀ (n : ℕ), z.Valid δ b.ε b.T n) (pos : 0 ≤ δ) {U : A} (h : U ∈ unitary A)
+  (lim : Filter.Tendsto (ROne.rotations b.D) Filter.atTop (nhds U)) (j : J)
+  (comm : ∀ (m : ℕ), ‖RTwo.bracket (Q j) (b.D m)‖ ≤ z.charge b.ε m) (n : ℕ) :
+  ‖Q j * U - (RTwo.stopped b U n).mulVec (b.r 0) j‖ ≤ RTwo.stopFactor * δ * Real.exp (-(z.u n / 2))
+RTwo.stopping.{u_1, u_2, u_4} {C rate δ V g top : ℝ} {a d : ℕ} {z : ROne.Schedule C a rate} {J : Type u_1}
+  {K : Type u_2} [Fintype J] [DecidableEq J] {H : Type u_4} [Fintype K] [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [Nontrivial H] {Q₀ : J → H →L[ℂ] H} {G : ROne.Geometry J (H →L[ℂ] H)} {p : ROne.Joint K Q₀}
+  {e : K → J → ℝ} {ξ : H} (net : RTwo.Net G) (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (growth : ROne.Growth G V d)
+  (scalars : ∀ (t : ℝ), (p.diag fun x => t) = t • 1) (hg : 0 < g) (gt : g ≤ top)
+  (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top) (ha : 4 * d ≤ a) (hc : RTwo.stepFee V d g top ≤ C)
+  (hξ : ξ ≠ 0) (b : ROne.Steps z Q₀ (RTwo.weighted p e g (RTwo.atVector ξ))) (path : RTwo.Implements G p e b)
+  (ok : ∀ (n : ℕ), z.Valid δ b.ε b.T n) (pos : 0 ≤ δ) (small : δ ≤ 1) {U : H →L[ℂ] H} (h : U ∈ unitary (H →L[ℂ] H))
+  (lim : Filter.Tendsto (ROne.rotations b.D) Filter.atTop (nhds U)) : RTwo.Stops G z g top δ Q₀ (b.r 0) U
+RTwo.path_integrated.{u_1, u_2, u_3} {C rate V δ : ℝ} {a d : ℕ} {z : ROne.Schedule C a rate} {J : Type u_1}
+  {A : Type u_2} {K : Type u_3} [Fintype J] [NormedRing A] {G : ROne.Geometry J A} [StarRing A] [NormedAlgebra ℝ A]
+  [DecidableEq J] [Fintype K] [NormedStarGroup A] {Q : J → A} {F : (J → A) → ℝ} {p : ROne.Joint K Q} {e : K → J → ℝ}
+  (net : RTwo.Net G) (onsite : RTwo.OnSite G p e) (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i))
+  (growth : ROne.Growth G V d) (b : ROne.Steps z Q F) (path : RTwo.Implements G p e b)
+  (ok : ∀ (n : ℕ), z.Valid δ b.ε b.T n) {U : A} (lim : Filter.Tendsto (ROne.rotations b.D) Filter.atTop (nhds U)) :
+  RTwo.FlowWitness G z U (RTwo.flowFee z V d * δ)
+RTwo.FlowWitness.invariant.{u_1, u_4} {J : Type u_1} {A : Type u_4} [Fintype J] {C rate : ℝ} {a : ℕ}
+  {z : ROne.Schedule C a rate} [NormedRing A] [StarRing A] [NormedAlgebra ℝ A] {G : ROne.Geometry J A} {U : A}
+  {price : ℝ} (h : RTwo.FlowWitness G z U price) (S : A) (comm : ∀ (i : J) (r : ℕ), ∀ v ∈ G.loc i r, Commute S v) :
+  Commute S U
+RTwo.uniform_path.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {H : Type u_3} [Fintype J] {C rate θ V g top : ℝ}
+  {d a : ℕ} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] [DecidableEq J] [Fintype K]
+  {G : ROne.Geometry J (H →L[ℂ] H)} {P : K → H →L[ℂ] H} (z : ROne.Schedule C a rate) (ha : 4 * d ≤ a)
+  (hc : RTwo.stepFee V d g top ≤ C) (hg : 0 < g) (gt : g ≤ top) (net : RTwo.Net G) (growth : ROne.Growth G V d)
+  (res : RTwo.Resolution P) (e : K → J → ℝ) (site : ∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ G.loc j 0)
+  (levels : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j ∧ e k j ≤ top)
+  (x : ROne.LayerState G.loc (RTwo.Resolution.flags P e)) (pos : 0 ≤ θ) (small : θ * Real.exp z.b ≤ 1)
+  (tail : ∀ (r : ℝ), 0 ≤ r → x.tail r ≤ θ * Real.exp (-(rate * √r))) :
+  ∃ U,
+    star U * U = 1 ∧
+      U * star U = 1 ∧
+        (∀ (ψ : H),
+            (inner ℂ (U ψ) ((∑ j, RTwo.siteH P e j) (U ψ))).re ≤
+              (1 + z.total * Real.exp z.total * (θ * Real.exp z.b)) *
+                ∑ j,
+                  (inner ℂ ((x.row j) ψ)
+                      ((RTwo.siteH P e j + g • (1 - RTwo.Resolution.flags P e j)) ((x.row j) ψ))).re) ∧
+          (∀ (X : H →L[ℂ] H),
+              (∀ (j : J), x.row j * X = 0) →
+                ∀ (js : List J), (1 - (List.map (fun j => 1 - RTwo.Resolution.flags P e j) js).prod) * (U * X) = 0) ∧
+            RTwo.Stops G z g top (θ * Real.exp z.b) (RTwo.Resolution.flags P e) x.row U ∧
+              RTwo.FlowWitness G z U (RTwo.flowFee z V d * (θ * Real.exp z.b)) ∧
+                ∀ (S : H →L[ℂ] H), (∀ (i : J) (r : ℕ), ∀ v ∈ G.loc i r, Commute S v) → Commute S U
+RTwo.shifted_witness.{u_1} {H : Type u_1} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [FiniteDimensional ℂ H]
+  {B K : H →L[ℂ] H} (sb : RTwo.SymForm B) (sk : RTwo.SymForm K) (pk : ∀ (v : H), 0 ≤ RTwo.form K v) {c : ℝ} (hc : 0 < c)
+  {w : H} (bad : c * RTwo.form K w < RTwo.form B w) :
+  ∃ η t v,
+    0 < η ∧
+      c < t ∧
+        0 < RTwo.form (RTwo.shifted K η) v ∧
+          (∀ (y : H), RTwo.form B y ≤ t * RTwo.form (RTwo.shifted K η) y) ∧ B v = t • (RTwo.shifted K η) v
+RTwo.detector_sharp.{u_1, u_2} {I : Type u_1} {H : Type u_2} [Fintype I] [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [FiniteDimensional ℂ H] {g z : ℝ} (ν : I → ℝ) (L : I → H →L[ℂ] H) (K : H →L[ℂ] H)
+  (sk : RTwo.SymForm K) (pk : ∀ (v : H), 0 ≤ RTwo.form K v) (hg : 0 < g) (hν : ∀ (i : I), g ≤ ν i) (hz : 0 ≤ z)
+  (hz1 : z ≤ 1)
+  (square :
+    ∀ (v : H),
+      ‖(RTwo.detector ν L) v‖ ^ 2 ≤
+        (1 + z) * ∑ i, ν i ^ 2 * ‖(L i) v‖ ^ 2 + ∑ i, ν i * RTwo.form (RTwo.detector ν L) ((L i) v))
+  (error : ∀ (v : H), ∑ i, ‖(RTwo.mismatch K ν L i) v‖ ^ 2 ≤ z ^ 2 * g * RTwo.form K v) (w : H) :
+  ∑ i, ν i * ‖(L i) w‖ ^ 2 ≤ (1 + 4 * z) * RTwo.form K w
+RTwo.rough_square.{u_1, u_3} {I : Type u_1} {H : Type u_3} [Fintype I] [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] (L : I → H →L[ℂ] H) (σ : I → I → ℝ) (sgn : ∀ (i j : I), |σ i j| ≤ 1) {b : ℝ}
+  (small : ROne.Bi (RTwo.graded σ L) b) (v : H) :
+  ‖(RTwo.detector (fun x => 1) L) v‖ ^ 2 ≤
+    b * RTwo.form (RTwo.detector (fun x => 1) L) v + ∑ i, RTwo.form (RTwo.detector (fun x => 1) L) ((L i) v)
+RTwo.sharp_square.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} {H : Type u_3} [Fintype I] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Fintype J] [DecidableEq J] [Nontrivial H] {G : ROne.Geometry I (H →L[ℂ] H)}
+  {Q : J → H →L[ℂ] H} {C : I → H →L[ℂ] H} {center : I → J} {siteLoc : J → ℕ → Subring (H →L[ℂ] H)} {m : ℝ}
+  (frame : ROne.SiteFrame G C center Q siteLoc m) (ν : I → ℝ) (hν : ∀ (i : I), 0 ≤ ν i) (L : I → H →L[ℂ] H)
+  (σ : I → I → ℝ) (sgn : ∀ (i j : I), |σ i j| ≤ 1) (same : ∀ (i j : I), center i = center j → σ i j = 0)
+  (off : ∀ (i j : I), center i ≠ center j → RTwo.graded σ C i j = 0) {z : ℝ}
+  (small : ROne.Bi (RTwo.graded σ L - RTwo.graded σ C) z) (v : H) :
+  ‖(RTwo.detector ν L) v‖ ^ 2 ≤
+    (1 + z) * ∑ i, ν i ^ 2 * ‖(L i) v‖ ^ 2 + ∑ i, ν i * RTwo.form (RTwo.detector ν L) ((L i) v)
+RTwo.rough_cutoff.{u_1, u_2, u_3} {K : Type u_1} {I : Type u_2} {H : Type u_3} [Fintype K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {P : K → H →L[ℂ] H} (sp : RTwo.Resolution P) {bin : K → ℕ} {M : ℕ}
+  [Fintype I] {L : I → H →L[ℂ] H} {m : ℝ} (drop : ∀ (i : I), RTwo.Down P bin M (L i)) (σ : I → I → ℝ)
+  (sgn : ∀ (i j : I), |σ i j| ≤ 1) (small : ROne.Bi (RTwo.graded σ L) m) (n : ℕ) (v : H)
+  (below : RTwo.Below P bin n v) : RTwo.form (RTwo.detector (fun x => 1) L) v ≤ m * ↑n * ‖v‖ ^ 2
+RTwo.band_overlap.{u_1, u_3} {K : Type u_1} {H : Type u_3} [Fintype K] [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {P : K → H →L[ℂ] H} (sp : RTwo.Resolution P) {bin : K → ℕ} {M : ℕ} {X : H →L[ℂ] H}
+  (drop : RTwo.Down P bin M X) (v : H) : ‖X v‖ ^ 2 ≤ ↑M * ∑ n ∈ RTwo.labels bin, ‖X (RTwo.slice P bin v n)‖ ^ 2
+RTwo.rough_energy.{u_1, u_2, u_3} {K : Type u_1} {I : Type u_2} {H : Type u_3} [Fintype K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {P : K → H →L[ℂ] H} (sp : RTwo.Resolution P) {a b m : ℝ} {E : K → ℝ}
+  [Fintype I] {L : I → H →L[ℂ] H} (ha : 0 < a) (pos : ∀ (k : K), 0 ≤ E k)
+  (dec : ∀ (i : I), RTwo.Decreases P E a b (L i)) (σ : I → I → ℝ) (sgn : ∀ (i j : I), |σ i j| ≤ 1)
+  (small : ROne.Bi (RTwo.graded σ L) m) (v : H) :
+  ∑ i, ‖(L i) v‖ ^ 2 ≤ ↑(⌈b / a⌉₊ + 1) * (2 * m / a) * RTwo.form ((RTwo.spectral P) E) v
+RTwo.sector_tail.{u_1, u_2} {I : Type u_1} {A : Type u_2} [NormedRing A] {G : ROne.Geometry I A} {c a : ℝ}
+  {loc : I → ℕ → AddSubgroup A} {X : I → A} (hc : 0 ≤ c) (pr : I → A →+ A)
+  (contract : ∀ (i : I) (v : A), ‖(pr i) v‖ ≤ ‖v‖) (inside : ∀ (i : I) (n : ℕ), ∀ v ∈ G.loc i n, (pr i) v ∈ loc i n)
+  (col : ROne.Col G.loc (ROne.rootWeight c hc) X a) : RTwo.RowTail loc c (fun i => (pr i) (X i)) a
+RTwo.signed_schur.{u_1, u_2} {I : Type u_1} {A : Type u_2} [Fintype I] [NormedRing A] {G : ROne.Geometry I A}
+  {V c a b : ℝ} {d : ℕ} [StarRing A] [NormedAlgebra ℝ A] [NormedStarGroup A] {σ : I → I → ℝ}
+  {loc : I → ℕ → AddSubgroup A} {X Y : I → A} (growth : ROne.Growth G V d) (hc : 0 < c) (sgn : ∀ (i j : I), |σ i j| ≤ 1)
+  (apart : RTwo.Apart G σ loc) (u : RTwo.RowTail loc c X a) (v : RTwo.RowTail loc c Y b) :
+  ROne.Bi (RTwo.signed σ X Y) (RTwo.gradeFee V d c * a * b)
+RTwo.changed_schur.{u_1, u_2} {I : Type u_1} {A : Type u_2} [Fintype I] [NormedRing A] {G : ROne.Geometry I A}
+  {V c b : ℝ} {d : ℕ} [StarRing A] [NormedAlgebra ℝ A] [NormedStarGroup A] {σ : I → I → ℝ} {loc : I → ℕ → AddSubgroup A}
+  (growth : ROne.Growth G V d) (hc : 0 < c) (sgn : ∀ (i j : I), |σ i j| ≤ 1) (apart : RTwo.Apart G σ loc) {L C : I → A}
+  (bare : RTwo.RowTail loc c C 1) (diff : RTwo.RowTail loc c (L - C) b) :
+  ROne.Bi (RTwo.signed σ L L - RTwo.signed σ C C) (RTwo.gradeFee V d c * b * (2 + b))
+RTwo.local_rough.{u_1, u_3, u_4} {I : Type u_1} {K : Type u_3} {H : Type u_4} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Fintype K] {P : K → H →L[ℂ] H} (sp : RTwo.Resolution P) {E : K → ℝ}
+  {V c a b ε : ℝ} {d : ℕ} [Fintype I] {G : ROne.Geometry I (H →L[ℂ] H)} {loc : I → ℕ → AddSubgroup (H →L[ℂ] H)}
+  {σ : I → I → ℝ} {L : I → H →L[ℂ] H} (growth : ROne.Growth G V d) (hc : 0 < c) (sgn : ∀ (i j : I), |σ i j| ≤ 1)
+  (apart : RTwo.Apart G σ loc) (ha : 0 < a) (pos : ∀ (k : K), 0 ≤ E k) (dec : ∀ (i : I), RTwo.Decreases P E a b (L i))
+  (rows : RTwo.RowTail loc c L ε) (v : H) :
+  ∑ i, ‖(L i) v‖ ^ 2 ≤ RTwo.roughFee V d c a b * ε ^ 2 * RTwo.form ((RTwo.spectral P) E) v
+RTwo.local_detector.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {H : Type u_4}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [Fintype K] {P : K → H →L[ℂ] H}
+  (sp : RTwo.Resolution P) {E : K → ℝ} {V c a b g ε t : ℝ} {d : ℕ} [Fintype I] {G : ROne.Geometry I (H →L[ℂ] H)}
+  {loc : I → ℕ → AddSubgroup (H →L[ℂ] H)} {σ : I → I → ℝ} {L : I → H →L[ℂ] H} (growth : ROne.Growth G V d) (hc : 0 < c)
+  (sgn : ∀ (i j : I), |σ i j| ≤ 1) (apart : RTwo.Apart G σ loc) (ha : 0 < a) (pos : ∀ (k : K), 0 ≤ E k) [Fintype J]
+  [DecidableEq J] [Nontrivial H] [FiniteDimensional ℂ H] {Q : J → H →L[ℂ] H} {C : I → H →L[ℂ] H} {center : I → J}
+  {siteLoc : J → ℕ → Subring (H →L[ℂ] H)} {m : ℝ} (frame : ROne.SiteFrame G C center Q siteLoc m)
+  (same : ∀ (i j : I), center i = center j → σ i j = 0) (dist : ∀ (i j : I), center i ≠ center j → 0 < G.d i j)
+  (inside : ∀ (i : I) (n : ℕ), C i ∈ loc i n) (ν : I → ℝ) (hg : 0 < g) (hν : ∀ (i : I), g ≤ ν i)
+  (dec : ∀ (i : I), RTwo.Decreases P E a b (L i)) (difference : RTwo.RowTail loc c (L - C) ε)
+  (err : RTwo.RowTail loc c (RTwo.mismatch ((RTwo.spectral P) E) ν L) t) (small : RTwo.detectorLoss V d c a b g ε t ≤ 1)
+  (v : H) : ∑ i, ν i * ‖(L i) v‖ ^ 2 ≤ (1 + 4 * RTwo.detectorLoss V d c a b g ε t) * RTwo.form ((RTwo.spectral P) E) v
+RTwo.filter_decreases.{u_1, u_2, u_3} {I : Type u_1} {K : Type u_2} {H : Type u_3} [Fintype K] [DecidableEq K]
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] {p : ROne.BasisData K (H →L[ℂ] H)} {P : K → H →L[ℂ] H}
+  (al : RTwo.Aligned p P) {ν : I → ℝ} {χ : ℝ → ℝ} {g top b : ℝ} (hb : 0 < b) (hf : ∀ (t : ℝ), 1 < |t| → χ t = 0)
+  (hν : ∀ (i : I), g ≤ ν i) (hup : ∀ (i : I), ν i ≤ top) (X : I → H →L[ℂ] H) (i : I) :
+  RTwo.Decreases P p.E (g - b) (top + b) ((p.band ν χ b) X i)
+RTwo.filter_mismatch.{u_1, u_2, u_3} {I : Type u_1} {K : Type u_2} {H : Type u_3} [Fintype K] [DecidableEq K]
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {p : ROne.BasisData K (H →L[ℂ] H)}
+  {P : K → H →L[ℂ] H} (al : RTwo.Aligned p P) (sp : RTwo.Resolution P) (ν : I → ℝ) (χ : ℝ → ℝ) (b : ℝ)
+  (X : I → H →L[ℂ] H) :
+  RTwo.mismatch ((RTwo.spectral P) p.E) ν ((p.band ν χ b) X) =
+    (p.band ν χ b) (RTwo.mismatch ((RTwo.spectral P) p.E) ν X)
+RTwo.cut_spectral.{u_2, u_3} {K : Type u_2} {H : Type u_3} [Fintype K] [DecidableEq K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] {p : ROne.BasisData K (H →L[ℂ] H)} {P : K → H →L[ℂ] H} (al : RTwo.Aligned p P) (a : ℝ) :
+  p.cut a = (RTwo.spectral P) fun k => if p.E k < a then 1 else 0
+RTwo.drive_layer.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} {A : Type u_3} [NormedRing A] {G : ROne.Geometry I A}
+  {Gs : ROne.Geometry J A} {center : I → J} {s t V a b : ℝ} {d : ℕ} [Fintype J] (mix : RTwo.Mixed Gs G center)
+  (grow : ROne.Growth Gs V d) {T : J → A} {x : I → A} {n r : ℕ} (ht : 0 ≤ t) (hts : t < s)
+  (z : ∀ (j : J), T j ∈ Gs.loc j r) (ha : 0 ≤ a) (za : ∀ (j : J), ‖T j‖ ≤ a) (y : ∀ (i : I), x i ∈ G.loc i n)
+  (hb : 0 ≤ b) (yb : ∀ (i : I), ‖x i‖ ≤ b) :
+  ROne.Col G.loc (ROne.rootWeight t ht) (RTwo.drive T x)
+    (RTwo.driveFee V d s t * (Real.exp (2 * s * √↑r) * a) * (Real.exp (s * √↑n) * b))
+RTwo.drive_columns.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} {A : Type u_3} [NormedRing A] {G : ROne.Geometry I A}
+  {Gs : ROne.Geometry J A} {center : I → J} {s t V a b : ℝ} {d : ℕ} [Fintype J] (mix : RTwo.Mixed Gs G center)
+  (grow : ROne.Growth Gs V d) {T : J → A} {x : I → A} (ht : 0 ≤ t) (hts : t < s)
+  (z : ROne.Col Gs.loc (ROne.rootWeight (2 * s) ⋯) T a) (y : ROne.Col G.loc (ROne.rootWeight s ⋯) x b) :
+  ROne.Col G.loc (ROne.rootWeight t ht) (RTwo.drive T x) (RTwo.driveFee V d s t * a * b)
+RTwo.wide_difference.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {A : Type u_4} [NormedRing A]
+  {G : ROne.Geometry I A} {center : I → J} {C : I → A} {Q : J → A} {joint : ROne.Joint K Q} [Fintype I]
+  (u : ROne.Uniform) {l : ℝ} (hk : 1 ≤ u.k) (hl : 0 < l) (h1 : l ≤ 1) (hn : l < u.threshold) {F : (I → A) →+ I → A}
+  {Y : I → A} (w : ROne.Restricted G C center joint u.c (u.refCost l u.η))
+  (ew : ROne.Shells G.loc (F C - w.R w.H) 0 u.c (u.errCost l u.η)) (prop : ROne.BallPropagation G.loc F u.p u.c u.B)
+  (y : ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k)) : ROne.Col G.loc u.w₂ (F Y - C) (RTwo.diffFee u * l)
+RTwo.bare_frequency.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {H : Type u_4}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [Fintype J] [Fintype K] {P : K → H →L[ℂ] H} {e : K → J → ℝ} {ν : I → ℝ}
+  {C : I → H →L[ℂ] H} {G : ROne.Geometry I (H →L[ℂ] H)} {Gs : ROne.Geometry J (H →L[ℂ] H)} {center : I → J}
+  [CompleteSpace H] (sp : RTwo.Resolution P) (mix : RTwo.Mixed Gs G center)
+  (onsite : ∀ (j : J), RTwo.siteH P e j ∈ Gs.loc j 0) (home : ∀ (i : I), C i ∈ G.loc i 0)
+  (dist : ∀ (i : I) (j : J), j ≠ center i → 0 < Gs.d (center i) j)
+  (down : ∀ (i : I), RTwo.siteH P e (center i) * C i = 0)
+  (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i)) (i : I) :
+  RTwo.drive (RTwo.siteH P e) C i + ν i • C i = 0
+RTwo.filtered_source.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {H : Type u_4}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [Fintype J] {ν : I → ℝ} {C Y : I → H →L[ℂ] H}
+  {G : ROne.Geometry I (H →L[ℂ] H)} {Gs : ROne.Geometry J (H →L[ℂ] H)} {center : I → J} {V top l D : ℝ} [Fintype K]
+  [DecidableEq K] [CompleteSpace H] {p : ROne.BasisData K (H →L[ℂ] H)} {P : K → H →L[ℂ] H} {χ : ℝ → ℝ}
+  (u : ROne.Uniform) (al : RTwo.Aligned p P) (sp : RTwo.Resolution P) (mix : RTwo.Mixed Gs G center)
+  (grow : ROne.Growth Gs V u.d) (hk : 1 ≤ u.k) (hl : 0 < l) (h1 : l ≤ 1) (htop : 0 ≤ top) (hD : 0 ≤ D)
+  (scalar : ∀ {i : I} {n : ℕ} {v : H →L[ℂ] H}, v ∈ G.loc i n → ∀ (z : ℝ), z • v ∈ G.loc i n)
+  (hν : ∀ (i : I), |ν i| ≤ top) (home : ∀ (i : I), C i ∈ G.loc i 0) (size : ∀ (i : I), ‖C i‖ ≤ 1) (M T : J → H →L[ℂ] H)
+  (q : ℝ) (support : ∀ (j : J), M j ∈ Gs.loc j 0) (cost : ∀ (j : J), ‖M j‖ ≤ top)
+  (bare : ∀ (i : I), RTwo.drive M C i + ν i • C i = 0) (pert : ROne.Col Gs.loc (RTwo.driveWeight u) T (D * l))
+  (energy : (RTwo.spectral P) p.E = RTwo.shifted (∑ j, M j + ∑ j, T j) q)
+  (prop : ROne.BallPropagation G.loc (p.band ν χ u.η) u.p u.c u.B)
+  (y : ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k)) :
+  ROne.Col G.loc u.w₂ (RTwo.mismatch ((RTwo.spectral P) p.E) ν ((p.band ν χ u.η) Y)) (RTwo.errorFee u V top D * l)
+RTwo.small_band {l C : ℝ} {n : ℕ} (u : ROne.Uniform) (V top D : ℝ) (z : ROne.Schedule C n u.t) (hl : 0 < l)
+  (small : l < RTwo.rangeLimit u V top D z) : l < u.cutoff z ∧ l ≤ 1 ∧ RTwo.bandCost u V top D l ≤ 1
+RTwo.detector_from_balls.{u_1, u_2, u_3, u_4, u_5} {I : Type u_1} {J : Type u_2} {K : Type u_3} {K₀ : Type u_4}
+  {H : Type u_5} [Fintype I] [Fintype J] [DecidableEq J] [Fintype K] [DecidableEq K] [Fintype K₀] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] [FiniteDimensional ℂ H] {u : ROne.Uniform} {V top D l : ℝ}
+  {P : K₀ → H →L[ℂ] H} {E : K → H →L[ℂ] H} {G : ROne.Geometry I (H →L[ℂ] H)} {Gs : ROne.Geometry J (H →L[ℂ] H)}
+  {center : I → J} {C Y : I → H →L[ℂ] H} {p : ROne.BasisData K (H →L[ℂ] H)} {ν : I → ℝ} {χ : ℝ → ℝ} (hk : 1 ≤ u.k)
+  (hl : 0 < l) (h1 : l ≤ 1) (hn : l < u.threshold) (small : RTwo.bandCost u V top D l ≤ 1) (hD : 0 ≤ D)
+  (net : RTwo.Net Gs) (gs : ROne.Growth Gs V u.d) (dist : ∀ (i j : J), i ≠ j → 0 < Gs.d i j) (res : RTwo.Resolution P)
+  (e : K₀ → J → ℝ) (site : ∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ Gs.loc j 0) (gt : u.g ≤ top)
+  (levels : ∀ (k : K₀) (j : J), e k j = 0 ∨ u.g ≤ e k j ∧ e k j ≤ top) (growth : ROne.Growth G u.V u.d)
+  (metricEq : ∀ (i j : I), G.d i j = Gs.d (center i) (center j))
+  (frame : ROne.SiteFrame G C center (RTwo.Resolution.flags P e) Gs.loc u.m) (sp : RTwo.Resolution E)
+  (al : RTwo.Aligned p E) (hν : ∀ (i : I), u.g ≤ ν i) (hup : ∀ (i : I), ν i ≤ top)
+  (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i))
+  (down : ∀ (i : I), RTwo.siteH P e (center i) * C i = 0) (hf : ∀ (t : ℝ), 1 < |t| → χ t = 0)
+  (w : ROne.Restricted G C center (res.joint e) u.c (u.refCost l u.η))
+  (ew : ROne.Shells G.loc ((p.band ν χ u.η) C - w.R w.H) 0 u.c (u.errCost l u.η))
+  (prop : ROne.BallPropagation G.loc (p.band ν χ u.η) u.p u.c u.B) (T : J → H →L[ℂ] H) (q : ℝ)
+  (pert : ROne.Col Gs.loc (RTwo.driveWeight u) T (D * l))
+  (energy : (RTwo.spectral E) p.E = RTwo.shifted (∑ j, RTwo.siteH P e j + ∑ j, T j) q)
+  (y : ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k)) (v : H) :
+  ∑ i, ν i * ‖((p.band ν χ u.η) Y i) v‖ ^ 2 ≤ (1 + 4 * RTwo.lossFee u V top D * l) * RTwo.form ((RTwo.spectral E) p.E) v
+RTwo.path_from_balls.{u_1, u_2, u_3, u_4, u_5} {I : Type u_1} {J : Type u_2} {K : Type u_3} {K₀ : Type u_4} [Fintype I]
+  [DecidableEq I] [Fintype J] [DecidableEq J] [Fintype K] [DecidableEq K] [Fintype K₀] {H : Type u_5}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] (u : ROne.Uniform) {V₀ top C₀ : ℝ}
+  {a : ℕ} (z : ROne.Schedule C₀ a u.t) (ha : 4 * u.d ≤ a) (hc : RTwo.stepFee V₀ u.d u.g top ≤ C₀) (hk : 1 ≤ u.k) {l : ℝ}
+  (hl : 0 < l) (hsmall : l < u.cutoff z) (Gs : ROne.Geometry J (H →L[ℂ] H)) (net : RTwo.Net Gs)
+  (gs : ROne.Growth Gs V₀ u.d) {P : K₀ → H →L[ℂ] H} (res : RTwo.Resolution P) (e : K₀ → J → ℝ)
+  (site : ∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ Gs.loc j 0) (gt : u.g ≤ top)
+  (levels : ∀ (k : K₀) (j : J), e k j = 0 ∨ u.g ≤ e k j ∧ e k j ≤ top) (G : ROne.Geometry I (H →L[ℂ] H))
+  (hg : ROne.Exhausts G) (growth : ROne.Growth G u.V u.d) (C : I → H →L[ℂ] H) (center : I → J)
+  (frame : ROne.SiteFrame G C center (RTwo.Resolution.flags P e) Gs.loc u.m) (p : ROne.BasisData K (H →L[ℂ] H))
+  (ν : I → ℝ) (χ : ℝ → ℝ) (hν : ∀ (i : I), u.g ≤ ν i) (hup : ∀ (i : I), ν i ≤ top)
+  (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i)) (hf : ∀ (t : ℝ), 1 < t → χ t = 0)
+  (n : ROne.Restricted G C center (res.joint e) u.c (u.refCost l (u.scale * l)))
+  (w : ROne.Restricted G C center (res.joint e) u.c (u.refCost l u.η))
+  (en : ROne.Shells G.loc ((p.band ν χ (u.scale * l)) C - n.R n.H) 0 u.c (u.errCost l (u.scale * l)))
+  (ew : ROne.Shells G.loc ((p.band ν χ u.η) C - w.R w.H) 0 u.c (u.errCost l u.η))
+  (prop : ROne.BallPropagation G.loc (p.band ν χ u.η) u.p u.c u.B) :
+  ∃ T₁ T₂ W,
+    ROne.InverseData G u.w₁ (n.reference frame).matrix T₁ (u.price l (u.scale * l) u.s) ∧
+      ROne.InverseData G u.w₂ (w.reference frame).matrix T₂ (u.price l u.η u.t) ∧
+        have Y := (1 + T₁).mulVec ((p.band ν χ (u.scale * l)) C);
+        have L := (p.band ν χ u.η) Y;
+        have Z := (1 + T₂).mulVec L;
+        have r := (ROne.gather C center).mulVec Z;
+        have δ := u.finalCost * l ^ u.k * Real.exp z.b;
+        ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k) ∧
+          ROne.Col G.loc u.w₂ (Z - C) (u.zCost * l ^ u.k) ∧
+            (∀ (i : I), L i * p.cut (u.g - u.scale * l) = 0) ∧
+              (∀ (j : J), r j * p.cut (u.g - u.scale * l) = 0) ∧
+                star W * W = 1 ∧
+                  W * star W = 1 ∧
+                    RTwo.Stops Gs z u.g top δ (RTwo.Resolution.flags P e) r W ∧
+                      RTwo.FlowWitness Gs z W (RTwo.flowFee z V₀ u.d * δ) ∧
+                        (∀ (ψ : H),
+                            RTwo.form (∑ j, RTwo.siteH P e j) (W ψ) ≤
+                              (1 + RTwo.flowPrice u z * l) * ((1 + |u.schurCost top| * l) * ∑ i, ν i * ‖(L i) ψ‖ ^ 2)) ∧
+                          ∀ (js : List J),
+                            (1 - (List.map (fun j => 1 - RTwo.Resolution.flags P e j) js).prod) *
+                                (W * p.cut (u.g - u.scale * l)) =
+                              0
+RTwo.both_positive {C V D top l : ℝ} {a : ℕ} (u : ROne.Uniform) (z : ROne.Schedule C a u.t) (hl : 0 < l)
+  (small : l < RTwo.physicalRadius u V top D z) : 0 < u.g - u.scale * l ∧ 0 < 1 - RTwo.comparisonFee u V top D z * l
+RTwo.comparison_from_balls.{u_1, u_2, u_3, u_4, u_5} {I : Type u_1} {J : Type u_2} {K : Type u_3} {K₀ : Type u_4}
+  [Fintype I] [DecidableEq I] [Fintype J] [DecidableEq J] [Fintype K] [DecidableEq K] [Fintype K₀] {H : Type u_5}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] [FiniteDimensional ℂ H]
+  (u : ROne.Uniform) {V₀ top D C₀ : ℝ} {a : ℕ} (z : ROne.Schedule C₀ a u.t) (ha : 4 * u.d ≤ a)
+  (hc : RTwo.stepFee V₀ u.d u.g top ≤ C₀) (hk : 1 ≤ u.k) {l : ℝ} (hl : 0 < l) (hD : 0 ≤ D)
+  (hsmall : l < RTwo.physicalRadius u V₀ top D z) (Gs : ROne.Geometry J (H →L[ℂ] H)) (net : RTwo.Net Gs)
+  (gs : ROne.Growth Gs V₀ u.d) (dist : ∀ (i j : J), i ≠ j → 0 < Gs.d i j) {P : K₀ → H →L[ℂ] H} (res : RTwo.Resolution P)
+  (e : K₀ → J → ℝ) (site : ∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ Gs.loc j 0) (gt : u.g ≤ top)
+  (levels : ∀ (k : K₀) (j : J), e k j = 0 ∨ u.g ≤ e k j ∧ e k j ≤ top) (G : ROne.Geometry I (H →L[ℂ] H))
+  (hg : ROne.Exhausts G) (growth : ROne.Growth G u.V u.d) (C : I → H →L[ℂ] H) (center : I → J)
+  (metricEq : ∀ (i j : I), G.d i j = Gs.d (center i) (center j))
+  (frame : ROne.SiteFrame G C center (RTwo.Resolution.flags P e) Gs.loc u.m) (p : ROne.BasisData K (H →L[ℂ] H))
+  (ν : I → ℝ) (χ : ℝ → ℝ) (hν : ∀ (i : I), u.g ≤ ν i) (hup : ∀ (i : I), ν i ≤ top)
+  (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i))
+  (down : ∀ (i : I), RTwo.siteH P e (center i) * C i = 0) (hf : ∀ (t : ℝ), 1 < |t| → χ t = 0)
+  (n : ROne.Restricted G C center (res.joint e) u.c (u.refCost l (u.scale * l)))
+  (w : ROne.Restricted G C center (res.joint e) u.c (u.refCost l u.η))
+  (en : ROne.Shells G.loc ((p.band ν χ (u.scale * l)) C - n.R n.H) 0 u.c (u.errCost l (u.scale * l)))
+  (ew : ROne.Shells G.loc ((p.band ν χ u.η) C - w.R w.H) 0 u.c (u.errCost l u.η))
+  (prop : ROne.BallPropagation G.loc (p.band ν χ u.η) u.p u.c u.B) {E : K → H →L[ℂ] H} (sp : RTwo.Resolution E)
+  (al : RTwo.Aligned p E) (T : J → H →L[ℂ] H) (q : ℝ) (pert : ROne.Col Gs.loc (RTwo.driveWeight u) T (D * l))
+  (energy : (RTwo.spectral E) p.E = RTwo.shifted (∑ j, RTwo.siteH P e j + ∑ j, T j) q) (V : H →L[ℂ] H)
+  (hv : star V * V = 1) (hv' : V * star V = 1) :
+  ∃ T₁ T₂ W,
+    ROne.InverseData G u.w₁ (n.reference frame).matrix T₁ (u.price l (u.scale * l) u.s) ∧
+      ROne.InverseData G u.w₂ (w.reference frame).matrix T₂ (u.price l u.η u.t) ∧
+        have Y := (1 + T₁).mulVec ((p.band ν χ (u.scale * l)) C);
+        have L := (p.band ν χ u.η) Y;
+        have Z := (1 + T₂).mulVec L;
+        have r := (ROne.gather C center).mulVec Z;
+        have δ := u.finalCost * l ^ u.k * Real.exp z.b;
+        ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k) ∧
+          ROne.Col G.loc u.w₂ (Z - C) (u.zCost * l ^ u.k) ∧
+            (∀ (i : I), L i * p.cut (u.g - u.scale * l) = 0) ∧
+              (∀ (j : J), r j * p.cut (u.g - u.scale * l) = 0) ∧
+                star W * W = 1 ∧
+                  W * star W = 1 ∧
+                    RTwo.Stops Gs z u.g top δ (RTwo.Resolution.flags P e) r W ∧
+                      RTwo.FlowWitness Gs z W (RTwo.flowFee z V₀ u.d * δ) ∧
+                        have U := W * V;
+                        have a_1 := u.g - u.scale * l;
+                        have K' := star V * (RTwo.spectral E) p.E * V;
+                        have lowProj := (star V * (RTwo.spectral E) fun k => if p.E k < a_1 then 1 else 0) * V;
+                        star U * U = 1 ∧
+                          U * star U = 1 ∧
+                            0 < a_1 ∧
+                              0 < 1 - RTwo.comparisonFee u V₀ top D z * l ∧
+                                (∀ (ψ : H),
+                                    (1 - RTwo.comparisonFee u V₀ top D z * l) *
+                                        RTwo.form ((star U * ∑ j, RTwo.siteH P e j) * U) ψ ≤
+                                      RTwo.form K' ψ) ∧
+                                  ∀ (js : List J),
+                                    (1 - (List.map (fun j => 1 - RTwo.Resolution.flags P e j) js).prod) * U * lowProj =
+                                      0
+RTwo.coord_aligned.{u_1, u_2} {K : Type u_1} {H : Type u_2} [Fintype K] [DecidableEq K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] (b : OrthonormalBasis K ℂ H) (f : K → ℝ)
+  (pos : ∀ (k : K), 0 ≤ f k) : RTwo.Aligned (RTwo.readBasis b f pos) (RTwo.lineProj b)
+RTwo.line_resolution.{u_1, u_2} {K : Type u_1} {H : Type u_2} [Fintype K] [DecidableEq K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] (b : OrthonormalBasis K ℂ H) :
+  RTwo.Resolution (RTwo.lineProj b)
+RTwo.at_bottom.{u_1, u_2} {K : Type u_1} {H : Type u_2} [Fintype K] [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {P : K → H →L[ℂ] H} {e : K → ℝ} (sp : RTwo.Resolution P) (i : K) (hi : P i ≠ 0)
+  (low : ∀ (k : K), e i ≤ e k) : RTwo.Ground ((RTwo.spectral P) e) (e i)
+RTwo.finite_resolution.{u_2} {H : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [FiniteDimensional ℂ H] (B : H →L[ℂ] H) (adj : star B = B) : ∃ b e, (RTwo.spectral (RTwo.lineProj b)) e = B
+RTwo.centered_coordinates.{u_2} {H : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [FiniteDimensional ℂ H] [Nontrivial H] (B : H →L[ℂ] H) (adj : star B = B) :
+  ∃ m p E,
+    RTwo.Ground B m ∧
+      RTwo.Resolution E ∧
+        RTwo.Aligned p E ∧
+          (∀ (k : Fin (Module.finrank ℂ H)), E k ≠ 0) ∧ (∃ k, p.E k = 0) ∧ (RTwo.spectral E) p.E = RTwo.shifted B (-m)
+RTwo.window_data.{u_1, u_2} {K : Type u_1} {H : Type u_2} [Fintype K] [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {P : K → H →L[ℂ] H} {e : K → ℝ} {a : ℝ} {R : H →L[ℂ] H} (sp : RTwo.Resolution P) (hr : star R = R)
+  (incl : R * RTwo.cutBelow P e a = RTwo.cutBelow P e a) :
+  LowWindow.Data (RTwo.realOp ((RTwo.spectral P) e)) (RTwo.realOp R) (RTwo.realOp (RTwo.cutBelow P e a)) a
+RTwo.no_pollution.{u_1, u_2} {K : Type u_1} {H : Type u_2} [Fintype K] [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] {P : K → H →L[ℂ] H} {e : K → ℝ} {a t : ℝ} {R : H →L[ℂ] H} (sp : RTwo.Resolution P) (hr : star R = R)
+  (incl : R * RTwo.cutBelow P e a = RTwo.cutBelow P e a) (lt : t < a) (x : H) :
+  ((RTwo.spectral P) e) x = t • x ↔ R x = x ∧ R (((RTwo.spectral P) e) x) = t • x
+RTwo.padded_exact.{u_1, u_3} {K : Type u_1} {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  {R : H →L[ℂ] H} {a t : ℝ} [CompleteSpace H] [Fintype K] {P : K → H →L[ℂ] H} {e : K → ℝ} (sp : RTwo.Resolution P)
+  (hr : star R = R) (idR : R * R = R) (incl : R * RTwo.cutBelow P e a = RTwo.cutBelow P e a) (lt : t < a) (x : H) :
+  ((RTwo.spectral P) e) x = t • x ↔ (RTwo.padded R ((RTwo.spectral P) e) a) x = t • x
+RTwo.compression_function.{u_1, u_2, u_3} {K : Type u_1} {J : Type u_2} {H : Type u_3} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] {R : H →L[ℂ] H} {a : ℝ} [CompleteSpace H] [Fintype K] [Fintype J] {P : K → H →L[ℂ] H}
+  {e : K → ℝ} {Q : J → H →L[ℂ] H} {d : J → ℝ} (sp : RTwo.Resolution P) (sq : RTwo.Resolution Q) (hr : star R = R)
+  (idR : R * R = R) (incl : R * RTwo.cutBelow P e a = RTwo.cutBelow P e a)
+  (hd : (RTwo.spectral Q) d = RTwo.padded R ((RTwo.spectral P) e) a) (f : ℝ → ℝ) (supp : ∀ (t : ℝ), a ≤ t → f t = 0) :
+  (RTwo.spectral P) (f ∘ e) = (RTwo.spectral Q) (f ∘ d)
+RTwo.real_of_resolution.{u_1, u_2} {K : Type u_1} {H : Type u_2} [Fintype K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {P : K → H →L[ℂ] H} [FiniteDimensional ℂ H] (sp : RTwo.Resolution P)
+  (e : K → ℝ) (f : ℝ → ℝ) : RTwo.calcReal ((RTwo.spectral P) e) f = (RTwo.spectral P) (f ∘ e)
+RTwo.calc_pull.{u_2} {H : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {B : H →L[ℂ] H}
+  [FiniteDimensional ℂ H] (hb : star B = B) {U : H →L[ℂ] H} (hu : star U * U = 1) (hu' : U * star U = 1) (f : ℝ → ℝ) :
+  RTwo.calcReal (star U * B * U) f = star U * RTwo.calcReal B f * U
+RTwo.compression_exact.{u_2} {H : Type u_2} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {a : ℝ}
+  {B R : H →L[ℂ] H} [FiniteDimensional ℂ H] (hb : star B = B) (hr : star R = R) (idR : R * R = R)
+  (incl : R * RTwo.calcReal B (RTwo.inWindow a) = RTwo.calcReal B (RTwo.inWindow a)) :
+  (∀ t < a, ∀ (x : H), B x = t • x ↔ R x = x ∧ R (B x) = t • x) ∧
+    (∀ (f : ℝ → ℝ), (∀ (t : ℝ), a ≤ t → f t = 0) → RTwo.calcReal B f = RTwo.calcReal (RTwo.padded R B a) f) ∧
+      ∀ b < a, RTwo.calcReal B (RTwo.closedWindow b) = RTwo.calcReal (RTwo.padded R B a) (RTwo.closedWindow b)
+RTwo.mode_spec.{u_4} {H : Type u_4} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  [FiniteDimensional ℂ H] [Nontrivial H] {A : H →L[ℂ] H} (adj : star A = A) :
+  RTwo.Ground A (RTwo.minEnergy adj) ∧
+    RTwo.Resolution (RTwo.modeLines adj) ∧
+      RTwo.Aligned (RTwo.modes adj) (RTwo.modeLines adj) ∧
+        (∀ (k : Fin (Module.finrank ℂ H)), RTwo.modeLines adj k ≠ 0) ∧
+          (∃ k, (RTwo.modes adj).E k = 0) ∧
+            (RTwo.spectral (RTwo.modeLines adj)) (RTwo.modes adj).E = RTwo.shifted A (-RTwo.minEnergy adj)
+RTwo.transfer_action.{u_1, u_4} {I : Type u_1} {H : Type u_4} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H] {A : H →L[ℂ] H} (adj : star A = A) (ν : I → ℝ) (χ : ℝ → ℝ)
+  (w : ℝ) (X : I → H →L[ℂ] H) (i : I) {t : ℝ} (eq : RTwo.bracket A (X i) = t • X i) :
+  (RTwo.energyFilter adj ν χ w) X i = χ ((t + ν i) / w) • X i
+RTwo.transition_sum.{u_1, u_3, u_4} {I : Type u_1} {K : Type u_3} {H : Type u_4} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H] {A : H →L[ℂ] H} (adj : star A = A)
+  (ν : I → ℝ) (χ : ℝ → ℝ) (w : ℝ) [Fintype K] {P : K → H →L[ℂ] H} {e : K → ℝ} (sp : RTwo.Resolution P)
+  (eq : (RTwo.spectral P) e = A) (X : I → H →L[ℂ] H) (i : I) :
+  (RTwo.energyFilter adj ν χ w) X i = ∑ k, ∑ l, χ ((e k - e l + ν i) / w) • (P k * X i * P l)
+RTwo.retain_proj.{u_1, u_2, u_3} {K : Type u_1} {J : Type u_2} {H : Type u_3} [Fintype K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] {P : K → H →L[ℂ] H} (sp : RTwo.Resolution P) (e : K → J → ℝ) (js : List J) :
+  star (RTwo.retain P e js) = RTwo.retain P e js ∧ RTwo.retain P e js * RTwo.retain P e js = RTwo.retain P e js
+RTwo.compression_rotated.{u_3} {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  {B U R : H →L[ℂ] H} {a : ℝ} [FiniteDimensional ℂ H] (hb : star B = B) (hu : star U * U = 1) (hu' : U * star U = 1)
+  (hr : star R = R) (idR : R * R = R) (kill : (1 - R) * U * RTwo.calcReal B (RTwo.inWindow a) = 0) :
+  have F := U * B * star U;
+  (∀ t < a, ∀ (x : H), F x = t • x ↔ R x = x ∧ R (F x) = t • x) ∧
+    (∀ (f : ℝ → ℝ), (∀ (t : ℝ), a ≤ t → f t = 0) → RTwo.calcReal F f = RTwo.calcReal (RTwo.padded R F a) f) ∧
+      ∀ b < a,
+        U * RTwo.calcReal B (RTwo.closedWindow b) * star U = RTwo.calcReal (RTwo.padded R F a) (RTwo.closedWindow b)
+RTwo.spectral_return.{u_3} {H : Type u_3} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H]
+  {B U : H →L[ℂ] H} [FiniteDimensional ℂ H] [Nontrivial H] (adj : star B = B) (hu : star U * U = 1)
+  (hu' : U * star U = 1) :
+  have h := ⋯;
+  have K' := RTwo.shifted B (-RTwo.minEnergy adj);
+  star U * (RTwo.spectral (RTwo.modeLines h)) (RTwo.modes h).E * U = K' ∧
+    ∀ (f : ℝ → ℝ), star U * (RTwo.spectral (RTwo.modeLines h)) (f ∘ (RTwo.modes h).E) * U = RTwo.calcReal K' f
+RTwo.physical_from_balls.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K₀ : Type u_3} [Fintype I] [DecidableEq I]
+  [Fintype J] [DecidableEq J] [Fintype K₀] {H : Type u_4} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [Nontrivial H] [FiniteDimensional ℂ H] (u : ROne.Uniform) {V₀ top D : ℝ} (hk : 1 ≤ u.k) {l : ℝ}
+  (hl : 0 < l) (hD : 0 ≤ D) (hsmall : l < RTwo.physicalRadius u V₀ top D (RTwo.chooseSchedule V₀ u.d u.g top ⋯))
+  (Gs : ROne.Geometry J (H →L[ℂ] H)) (net : RTwo.Net Gs) (gs : ROne.Growth Gs V₀ u.d)
+  (dist : ∀ (i j : J), i ≠ j → 0 < Gs.d i j) {P : K₀ → H →L[ℂ] H} (res : RTwo.Resolution P) (e : K₀ → J → ℝ)
+  (site : ∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ Gs.loc j 0) (gt : u.g ≤ top)
+  (levels : ∀ (k : K₀) (j : J), e k j = 0 ∨ u.g ≤ e k j ∧ e k j ≤ top) (G : ROne.Geometry I (H →L[ℂ] H))
+  (hg : ROne.Exhausts G) (growth : ROne.Growth G u.V u.d) (C : I → H →L[ℂ] H) (center : I → J)
+  (metricEq : ∀ (i j : I), G.d i j = Gs.d (center i) (center j))
+  (frame : ROne.SiteFrame G C center (RTwo.Resolution.flags P e) Gs.loc u.m) (A V : H →L[ℂ] H) (adj : star A = A)
+  (hv : star V * V = 1) (hv' : V * star V = 1) (ν : I → ℝ) (χ : ℝ → ℝ) (hν : ∀ (i : I), u.g ≤ ν i)
+  (hup : ∀ (i : I), ν i ≤ top) (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i))
+  (down : ∀ (i : I), RTwo.siteH P e (center i) * C i = 0) (hf : ∀ (t : ℝ), 1 < |t| → χ t = 0)
+  (n : ROne.Restricted G C center (res.joint e) u.c (u.refCost l (u.scale * l)))
+  (w : ROne.Restricted G C center (res.joint e) u.c (u.refCost l u.η))
+  (en : ROne.Shells G.loc ((RTwo.energyFilter ⋯ ν χ (u.scale * l)) C - n.R n.H) 0 u.c (u.errCost l (u.scale * l)))
+  (ew : ROne.Shells G.loc ((RTwo.energyFilter ⋯ ν χ u.η) C - w.R w.H) 0 u.c (u.errCost l u.η))
+  (prop : ROne.BallPropagation G.loc (RTwo.energyFilter ⋯ ν χ u.η) u.p u.c u.B) (T : J → H →L[ℂ] H) (q : ℝ)
+  (pert : ROne.Col Gs.loc (RTwo.driveWeight u) T (D * l))
+  (rot : V * A * star V = RTwo.shifted (∑ j, RTwo.siteH P e j + ∑ j, T j) q) :
+  have z := RTwo.chooseSchedule V₀ u.d u.g top ⋯;
+  have F := RTwo.energyFilter ⋯ ν χ;
+  ∃ T₁ T₂ W,
+    ROne.InverseData G u.w₁ (n.reference frame).matrix T₁ (u.price l (u.scale * l) u.s) ∧
+      ROne.InverseData G u.w₂ (w.reference frame).matrix T₂ (u.price l u.η u.t) ∧
+        have Y := (1 + T₁).mulVec ((F (u.scale * l)) C);
+        have L := (F u.η) Y;
+        have Z := (1 + T₂).mulVec L;
+        have r := (ROne.gather C center).mulVec Z;
+        have δ := u.finalCost * l ^ u.k * Real.exp z.b;
+        ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k) ∧
+          ROne.Col G.loc u.w₂ (Z - C) (u.zCost * l ^ u.k) ∧
+            (∀ (i : I),
+                L i *
+                    RTwo.calcReal (V * RTwo.shifted A (-RTwo.minEnergy adj) * star V)
+                      (RTwo.inWindow (u.g - u.scale * l)) =
+                  0) ∧
+              (∀ (j : J),
+                  r j *
+                      RTwo.calcReal (V * RTwo.shifted A (-RTwo.minEnergy adj) * star V)
+                        (RTwo.inWindow (u.g - u.scale * l)) =
+                    0) ∧
+                star W * W = 1 ∧
+                  W * star W = 1 ∧
+                    RTwo.Stops Gs z u.g top δ (RTwo.Resolution.flags P e) r W ∧
+                      RTwo.FlowWitness Gs z W (RTwo.flowFee z V₀ u.d * δ) ∧
+                        have U := W * V;
+                        have a := u.g - u.scale * l;
+                        have K' := RTwo.shifted A (-RTwo.minEnergy adj);
+                        RTwo.Ground A (RTwo.minEnergy adj) ∧
+                          star U * U = 1 ∧
+                            U * star U = 1 ∧
+                              0 < a ∧
+                                0 < 1 - RTwo.comparisonFee u V₀ top D z * l ∧
+                                  (∀ (ψ : H),
+                                      (1 - RTwo.comparisonFee u V₀ top D z * l) *
+                                          RTwo.form ((star U * ∑ j, RTwo.siteH P e j) * U) ψ ≤
+                                        RTwo.form K' ψ) ∧
+                                    ∀ (js : List J),
+                                      have R := RTwo.retain P e js;
+                                      have B := U * K' * star U;
+                                      (1 - R) * U * RTwo.calcReal K' (RTwo.inWindow a) = 0 ∧
+                                        (∀ t < a, ∀ (x : H), B x = t • x ↔ R x = x ∧ R (B x) = t • x) ∧
+                                          (∀ (f : ℝ → ℝ),
+                                              (∀ (t : ℝ), a ≤ t → f t = 0) →
+                                                RTwo.calcReal B f = RTwo.calcReal (RTwo.padded R B a) f) ∧
+                                            ∀ b < a,
+                                              U * RTwo.calcReal K' (RTwo.closedWindow b) * star U =
+                                                RTwo.calcReal (RTwo.padded R B a) (RTwo.closedWindow b)
+RTwo.free_cut.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {H : Type u_3} [Fintype J] [Fintype K]
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {P : K → H →L[ℂ] H} {e : K → J → ℝ} {g : ℝ}
+  (sp : RTwo.Resolution P) (pos : ∀ (k : K) (j : J), 0 ≤ e k j) (gap : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j)
+  (hg : 0 < g) [FiniteDimensional ℂ H] (js : List J) (all : ∀ (j : J), j ∈ js) :
+  RTwo.calcReal (∑ j, RTwo.siteH P e j) (RTwo.inWindow g) = RTwo.retain P e js
+RTwo.zero_coupling.{u_1, u_2, u_3} {J : Type u_1} {K : Type u_2} {H : Type u_3} [Fintype J] [Fintype K]
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {P : K → H →L[ℂ] H} {e : K → J → ℝ} {g : ℝ}
+  (sp : RTwo.Resolution P) (pos : ∀ (k : K) (j : J), 0 ≤ e k j) (gap : ∀ (k : K) (j : J), e k j = 0 ∨ g ≤ e k j)
+  (hg : 0 < g) [FiniteDimensional ℂ H] [Nontrivial H] (good : ∃ k, P k ≠ 0 ∧ ∀ (j : J), e k j = 0) (js : List J)
+  (all : ∀ (j : J), j ∈ js) :
+  have B := ∑ j, RTwo.siteH P e j;
+  have R := RTwo.retain P e js;
+  ∃ (adj : star B = B),
+    RTwo.minEnergy adj = 0 ∧
+      RTwo.shifted B (-RTwo.minEnergy adj) = B ∧
+        RTwo.calcReal B (RTwo.inWindow g) = R ∧
+          (∀ t < g, ∀ (x : H), B x = t • x ↔ R x = x ∧ R (B x) = t • x) ∧
+            (∀ (f : ℝ → ℝ), (∀ (t : ℝ), g ≤ t → f t = 0) → RTwo.calcReal B f = RTwo.calcReal (RTwo.padded R B g) f) ∧
+              ∀ b < g, RTwo.calcReal B (RTwo.closedWindow b) = RTwo.calcReal (RTwo.padded R B g) (RTwo.closedWindow b)
+RTwo.stable_multiplier.{u_1, u_2} {K : Type u_1} {M : Type u_2} [Fintype K] [AddCommGroup M] [Module ℝ M]
+  (L : M →ₗ[ℝ] M) (S : M → Prop) (zero : S 0) (add : ∀ {x y : M}, S x → S y → S (x + y))
+  (scalar : ∀ {x : M}, S x → ∀ (a : ℝ), S (a • x)) (stable : ∀ {x : M}, S x → S (L x)) (r : K → ℝ) (D : Finset ℝ)
+  (v : K → M) (eigen : ∀ (i : K), L (v i) = r i • v i) (allowed : ∀ (i : K), v i ≠ 0 → r i ∈ D) (inside : S (∑ i, v i))
+  (f : ℝ → ℝ) : S (∑ i, f (r i) • v i)
+RTwo.invariant_filter.{u_4, u_5} {I : Type u_4} {H : Type u_5} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H] {B : H →L[ℂ] H} (adj : star B = B) (ν : I → ℝ) (χ : ℝ → ℝ)
+  (w : ℝ) (X : I → H →L[ℂ] H) (i : I) (S : (H →L[ℂ] H) → Prop) (zero : S 0)
+  (add : ∀ {x y : H →L[ℂ] H}, S x → S y → S (x + y)) (scalar : ∀ {x : H →L[ℂ] H}, S x → ∀ (a : ℝ), S (a • x))
+  (stable : ∀ {x : H →L[ℂ] H}, S x → S (RTwo.bracket B x)) (inside : S (X i)) : S ((RTwo.energyFilter adj ν χ w) X i)
+RTwo.preserve_region.{u_1, u_2, u_4} {J : Type u_1} {K : Type u_2} {A : Type u_4} [NormedRing A] [StarRing A]
+  {Q : J → A} (p : ROne.Joint K Q) {D : A} {X S : Finset J} (sub : X ⊆ S) (adj : star D = D)
+  (self : ∀ (f : K → ℝ), star (p.diag f) = p.diag f) (block : Commute D (p.good X))
+  (outside : ∀ j ∉ X, Commute D (Q j)) : Commute D (p.good S)
+RTwo.referenceH_preserves.{u_1, u_2, u_3, u_5} {J : Type u_1} {K : Type u_2} {T : Type u_3} [DecidableEq J] [Fintype T]
+  {H : Type u_5} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [Fintype K] {P : K → H →L[ℂ] H}
+  (res : RTwo.Resolution P) (e : K → J → ℝ) (X : T → Finset J) (D : T → H →L[ℂ] H) (adj : ∀ (t : T), star (D t) = D t)
+  (block : ∀ (t : T), Commute (D t) ((res.joint e).good (X t)))
+  (outside : ∀ (t : T), ∀ j ∉ X t, Commute (D t) (RTwo.Resolution.flags P e j)) (S : Finset J) :
+  Commute (RTwo.referenceH P e X D S) ((res.joint e).good S)
+RTwo.local_part.{u_1, u_2, u_4} {J : Type u_1} {K : Type u_2} {A : Type u_4} [NormedRing A] {Q : J → A}
+  (p : ROne.Joint K Q) [Fintype J] [Fintype K] {G : ROne.Geometry J A} {e : K → J → ℝ} (onsite : RTwo.OnSite G p e)
+  (bits : ∀ (i : J) (k : K), p.bad i k = RTwo.flag (e k i)) (i : J) (r : ℕ) {j : J} (hj : j ∈ ROne.ball G i r) :
+  p.part (ROne.ball G i r) j ∈ G.loc i r
+RTwo.filter_inside.{u_1, u_5} {I : Type u_1} {H : Type u_5} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H] {A Q : H →L[ℂ] H} {C : I → H →L[ℂ] H} (adj : star A = A)
+  (ν : I → ℝ) (χ : ℝ → ℝ) (w : ℝ) (i : I) (M : Subring (H →L[ℂ] H))
+  (scalar : ∀ {v : H →L[ℂ] H}, v ∈ M → ∀ (t : ℝ), t • v ∈ M) (ha : A ∈ M) (hC : C i ∈ M) (comm : Commute A Q)
+  (kill : C i * Q = 0) : (RTwo.energyFilter adj ν χ w) C i ∈ M ∧ (RTwo.energyFilter adj ν χ w) C i * Q = 0
+RTwo.build_restricted.{u_1, u_2, u_3, u_4, u_5} {I : Type u_1} {J : Type u_2} {K : Type u_3} {T : Type u_4}
+  {H : Type u_5} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H]
+  {C : I → H →L[ℂ] H} [Fintype J] [DecidableEq J] [Fintype K] [Fintype T] {P : K → H →L[ℂ] H}
+  (Gs : ROne.Geometry J (H →L[ℂ] H)) (res : RTwo.Resolution P) (e : K → J → ℝ) (X : T → Finset J) (D : T → H →L[ℂ] H)
+  (adj : ∀ (t : T), star (D t) = D t) (center : I → J) (ν : I → ℝ) (χ : ℝ → ℝ) (w : ℝ) [Fintype I]
+  {G : ROne.Geometry I (H →L[ℂ] H)} {m L c : ℝ} (net : RTwo.Net Gs) (onsite : RTwo.OnSite Gs (res.joint e) e)
+  (frame : ROne.SiteFrame G C center (RTwo.Resolution.flags P e) Gs.loc m)
+  (block : ∀ (t : T), Commute (D t) ((res.joint e).good (X t)))
+  (outside : ∀ (t : T), ∀ j ∉ X t, Commute (D t) (RTwo.Resolution.flags P e j))
+  (support : ∀ (t : T) (i : J) (r : ℕ), X t ⊆ ROne.ball Gs i r → D t ∈ Gs.loc i r)
+  (metricEq : ∀ (i j : I), G.d i j = Gs.d (center i) (center j))
+  (size :
+    ∀ (h : ℕ) (i : I),
+      ‖RTwo.refPath Gs res e X D adj center ν χ w C (h + 1) i - RTwo.refPath Gs res e X D adj center ν χ w C h i‖ ≤
+        L * Real.exp (-(c * √↑h))) :
+  ∃ n, n.R n.H = (RTwo.energyFilter ⋯ ν χ w) C ∧ n.R = RTwo.refPath Gs res e X D adj center ν χ w C
+RTwo.contact_column.{u_1, u_2, u_3} {J : Type u_1} {T : Type u_2} {A : Type u_3} [NormedRing A] (G : ROne.Geometry J A)
+  [Fintype T] [DecidableEq J] (X : T → Finset J) (D : T → A) {μ L : ℝ} (cost : RTwo.Contact G X D μ L) [Fintype J]
+  (u : ROne.Uniform) (hm : 0 < μ) (hl : 0 ≤ L) (nonempty : ∀ (t : T), (X t).Nonempty)
+  (support : ∀ (t : T) (i : J) (r : ℕ), X t ⊆ ROne.ball G i r → D t ∈ G.loc i r) :
+  ∃ Y, ∑ j, Y j = ∑ t, D t ∧ ROne.Col G.loc (RTwo.driveWeight u) Y (RTwo.anchorFee u.s μ * L)
+RTwo.filter_shift.{u_1, u_6} {I : Type u_1} {H : Type u_6} [NormedAddCommGroup H] [InnerProductSpace ℂ H]
+  [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H] {B : H →L[ℂ] H} (adj : star B = B) (t : ℝ) (ν : I → ℝ)
+  (χ : ℝ → ℝ) (w : ℝ) : RTwo.energyFilter ⋯ ν χ w = RTwo.energyFilter adj ν χ w
+RTwo.ball_propagation.{u_1, u_2, u_3, u_4, u_6} {I : Type u_1} {J : Type u_2} {K : Type u_3} {T : Type u_4}
+  {H : Type u_6} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H]
+  [Fintype J] [DecidableEq J] [Fintype K] [Fintype T] {P : K → H →L[ℂ] H} (Gs : ROne.Geometry J (H →L[ℂ] H))
+  (res : RTwo.Resolution P) (e : K → J → ℝ) (X : T → Finset J) (D : T → H →L[ℂ] H) (adj : ∀ (t : T), star (D t) = D t)
+  (center : I → J) (ν : I → ℝ) (χ : ℝ → ℝ) (w : ℝ) {G : ROne.Geometry I (H →L[ℂ] H)} (net : RTwo.Net Gs)
+  (matchLoc : ∀ (i : I) (r : ℕ), G.loc i r = Gs.loc (center i) r) (onsite : RTwo.OnSite Gs (res.joint e) e)
+  (support : ∀ (t : T) (i : J) (r : ℕ), X t ⊆ ROne.ball Gs i r → D t ∈ Gs.loc i r) {p : ℕ} {c L : ℝ}
+  (bound :
+    ∀ (Y : I → H →L[ℂ] H) (r : ℕ) (m : ℝ),
+      (∀ (i : I), Y i ∈ G.loc i r) →
+        0 ≤ m →
+          (∀ (i : I), ‖Y i‖ ≤ m) →
+            RTwo.Increment (RTwo.ballPath Gs res e X D adj center ν χ w Y r) c (L * (↑r + 1) ^ p * m)) :
+  ROne.BallPropagation G.loc (RTwo.energyFilter ⋯ ν χ w) p c L
+RTwo.pair_shells.{u_1, u_2, u_3, u_4, u_6} {I : Type u_1} {J : Type u_2} {K : Type u_3} {T : Type u_4} {H : Type u_6}
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H] [Fintype J]
+  [DecidableEq J] [Fintype K] [Fintype T] {P : K → H →L[ℂ] H} (Gs : ROne.Geometry J (H →L[ℂ] H))
+  (res : RTwo.Resolution P) (e : K → J → ℝ) (X : T → Finset J) (D : T → H →L[ℂ] H) (adj : ∀ (t : T), star (D t) = D t)
+  (center : I → J) (ν : I → ℝ) (χ : ℝ → ℝ) (w : ℝ) {G : ROne.Geometry I (H →L[ℂ] H)} (net : RTwo.Net Gs)
+  (matchLoc : ∀ (i : I) (r : ℕ), G.loc i r = Gs.loc (center i) r) (onsite : RTwo.OnSite Gs (res.joint e) e)
+  (support : ∀ (t : T) (i : J) (r : ℕ), X t ⊆ ROne.ball Gs i r → D t ∈ Gs.loc i r) {c L : ℝ} (F : T → H →L[ℂ] H)
+  (af : ∀ (t : T), star (F t) = F t) (sf : ∀ (t : T) (i : J) (r : ℕ), X t ⊆ ROne.ball Gs i r → F t ∈ Gs.loc i r)
+  {Y : I → H →L[ℂ] H} (mem : ∀ (i : I), Y i ∈ G.loc i 0)
+  (bound :
+    RTwo.Increment (RTwo.ballPath Gs res e X F af center ν χ w Y 0 - RTwo.ballPath Gs res e X D adj center ν χ w Y 0) c
+      L) :
+  ROne.Shells G.loc ((RTwo.energyFilter ⋯ ν χ w) Y - (RTwo.energyFilter ⋯ ν χ w) Y) 0 c L
+RTwo.row_frame.{u_1, u_2, u_4, u_5} {I : Type u_1} {J : Type u_2} (center : I → J) [Fintype I] [DecidableEq J]
+  {H : Type u_4} {K : Type u_5} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] {C : I → H →L[ℂ] H}
+  [Fintype K] {P : K → H →L[ℂ] H} {G : ROne.Geometry J (H →L[ℂ] H)} (net : RTwo.Net G) (res : RTwo.Resolution P)
+  (e : K → J → ℝ) {m : ℝ} (hm : 0 ≤ m) (count : ∀ (j : J), ↑{i | center i = j}.card ≤ m)
+  (inside : ∀ (i : I), C i ∈ G.loc (center i) 0)
+  (frame : ∀ (j : J), ∑ i with center i = j, star (C i) * C i = RTwo.Resolution.flags P e j) (ν : I → ℝ)
+  (hν : ∀ (i : I), 0 < ν i) (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i)) :
+  ROne.SiteFrame (RTwo.rowsAt G center) C center (RTwo.Resolution.flags P e) G.loc m
+RTwo.from_increments.{u_1, u_2, u_3, u_4, u_5} {I : Type u_1} {J : Type u_2} {K₀ : Type u_3} {T : Type u_4} [Fintype I]
+  [DecidableEq I] [Fintype J] [DecidableEq J] [Fintype K₀] [Fintype T] {H : Type u_5} [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] [CompleteSpace H] [Nontrivial H] [FiniteDimensional ℂ H] (u : ROne.Uniform) {V₀ top J₀ μ : ℝ}
+  (hk : 1 ≤ u.k) {l : ℝ} (hl : 0 < l) (hj : 0 ≤ J₀) (hm : 0 < μ)
+  (hsmall : l < RTwo.physicalRadius u V₀ top (RTwo.anchorFee u.s μ * J₀) (RTwo.chooseSchedule V₀ u.d u.g top ⋯))
+  (Gs : ROne.Geometry J (H →L[ℂ] H)) (net : RTwo.Net Gs) (gs : ROne.Growth Gs V₀ u.d)
+  (dist : ∀ (i j : J), i ≠ j → 0 < Gs.d i j) {P : K₀ → H →L[ℂ] H} (res : RTwo.Resolution P) (e : K₀ → J → ℝ)
+  (site : ∀ (j : J) (t : ℝ), ∑ k with e k j = t, P k ∈ Gs.loc j 0) (gt : u.g ≤ top)
+  (levels : ∀ (k : K₀) (j : J), e k j = 0 ∨ u.g ≤ e k j ∧ e k j ≤ top) (full : ROne.Exhausts Gs)
+  (capacity : V₀ * u.m ≤ u.V) (C : I → H →L[ℂ] H) (center : I → J) (count : ∀ (j : J), ↑{i | center i = j}.card ≤ u.m)
+  (inside : ∀ (i : I), C i ∈ Gs.loc (center i) 0)
+  (sumC : ∀ (j : J), ∑ i with center i = j, star (C i) * C i = RTwo.Resolution.flags P e j) (A V : H →L[ℂ] H)
+  (adj : star A = A) (hv : star V * V = 1) (hv' : V * star V = 1) (ν : I → ℝ) (χ : ℝ → ℝ) (hν : ∀ (i : I), u.g ≤ ν i)
+  (hup : ∀ (i : I), ν i ≤ top) (eigen : ∀ (i : I), RTwo.siteH P e (center i) * star (C i) = ν i • star (C i))
+  (down : ∀ (i : I), RTwo.siteH P e (center i) * C i = 0) (hf : ∀ (t : ℝ), 1 < |t| → χ t = 0) (X : T → Finset J)
+  (D L : T → H →L[ℂ] H) (ad : ∀ (t : T), star (D t) = D t) (al : ∀ (t : T), star (L t) = L t)
+  (ne : ∀ (t : T), (X t).Nonempty) (sd : ∀ (t : T) (i : J) (r : ℕ), X t ⊆ ROne.ball Gs i r → D t ∈ Gs.loc i r)
+  (sl : ∀ (t : T) (i : J) (r : ℕ), X t ⊆ ROne.ball Gs i r → L t ∈ Gs.loc i r)
+  (block : ∀ (t : T), Commute (D t) ((res.joint e).good (X t)))
+  (outside : ∀ (t : T), ∀ j ∉ X t, Commute (D t) (RTwo.Resolution.flags P e j)) (cost : RTwo.Contact Gs X L μ (J₀ * l))
+  (q : ℝ) (rot : V * A * star V = RTwo.shifted (∑ j, RTwo.siteH P e j + ∑ t, L t) q)
+  (refSize :
+    ∀ (b : ℝ),
+      b = u.scale * l ∨ b = u.η → RTwo.Increment (RTwo.refPath Gs res e X D ad center ν χ b C) u.c (u.refCost l b))
+  (diffSize :
+    ∀ (b : ℝ),
+      b = u.scale * l ∨ b = u.η →
+        RTwo.Increment (RTwo.ballPath Gs res e X L al center ν χ b C 0 - RTwo.ballPath Gs res e X D ad center ν χ b C 0)
+          u.c (u.errCost l b))
+  (propSize :
+    ∀ (Y : I → H →L[ℂ] H) (r : ℕ) (m : ℝ),
+      (∀ (i : I), Y i ∈ Gs.loc (center i) r) →
+        0 ≤ m →
+          (∀ (i : I), ‖Y i‖ ≤ m) →
+            RTwo.Increment (RTwo.ballPath Gs res e X L al center ν χ u.η Y r) u.c (u.B * (↑r + 1) ^ u.p * m)) :
+  have z := RTwo.chooseSchedule V₀ u.d u.g top ⋯;
+  have F := RTwo.energyFilter ⋯ ν χ;
+  have G := RTwo.rowsAt Gs center;
+  ∃ (frame : ROne.SiteFrame G C center (RTwo.Resolution.flags P e) Gs.loc u.m),
+    ∃ n w T₁ T₂ W,
+      n.R = RTwo.refPath Gs res e X D ad center ν χ (u.scale * l) C ∧
+        w.R = RTwo.refPath Gs res e X D ad center ν χ u.η C ∧
+          ROne.InverseData G u.w₁ (n.reference frame).matrix T₁ (u.price l (u.scale * l) u.s) ∧
+            ROne.InverseData G u.w₂ (w.reference frame).matrix T₂ (u.price l u.η u.t) ∧
+              have Y := (1 + T₁).mulVec ((F (u.scale * l)) C);
+              have L := (F u.η) Y;
+              have Z := (1 + T₂).mulVec L;
+              have r := (ROne.gather C center).mulVec Z;
+              have δ := u.finalCost * l ^ u.k * Real.exp z.b;
+              ROne.Col G.loc u.w₁ (Y - C) (u.yCost * l ^ u.k) ∧
+                ROne.Col G.loc u.w₂ (Z - C) (u.zCost * l ^ u.k) ∧
+                  (∀ (i : I),
+                      L i *
+                          RTwo.calcReal (V * RTwo.shifted A (-RTwo.minEnergy adj) * star V)
+                            (RTwo.inWindow (u.g - u.scale * l)) =
+                        0) ∧
+                    (∀ (j : J),
+                        r j *
+                            RTwo.calcReal (V * RTwo.shifted A (-RTwo.minEnergy adj) * star V)
+                              (RTwo.inWindow (u.g - u.scale * l)) =
+                          0) ∧
+                      star W * W = 1 ∧
+                        W * star W = 1 ∧
+                          RTwo.Stops Gs z u.g top δ (RTwo.Resolution.flags P e) r W ∧
+                            RTwo.FlowWitness Gs z W (RTwo.flowFee z V₀ u.d * δ) ∧
+                              have U := W * V;
+                              have a := u.g - u.scale * l;
+                              have K' := RTwo.shifted A (-RTwo.minEnergy adj);
+                              RTwo.Ground A (RTwo.minEnergy adj) ∧
+                                star U * U = 1 ∧
+                                  U * star U = 1 ∧
+                                    0 < a ∧
+                                      0 < 1 - RTwo.comparisonFee u V₀ top (RTwo.anchorFee u.s μ * J₀) z * l ∧
+                                        (∀ (ψ : H),
+                                            (1 - RTwo.comparisonFee u V₀ top (RTwo.anchorFee u.s μ * J₀) z * l) *
+                                                RTwo.form ((star U * ∑ j, RTwo.siteH P e j) * U) ψ ≤
+                                              RTwo.form K' ψ) ∧
+                                          ∀ (js : List J),
+                                            have R := RTwo.retain P e js;
+                                            have B := U * K' * star U;
+                                            (1 - R) * U * RTwo.calcReal K' (RTwo.inWindow a) = 0 ∧
+                                              (∀ t < a, ∀ (x : H), B x = t • x ↔ R x = x ∧ R (B x) = t • x) ∧
+                                                (∀ (f : ℝ → ℝ),
+                                                    (∀ (t : ℝ), a ≤ t → f t = 0) →
+                                                      RTwo.calcReal B f = RTwo.calcReal (RTwo.padded R B a) f) ∧
+                                                  ∀ b < a,
+                                                    U * RTwo.calcReal K' (RTwo.closedWindow b) * star U =
+                                                      RTwo.calcReal (RTwo.padded R B a) (RTwo.closedWindow b)
+structure ROne.Restricted.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {A : Type u_4}
+  [NormedRing A] [Fintype I] {Q : J → A} (G : ROne.Geometry I A) (C : I → A) (center : I → J) (p : ROne.Joint K Q)
+  (c L : ℝ) : Type (max (max u_1 u_2) u_4)
+number of parameters: 13
+fields:
+  ROne.Restricted.H : ℕ
+  ROne.Restricted.S : I → ℕ → Finset J
+  ROne.Restricted.labels : ∀ (i : I) (h : ℕ) (j : I), j ∈ ROne.ball G i h ↔ center j ∈ self.S i h
+  ROne.Restricted.mono : ∀ (i : I) (h : ℕ), self.S i h ⊆ self.S i (h + 1)
+  ROne.Restricted.localPart : ∀ (i : I) (h : ℕ), ∀ j ∈ self.S i h, p.part (self.S i h) j ∈ G.loc i h
+  ROne.Restricted.R : ℕ → I → A
+  ROne.Restricted.bare : self.R 0 = C
+  ROne.Restricted.bareZero : ∀ (i : I), C i * p.good (self.S i 0) = 0
+  ROne.Restricted.zero : ∀ (h : ℕ) (i : I), self.R (h + 1) i * p.good (self.S i h) = 0
+  ROne.Restricted.inside : ∀ (h : ℕ) (i : I), self.R (h + 1) i ∈ G.loc i h
+  ROne.Restricted.home : ∀ (i : I), C i ∈ G.loc i 0
+  ROne.Restricted.size : ∀ h < self.H, ∀ (i : I), ‖self.R (h + 1) i - self.R h i‖ ≤ L * Real.exp (-(c * √↑h))
+constructor:
+  ROne.Restricted.mk.{u_1, u_2, u_3, u_4} {I : Type u_1} {J : Type u_2} {K : Type u_3} {A : Type u_4} [NormedRing A]
+    [Fintype I] {Q : J → A} {G : ROne.Geometry I A} {C : I → A} {center : I → J} {p : ROne.Joint K Q} {c L : ℝ} (H : ℕ)
+    (S : I → ℕ → Finset J) (labels : ∀ (i : I) (h : ℕ) (j : I), j ∈ ROne.ball G i h ↔ center j ∈ S i h)
+    (mono : ∀ (i : I) (h : ℕ), S i h ⊆ S i (h + 1))
+    (localPart : ∀ (i : I) (h : ℕ), ∀ j ∈ S i h, p.part (S i h) j ∈ G.loc i h) (R : ℕ → I → A) (bare : R 0 = C)
+    (bareZero : ∀ (i : I), C i * p.good (S i 0) = 0) (zero : ∀ (h : ℕ) (i : I), R (h + 1) i * p.good (S i h) = 0)
+    (inside : ∀ (h : ℕ) (i : I), R (h + 1) i ∈ G.loc i h) (home : ∀ (i : I), C i ∈ G.loc i 0)
+    (size : ∀ h < H, ∀ (i : I), ‖R (h + 1) i - R h i‖ ≤ L * Real.exp (-(c * √↑h))) : ROne.Restricted G C center p c L
+def ROne.Shells.{u_1, u_2} : {I : Type u_1} →
+  {A : Type u_2} → [inst : NormedRing A] → (I → ℕ → Subring A) → (I → A) → ℕ → ℝ → ℝ → Prop :=
+fun {I} {A} [NormedRing A] loc x r c L =>
+  ∃ H v,
+    ∑ h ∈ Finset.range H, v h = x ∧
+      (∀ h < H, ∀ (i : I), v h i ∈ loc i (r + h)) ∧ ∀ h < H, ∀ (i : I), ‖v h i‖ ≤ L * Real.exp (-(c * √↑h))
+def ROne.BallPropagation.{u_1, u_2} : {I : Type u_1} →
+  {A : Type u_2} → [inst : NormedRing A] → (I → ℕ → Subring A) → ((I → A) →+ I → A) → ℕ → ℝ → ℝ → Prop :=
+fun {I} {A} [NormedRing A] loc F p c B =>
+  ∀ (z : I → A) (r : ℕ) (m : ℝ),
+    (∀ (i : I), z i ∈ loc i r) → 0 ≤ m → (∀ (i : I), ‖z i‖ ≤ m) → ROne.Shells loc (F z) r c (B * (↑r + 1) ^ p * m)
+def ROne.Rule.{u_1, u_2} : {J : Type u_1} →
+  {A : Type u_2} →
+    [Fintype J] →
+      [inst : NormedRing A] →
+        [StarRing A] →
+          {C rate : ℝ} →
+            {a : ℕ} →
+              ROne.Schedule C a rate →
+                ℝ → (loc : J → ℕ → Subring A) → (Q : J → A) → ((J → A) → ℝ) → (ROne.LayerState loc Q → Prop) → Prop :=
+fun {J} {A} [Fintype J] [NormedRing A] [StarRing A] {C rate} {a} z N loc Q F Good =>
+  ∀ (n : ℕ) (x : ROne.LayerState loc Q),
+    Good x → ROne.Ready z n x → ∃ y D M, Good y ∧ ROne.Move N x y D M ∧ ROne.Estimate z F n x y M
+structure ROne.Estimate.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] {loc : J → ℕ → Subring A}
+  {Q : J → A} {C rate : ℝ} {a : ℕ} (z : ROne.Schedule C a rate) (F : (J → A) → ℝ) (n : ℕ) (x y : ROne.LayerState loc Q)
+  (M : Matrix J J A) : Prop
+number of parameters: 15
+fields:
+  ROne.Estimate.norm : ∀ (v : J → A), F (M.mulVec v) ≤ (1 + C * z.radius n ^ a * x.size) * F v
+  ROne.Estimate.small : y.size ≤ C * z.radius n ^ a * (x.size ^ 2 + x.tail (z.radius n / 4))
+  ROne.Estimate.far : ∀ (r : ℝ),
+      120 * z.radius n ≤ r →
+        y.tail r ≤ C * r ^ a * (x.tail (r / 4) + x.size * Real.exp (-(z.u n * r / (64 * z.radius n))))
+constructor:
+  ROne.Estimate.mk.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] {loc : J → ℕ → Subring A}
+    {Q : J → A} {C rate : ℝ} {a : ℕ} {z : ROne.Schedule C a rate} {F : (J → A) → ℝ} {n : ℕ}
+    {x y : ROne.LayerState loc Q} {M : Matrix J J A}
+    (norm : ∀ (v : J → A), F (M.mulVec v) ≤ (1 + C * z.radius n ^ a * x.size) * F v)
+    (small : y.size ≤ C * z.radius n ^ a * (x.size ^ 2 + x.tail (z.radius n / 4)))
+    (far :
+      ∀ (r : ℝ),
+        120 * z.radius n ≤ r →
+          y.tail r ≤ C * r ^ a * (x.tail (r / 4) + x.size * Real.exp (-(z.u n * r / (64 * z.radius n))))) :
+    ROne.Estimate z F n x y M
+structure ROne.Move.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] [StarRing A]
+  {loc : J → ℕ → Subring A} {Q : J → A} (N : ℝ) (x y : ROne.LayerState loc Q) (D : A) (M : Matrix J J A) : Prop
+number of parameters: 12
+fields:
+  ROne.Move.unit : star D * D = 1 ∧ D * star D = 1
+  ROne.Move.norm : ‖D‖ ≤ 1
+  ROne.Move.jump : ‖D - 1‖ ≤ N * x.size
+  ROne.Move.identity : ROne.test y.row D = M.mulVec x.row
+constructor:
+  ROne.Move.mk.{u_1, u_2} {J : Type u_1} {A : Type u_2} [Fintype J] [NormedRing A] [StarRing A]
+    {loc : J → ℕ → Subring A} {Q : J → A} {N : ℝ} {x y : ROne.LayerState loc Q} {D : A} {M : Matrix J J A}
+    (unit : star D * D = 1 ∧ D * star D = 1) (norm : ‖D‖ ≤ 1) (jump : ‖D - 1‖ ≤ N * x.size)
+    (identity : ROne.test y.row D = M.mulVec x.row) : ROne.Move N x y D M
+structure RTwo.Net.{u_1, u_3} {J : Type u_1} {A : Type u_3} [NormedRing A] (G : ROne.Geometry J A) [StarRing A]
+  [NormedAlgebra ℝ A] : Prop
+number of parameters: 6
+fields:
+  RTwo.Net.sep : RTwo.Separated G
+  RTwo.Net.adj : ∀ {i : J} {r : ℕ} {v : A}, v ∈ G.loc i r → star v ∈ G.loc i r
+  RTwo.Net.scalar : ∀ {i : J} {r : ℕ} {v : A}, v ∈ G.loc i r → ∀ (t : ℝ), t • v ∈ G.loc i r
+  RTwo.Net.closed : ∀ (i : J) (r : ℕ), IsClosed ↑(G.loc i r)
+constructor:
+  RTwo.Net.mk.{u_1, u_3} {J : Type u_1} {A : Type u_3} [NormedRing A] {G : ROne.Geometry J A} [StarRing A]
+    [NormedAlgebra ℝ A] (sep : RTwo.Separated G) (adj : ∀ {i : J} {r : ℕ} {v : A}, v ∈ G.loc i r → star v ∈ G.loc i r)
+    (scalar : ∀ {i : J} {r : ℕ} {v : A}, v ∈ G.loc i r → ∀ (t : ℝ), t • v ∈ G.loc i r)
+    (closed : ∀ (i : J) (r : ℕ), IsClosed ↑(G.loc i r)) : RTwo.Net G
+def RTwo.OnSite.{u_1, u_2, u_3} : {J : Type u_1} →
+  {K : Type u_2} →
+    {A : Type u_3} → [inst : NormedRing A] → {Q : J → A} → ROne.Geometry J A → ROne.Joint K Q → (K → J → ℝ) → Prop :=
+fun {J} {K} {A} [NormedRing A] {Q} G p e => ∀ (i : J) (f : ℝ → ℝ), (p.diag fun k => f (e k i)) ∈ G.loc i 0
+def RTwo.Separated.{u_1, u_2} : {J : Type u_1} → {A : Type u_2} → [inst : NormedRing A] → ROne.Geometry J A → Prop :=
+fun {J} {A} [NormedRing A] G =>
+  ∀ {i j : J} {r s : ℕ} {v w : A}, v ∈ G.loc i r → w ∈ G.loc j s → r + s < G.d i j → Commute v w
+def RTwo.tailFee : ℝ → ℕ → ℝ :=
+fun V d => (32 + 256 * ROne.budget d (1 / 16)) * (1 + V * 40 ^ d) ^ 4
+def RTwo.weighted.{u_1, u_2, u_3, u_4} : {J : Type u_1} →
+  {K : Type u_2} →
+    {A : Type u_3} →
+      {H : Type u_4} →
+        [inst : NormedRing A] →
+          {Q : J → A} →
+            [inst_1 : NormedAlgebra ℝ A] →
+              [inst_2 : NormedAddCommGroup H] →
+                [inst_3 : InnerProductSpace ℝ H] →
+                  ROne.Joint K Q → (K → J → ℝ) → ℝ → [Fintype J] → (A →L[ℝ] H) → (J → A) → ℝ :=
+fun {J} {K} {A} {H} [NormedRing A] {Q} [NormedAlgebra ℝ A] [NormedAddCommGroup H] [InnerProductSpace ℝ H] p e g
+    [Fintype J] ev v =>
+  ∑ j, ‖ev (RTwo.rootMass p e g j * v j)‖ ^ 2
+structure RTwo.Resolution.{u_2, u_3} {K : Type u_2} {A : Type u_3} [Fintype K] [NormedRing A] [StarRing A] (P : K → A) :
+  Prop
+number of parameters: 6
+fields:
+  RTwo.Resolution.full : ∑ k, P k = 1
+  RTwo.Resolution.adj : ∀ (k : K), star (P k) = P k
+  RTwo.Resolution.proj : ∀ (k : K), P k * P k = P k
+  RTwo.Resolution.orth : ∀ (i j : K), i ≠ j → P i * P j = 0
+constructor:
+  RTwo.Resolution.mk.{u_2, u_3} {K : Type u_2} {A : Type u_3} [Fintype K] [NormedRing A] [StarRing A] {P : K → A}
+    (full : ∑ k, P k = 1) (adj : ∀ (k : K), star (P k) = P k) (proj : ∀ (k : K), P k * P k = P k)
+    (orth : ∀ (i j : K), i ≠ j → P i * P j = 0) : RTwo.Resolution P
+def RTwo.stepFee : ℝ → ℕ → ℝ → ℝ → ℝ :=
+fun V d g top => max (RTwo.tailFee V d) (60 * RTwo.ratio g top * (1 + V * 40 ^ d) ^ 2)
+def RTwo.Implements.{u_1, u_2, u_3} : {J : Type u_1} →
+  {K : Type u_2} →
+    {A : Type u_3} →
+      [inst : Fintype J] →
+        [inst_1 : NormedRing A] →
+          [inst_2 : StarRing A] →
+            {Q : J → A} →
+              {F : (J → A) → ℝ} →
+                {C rate : ℝ} →
+                  {a : ℕ} →
+                    {z : ROne.Schedule C a rate} →
+                      [DecidableEq J] → ROne.Geometry J A → ROne.Joint K Q → (K → J → ℝ) → ROne.Steps z Q F → Prop :=
+fun {J} {K} {A} [Fintype J] [NormedRing A] [StarRing A] {Q} {F} {C rate} {a} {z} [DecidableEq J] G p e b =>
+  ∀ (n : ℕ),
+    ∃ R y,
+      1 ≤ R ∧
+        z.radius n = ↑R ∧
+          b.ε n = y.size ∧
+            b.D n = NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc y R)) ∧
+              b.M n = RTwo.lifted y R p e (NormedSpace.exp (RTwo.generator p e G R (RTwo.trunc y R)))
+def RTwo.Stops.{u_1, u_3} : {C rate : ℝ} →
+  {a : ℕ} →
+    {J : Type u_1} →
+      {A : Type u_3} →
+        [Fintype J] →
+          [inst : NormedRing A] →
+            ROne.Geometry J A → ROne.Schedule C a rate → ℝ → ℝ → ℝ → (J → A) → (J → A) → A → Prop :=
+fun {C rate} {a} {J} {A} [Fintype J] [NormedRing A] G z g top δ Q r U =>
+  ∀ (n : ℕ),
+    ∃ B,
+      (∀ (j i : J), z.radius n < ↑(G.d j i) → B j i = 0) ∧
+        (∀ (j i : J), ‖B j i‖ ≤ RTwo.entryFee z g top) ∧
+          ∀ (j : J), ‖Q j * U - B.mulVec r j‖ ≤ RTwo.stopFactor * δ * Real.exp (-(z.u n / 2))
+def RTwo.FlowWitness.{u_1, u_2} : {C rate : ℝ} →
+  {a : ℕ} →
+    {J : Type u_1} →
+      {A : Type u_2} →
+        [Fintype J] →
+          [inst : NormedRing A] → [StarRing A] → ROne.Geometry J A → ROne.Schedule C a rate → A → ℝ → Prop :=
+fun {C rate} {a} {J} {A} [Fintype J] [NormedRing A] [StarRing A] G z U price =>
+  ∃ R X,
+    (∀ (n : ℕ), z.radius n = ↑(R n)) ∧
+      (∀ (n : ℕ) (i : J), X n i ∈ G.loc i (2 * R n) ∧ star (X n i) = -X n i) ∧
+        Filter.Tendsto (ROne.rotations fun n => NormedSpace.exp (∑ i, X n i)) Filter.atTop (nhds U) ∧
+          (Summable fun n => RTwo.interaction G (R n) (X n)) ∧ ∑' (n : ℕ), RTwo.interaction G (R n) (X n) ≤ price
+def RTwo.interaction.{u_1, u_2} : {J : Type u_1} →
+  {A : Type u_2} → [Fintype J] → [inst : NormedRing A] → ROne.Geometry J A → ℕ → (J → A) → ℝ :=
+fun {J} {A} [Fintype J] [NormedRing A] G R X =>
+  Finset.univ.sup' ⋯ fun o =>
+    o.elim 0 fun j =>
+      ∑ i ∈ ROne.ball G j (2 * R), ↑(ROne.ball G i (2 * R)).card * Real.exp (RTwo.stretch (4 * ↑R)) * ‖X i‖
+def RTwo.stretch : ℝ → ℝ :=
+fun x => x ^ (1 / 32)
+def RTwo.RowTail.{u_1, u_2} : {I : Type u_1} →
+  {A : Type u_2} → [inst : NormedRing A] → (I → ℕ → AddSubgroup A) → ℝ → (I → A) → ℝ → Prop :=
+fun {I} {A} [NormedRing A] loc c X a =>
+  0 ≤ a ∧
+    (∀ (i : I), ‖X i‖ ≤ a) ∧ ∀ (i : I) (n : ℕ), ∃ v ∈ loc i n, ‖v‖ ≤ a ∧ ‖X i - v‖ ≤ a * Real.exp (-(c * √(↑n + 1)))
+def RTwo.Decreases.{u_1, u_3} : {K : Type u_1} →
+  {H : Type u_3} →
+    [inst : NormedAddCommGroup H] →
+      [inst_1 : InnerProductSpace ℂ H] → (K → H →L[ℂ] H) → (K → ℝ) → ℝ → ℝ → (H →L[ℂ] H) → Prop :=
+fun {K} {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] P E a b X =>
+  ∀ (k l : K), P k * X * P l ≠ 0 → E k + a ≤ E l ∧ E l ≤ E k + b
+def RTwo.Apart.{u_1, u_2} : {I : Type u_1} →
+  {A : Type u_2} →
+    [inst : NormedRing A] →
+      [StarRing A] → ROne.Geometry I A → (I → I → ℝ) → (I → ℕ → AddSubgroup A) → [NormedAlgebra ℝ A] → Prop :=
+fun {I} {A} [NormedRing A] [StarRing A] G σ loc [NormedAlgebra ℝ A] =>
+  ∀ (i j : I) (r s : ℕ), r + s < G.d i j → ∀ x ∈ loc i r, ∀ y ∈ loc j s, x * star y = σ i j • (star y * x)
+def RTwo.detectorLoss : ℝ → ℕ → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ → ℝ :=
+fun V d c a b g ε t => RTwo.gradeFee V d c * ε * (2 + ε) + √(RTwo.roughFee V d c a b / g) * t
+def RTwo.mismatch.{u_1, u_2} : {I : Type u_1} →
+  {H : Type u_2} →
+    [inst : NormedAddCommGroup H] →
+      [inst_1 : InnerProductSpace ℂ H] → (H →L[ℂ] H) → (I → ℝ) → (I → H →L[ℂ] H) → I → H →L[ℂ] H :=
+fun {I} {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] K ν L i => K * L i - L i * K + ν i • L i
+structure RTwo.Aligned.{u_2, u_3} {K : Type u_2} {H : Type u_3} [Fintype K] [DecidableEq K] [NormedAddCommGroup H]
+  [InnerProductSpace ℂ H] (p : ROne.BasisData K (H →L[ℂ] H)) (P : K → H →L[ℂ] H) : Prop
+number of parameters: 8
+fields:
+  RTwo.Aligned.scalar : ∀ (t : ℝ) (X : H →L[ℂ] H), p.e (t • X) = ↑t • p.e X
+  RTwo.Aligned.line : ∀ (k : K), p.e (P k) = Matrix.diagonal fun l => if l = k then 1 else 0
+constructor:
+  RTwo.Aligned.mk.{u_2, u_3} {K : Type u_2} {H : Type u_3} [Fintype K] [DecidableEq K] [NormedAddCommGroup H]
+    [InnerProductSpace ℂ H] {p : ROne.BasisData K (H →L[ℂ] H)} {P : K → H →L[ℂ] H}
+    (scalar : ∀ (t : ℝ) (X : H →L[ℂ] H), p.e (t • X) = ↑t • p.e X)
+    (line : ∀ (k : K), p.e (P k) = Matrix.diagonal fun l => if l = k then 1 else 0) : RTwo.Aligned p P
+structure RTwo.Mixed.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} {A : Type u_3} [NormedRing A]
+  (Gs : ROne.Geometry J A) (G : ROne.Geometry I A) (center : I → J) : Prop
+number of parameters: 7
+fields:
+  RTwo.Mixed.inside : ∀ (i : I) (n : ℕ), Gs.loc (center i) n ≤ G.loc i n
+  RTwo.Mixed.far : ∀ {i : I} {j : J} {n r : ℕ} {x y : A},
+      x ∈ G.loc i n → y ∈ Gs.loc j r → n + r < Gs.d (center i) j → Commute x y
+constructor:
+  RTwo.Mixed.mk.{u_1, u_2, u_3} {I : Type u_1} {J : Type u_2} {A : Type u_3} [NormedRing A] {Gs : ROne.Geometry J A}
+    {G : ROne.Geometry I A} {center : I → J} (inside : ∀ (i : I) (n : ℕ), Gs.loc (center i) n ≤ G.loc i n)
+    (far :
+      ∀ {i : I} {j : J} {n r : ℕ} {x y : A}, x ∈ G.loc i n → y ∈ Gs.loc j r → n + r < Gs.d (center i) j → Commute x y) :
+    RTwo.Mixed Gs G center
+def RTwo.driveWeight : ROne.Uniform → ROne.Weight :=
+fun u => ROne.rootWeight (2 * u.s) ⋯
+def RTwo.inputFee : ROne.Uniform → ℝ → ℝ → ℝ → ℝ :=
+fun u V top D =>
+  have c := RTwo.driveFee V u.d u.s (RTwo.mid u);
+  c * (top + D) * u.yCost + top * u.yCost + c * D
+def RTwo.comparisonFee : {C : ℝ} → {n : ℕ} → (u : ROne.Uniform) → ℝ → ℝ → ℝ → ROne.Schedule C n u.t → ℝ :=
+fun {C} {n} u V top D z =>
+  RTwo.combine (RTwo.flowPrice u z) (RTwo.combine |u.schurCost top| (4 * RTwo.lossFee u V top D))
+def RTwo.physicalRadius : {C : ℝ} → {a : ℕ} → (u : ROne.Uniform) → ℝ → ℝ → ℝ → ROne.Schedule C a u.t → ℝ :=
+fun {C} {a} u V top D z => min (RTwo.rangeLimit u V top D z) (1 / (1 + |RTwo.comparisonFee u V top D z|))
+def RTwo.Ground.{u_2} : {H : Type u_2} →
+  [inst : NormedAddCommGroup H] → [inst_1 : InnerProductSpace ℂ H] → (H →L[ℂ] H) → ℝ → Prop :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] B m =>
+  (∃ v, v ≠ 0 ∧ B v = m • v) ∧ ∀ (v : H), m * ‖v‖ ^ 2 ≤ RTwo.form B v
+def RTwo.padded.{u_3} : {H : Type u_3} →
+  [inst : NormedAddCommGroup H] → [inst_1 : InnerProductSpace ℂ H] → (H →L[ℂ] H) → (H →L[ℂ] H) → ℝ → H →L[ℂ] H :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] R B a => R * B * R + a • (1 - R)
+def RTwo.calcReal.{u_2} : {H : Type u_2} →
+  [inst : NormedAddCommGroup H] →
+    [inst_1 : InnerProductSpace ℂ H] →
+      [CompleteSpace H] → [FiniteDimensional ℂ H] → (H →L[ℂ] H) → (ℝ → ℝ) → H →L[ℂ] H :=
+fun {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] B f =>
+  if h : star B = B then
+    have data := ⋯;
+    (RTwo.spectral (RTwo.lineProj data.choose)) (f ∘ ⋯.choose)
+  else 0
+def RTwo.energyFilter.{u_1, u_4} : {I : Type u_1} →
+  {H : Type u_4} →
+    [inst : NormedAddCommGroup H] →
+      [inst_1 : InnerProductSpace ℂ H] →
+        [inst_2 : CompleteSpace H] →
+          [FiniteDimensional ℂ H] →
+            [Nontrivial H] → {A : H →L[ℂ] H} → star A = A → (I → ℝ) → (ℝ → ℝ) → ℝ → (I → H →L[ℂ] H) →+ I → H →L[ℂ] H :=
+fun {I} {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H] [Nontrivial H] {A}
+    adj ν χ w =>
+  (RTwo.modes adj).band ν χ w
+def RTwo.retain.{u_1, u_2, u_3} : {K : Type u_1} →
+  {J : Type u_2} →
+    {H : Type u_3} →
+      [Fintype K] →
+        [inst : NormedAddCommGroup H] →
+          [inst_1 : InnerProductSpace ℂ H] → (K → H →L[ℂ] H) → (K → J → ℝ) → List J → H →L[ℂ] H :=
+fun {K} {J} {H} [Fintype K] [NormedAddCommGroup H] [InnerProductSpace ℂ H] P e js =>
+  (List.map (fun j => 1 - RTwo.Resolution.flags P e j) js).prod
+def RTwo.Contact.{u_1, u_2, u_3} : {J : Type u_1} →
+  {T : Type u_2} →
+    {A : Type u_3} →
+      [inst : NormedRing A] →
+        ROne.Geometry J A → [Fintype T] → [DecidableEq J] → (T → Finset J) → (T → A) → ℝ → ℝ → Prop :=
+fun {J} {T} {A} [NormedRing A] G [Fintype T] [DecidableEq J] X D μ L =>
+  ∀ (i : J), ∑ t with i ∈ X t, ↑(X t).card * Real.exp (μ * ↑(RTwo.extent G (X t))) * ‖D t‖ ≤ L
+def RTwo.extent.{u_1, u_3} : {J : Type u_1} →
+  {A : Type u_3} → [inst : NormedRing A] → ROne.Geometry J A → Finset J → ℕ :=
+fun {J} {A} [NormedRing A] G S => S.sup fun i => S.sup (G.d i)
+def RTwo.referenceH.{u_1, u_2, u_3, u_5} : {J : Type u_1} →
+  {K : Type u_2} →
+    {T : Type u_3} →
+      [DecidableEq J] →
+        [Fintype T] →
+          {H : Type u_5} →
+            [inst : NormedAddCommGroup H] →
+              [inst_1 : InnerProductSpace ℂ H] →
+                [Fintype K] → (K → H →L[ℂ] H) → (K → J → ℝ) → (T → Finset J) → (T → H →L[ℂ] H) → Finset J → H →L[ℂ] H :=
+fun {J} {K} {T} [DecidableEq J] [Fintype T] {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [Fintype K] P e X D S =>
+  ∑ j ∈ S, RTwo.siteH P e j + RTwo.inRegion X D S
+def RTwo.refPath.{u_1, u_2, u_3, u_4, u_5} : {I : Type u_1} →
+  {J : Type u_2} →
+    {K : Type u_3} →
+      {T : Type u_4} →
+        {H : Type u_5} →
+          [inst : NormedAddCommGroup H] →
+            [inst_1 : InnerProductSpace ℂ H] →
+              [inst_2 : CompleteSpace H] →
+                [FiniteDimensional ℂ H] →
+                  [Nontrivial H] →
+                    [Fintype J] →
+                      [DecidableEq J] →
+                        [inst_7 : Fintype K] →
+                          [Fintype T] →
+                            {P : K → H →L[ℂ] H} →
+                              ROne.Geometry J (H →L[ℂ] H) →
+                                RTwo.Resolution P →
+                                  (K → J → ℝ) →
+                                    (T → Finset J) →
+                                      (D : T → H →L[ℂ] H) →
+                                        (∀ (t : T), star (D t) = D t) →
+                                          (I → J) → (I → ℝ) → (ℝ → ℝ) → ℝ → (I → H →L[ℂ] H) → ℕ → I → H →L[ℂ] H :=
+fun {I} {J} {K} {T} {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H]
+    [Nontrivial H] [Fintype J] [DecidableEq J] [Fintype K] [Fintype T] {P} Gs res e X D adj center ν χ w C x =>
+  match (motive := ℕ → I → H →L[ℂ] H) x with
+  | 0 => C
+  | r.succ => fun i => (RTwo.energyFilter ⋯ ν χ w) C i
+def RTwo.ballPath.{u_1, u_2, u_3, u_4, u_6} : {I : Type u_1} →
+  {J : Type u_2} →
+    {K : Type u_3} →
+      {T : Type u_4} →
+        {H : Type u_6} →
+          [inst : NormedAddCommGroup H] →
+            [inst_1 : InnerProductSpace ℂ H] →
+              [inst_2 : CompleteSpace H] →
+                [FiniteDimensional ℂ H] →
+                  [Nontrivial H] →
+                    [Fintype J] →
+                      [DecidableEq J] →
+                        [inst_7 : Fintype K] →
+                          [Fintype T] →
+                            {P : K → H →L[ℂ] H} →
+                              ROne.Geometry J (H →L[ℂ] H) →
+                                RTwo.Resolution P →
+                                  (K → J → ℝ) →
+                                    (T → Finset J) →
+                                      (D : T → H →L[ℂ] H) →
+                                        (∀ (t : T), star (D t) = D t) →
+                                          (I → J) → (I → ℝ) → (ℝ → ℝ) → ℝ → (I → H →L[ℂ] H) → ℕ → ℕ → I → H →L[ℂ] H :=
+fun {I} {J} {K} {T} {H} [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H]
+    [Nontrivial H] [Fintype J] [DecidableEq J] [Fintype K] [Fintype T] {P} Gs res e X D adj center ν χ w Y r x =>
+  match (motive := ℕ → I → H →L[ℂ] H) x with
+  | 0 => 0
+  | h.succ => fun i => (RTwo.energyFilter ⋯ ν χ w) Y i
+def RTwo.Increment.{u_1, u_5} : {I : Type u_1} → {A : Type u_5} → [NormedRing A] → (ℕ → I → A) → ℝ → ℝ → Prop :=
+fun {I} {A} [NormedRing A] x c L => ∀ (h : ℕ) (i : I), ‖x (h + 1) i - x h i‖ ≤ L * Real.exp (-(c * √↑h))
+def RTwo.rowsAt.{u_1, u_2, u_3} : {I : Type u_1} →
+  {J : Type u_2} → {A : Type u_3} → [inst : NormedRing A] → ROne.Geometry J A → (I → J) → ROne.Geometry I A :=
+fun {I} {J} {A} [NormedRing A] Gs center =>
+  { d := fun i j => Gs.d (center i) (center j), refl := ⋯, symm := ⋯, tri := ⋯, loc := fun i => Gs.loc (center i),
+    contain := ⋯, mono := ⋯ }

@@ -1,0 +1,12 @@
+name = "LowEnergyChecks"
+version = "0.1.0"
+defaultTargets = ["Checks"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
+
+[[lean_lib]]
+name = "Checks"
+roots = ["SpectralWindow", "Transport", "Limits", "Filters", "Energy", "Words", "Reset", "LocalKernel", "Neumann", "RootBudget", "BallLayers", "LocalColumns", "EnergyBasis", "Refilter", "UniformScales", "DoubleFilter", "Schedule", "MovingTail", "TailSum", "CommonRotation", "LayerState", "StepRule", "JointBalls", "WeightedSchur", "WindowChain", "FiberClusters", "FiberProjection", "FiberOperators", "ContactStep", "TruncateStep", "RotationCalculus", "BlockBounds", "LocalFlow", "PathDecay", "BallNet", "TwoContacts", "TruncatedSource", "AnnularMove", "ScalePrice", "CommonLayers", "TailStep", "MassColumn", "MassSchur", "LiftCost", "TransportRule", "HilbertTransport", "JointResolution", "UniformTransport", "FrameBound", "FromBallData", "RecordedFlow", "StopProduct", "StopTail", "StopWindow", "InteractionPath", "UniformPath", "Rayleigh", "DetectorQuotient", "SquareCharges", "DetectorSquare", "DetectorBands", "BandOverlap", "RoughEnergy", "GradedLocality", "ContactSchur", "LocalDetector", "CoordinateFilter", "DriveContact", "WideDifference", "BareFrequency", "FilteredSource", "LinearBudget", "DetectorFromBalls", "RoutedPath", "PhysicalCompare", "FullPath", "OrthoCoordinates", "GroundEnergy", "WindowProjection", "PaddedSpectrum", "FiniteFunctional", "IntrinsicFilter", "SiteCompression", "PhysicalWindow", "Unperturbed", "InvariantMultiplier", "RegionAlgebra", "RestrictedRows", "ContactColumn", "ShellReduction", "RowsAtSites", "FromIncrements"]

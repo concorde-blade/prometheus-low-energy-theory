@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>P03 · S6 | Spectral measures and dynamical errors</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:34px 4vw 60px;max-width:1240px;background:#fff;color:#151515;font:16px/1.65 system-ui,'PingFang SC',sans-serif;font-variant-numeric:tabular-nums}html[lang=en] [lang=zh-Hans],html[lang=zh-Hans] [lang=en]{display:none}header,nav,.controls,.row,.meta,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}nav,a,button{color:inherit}nav{font-size:13px}button{cursor:pointer;border:1px solid #999;background:white;padding:6px 13px;font:inherit}button:hover{background:#eee}header{padding-bottom:14px;border-bottom:1.5px solid #171717;font-size:14px}h1,h2,.formula,.read{font-family:Georgia,'Songti SC','Noto Serif CJK SC',serif}h1{font-size:clamp(25px,3.5vw,40px);line-height:1.3;margin:28px 0 10px;font-weight:600}h2{font-size:22px;line-height:1.35;margin:5px 0 12px}p{margin:8px 0 14px}.sub,.small,footer{color:#494949;font-size:14px}.controls{border-block:1px solid #999;margin-top:26px;padding:15px 0}.controls label{display:flex;align-items:center;flex:1;gap:16px}.controls input{max-width:400px;flex:1}.row{display:grid;grid-template-columns:minmax(245px, .88fr) minmax(0,1.4fr);align-items:center;gap:7%;border-bottom:1px solid #bbb;padding:24px 0 22px}.tag{font:13px/1.4 ui-monospace,monospace;color:#555;letter-spacing:.05em}.formula{font-size:18px;margin:8px 0 16px}.read{font-size:27px;line-height:1.35}.parameter,.read{font-variant-numeric:tabular-nums}.parameter{display:flex;gap:12px;align-items:center;font-size:14px}.parameter input{flex:1;min-width:60px}.parameter output{min-width:3.1em;text-align:right}input{accent-color:#202020;cursor:pointer}svg{display:block;width:100%;height:auto;font:13px system-ui,sans-serif}svg text{fill:#333}figure{margin:0}figcaption{font-size:13px;color:#464646;text-align:center}footer{align-items:start;margin-top:28px}.meta{gap:10px}.small{font-size:13.5px}a{text-underline-offset:3px}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #111;outline-offset:3px}@media(max-width:770px){body{padding:18px 5vw 36px}.row{grid-template-columns:1fr;gap:8px}.controls label{flex-basis:100%}nav{gap:12px}h2{font-size:21px}.read{font-size:24px}}@media print{button,input,nav{display:none}.row{break-inside:avoid}body{padding:0}.formula{font-size:15px}}
+</style>
+</head>
+<body>
+<header><span>PROMETHEUS &nbsp; / &nbsp; P03 &nbsp; · &nbsp; R2–M08</span><nav><a href="../paper/main.pdf"><span lang="zh-Hans">正文</span><span lang="en">Manuscript</span></a><a href="../paper/supplement.pdf#page=12"><span lang="zh-Hans">补充材料 S6</span><span lang="en">Supplement S6</span></a><a href="../figures/overview.pdf">PDF</a><button id="language" type="button">English</button></nav></header>
+<main>
+<h1><span lang="zh-Hans">局域谱测度与低能动力学误差</span><span lang="en">Local spectral measures and low-energy dynamical errors</span></h1>
+<p class="sub" lang="zh-Hans">三个有限维可解模型的参数化结果。取 ℏ = 1，格点激发隙 g = 1。各图由解析表达式计算，参数范围不代表一般定理的弱耦合阈值。</p>
+<p class="sub" lang="en">Parametric evaluation of three solvable finite-dimensional models. Units: ℏ = g = 1. The displayed coupling range is not a bound on the general weak-coupling threshold.</p>
+<div class="controls"><label><span><span lang="zh-Hans">耦合强度</span><span lang="en">Coupling</span> ℓ = |λ|</span><input id="coupling" type="range" min="5" max="150" step="1" value="80"><output for="coupling" id="lval"></output></label><span class="formula" style="margin:0">r = √(1 + 4ℓ²) = <output id="rval"></output></span><button id="reset" type="button"><span lang="zh-Hans">恢复图 1 参数</span><span lang="en">Figure 1 parameters</span></button></div>
+<section class="row"><div><div class="tag">A &nbsp; (S43)–(S44)</div><h2><span lang="zh-Hans">周期交换链的谱权重分布</span><span lang="en">Spectral weights of the periodic exchange chain</span></h2>
+<div class="formula">ω<sub>j</sub> = ℓ [1 − cos(2πj/N)]</div>
+<label class="parameter"><span lang="zh-Hans">格点数 N</span><span lang="en">Sites N</span><input id="sites" type="range" min="3" max="32" value="12"><output id="size" for="sites"></output></label>
+<p class="small"><span lang="zh-Hans">平移谱支的总权重 1 − r⁻²</span><span lang="en">Translated spectral mass 1 − r⁻²</span></p><div class="read" id="mass"></div><p class="small"><span lang="zh-Hans">最低正激发能上界</span><span lang="en">Upper bound on the first positive energy</span> ω₁ = <output id="wave"></output></p></div>
+<figure><svg viewBox="0 0 550 222" id="spectrum" role="img" aria-label="Spectral masses of coincident lines on a logarithmic scale"></svg><figcaption><span lang="zh-Hans">横轴：能量，两个区间分别展开。纵轴：简并谱线合并后的权重（对数尺度）。</span><span lang="en">Energy on two separate intervals; logarithmic weights after aggregation of degenerate lines.</span></figcaption></figure></section>
+<section class="row"><div><div class="tag">B &nbsp; (S45)</div><h2><span lang="zh-Hans">周期脉冲诱导的激发概率</span><span lang="en">Pulse-induced excitation probability</span></h2>
+<div class="formula">p<sub>n</sub> = sin²[n arctan(2ℓ)]</div>
+<label class="parameter"><span lang="zh-Hans">循环次数 n</span><span lang="en">Cycles n</span><input id="cycles" type="range" min="0" max="40" value="10"><output id="nval" for="cycles"></output></label>
+<p class="small"><span lang="zh-Hans">每个周期包含一次 Z 脉冲与时长 π/r 的自由演化。压缩体系的激发概率为零。</span><span lang="en">Each cycle comprises a Z pulse and evolution for π/r. The compressed excitation probability vanishes.</span></p>
+<div class="read" id="probability"></div></div>
+<figure><svg viewBox="0 0 550 222" id="pulses" role="img" aria-label="Excitation probability against integer cycle number"></svg><figcaption><span lang="zh-Hans">横轴：循环次数。纵轴：激发概率。空心圆为所选整数。</span><span lang="en">Excitation probability versus cycle count. The open circle denotes the selected integer.</span></figcaption></figure></section>
+<section class="row"><div><div class="tag">C &nbsp; S6</div><h2><span lang="zh-Hans">三能级模型的自关联函数误差</span><span lang="en">Autocorrelation error in the three-level model</span></h2>
+<div class="formula">Δ = (r − 1)/2, &nbsp; t<sub>*</sub> = π/(ℓ² − Δ)</div>
+<label class="parameter"><span lang="zh-Hans">时间比 t/t<sub>*</sub></span><span lang="en">Time ratio t/t<sub>*</sub></span><input id="time" type="range" min="0" max="200" value="100"><output id="timeval" for="time"></output></label>
+<p class="small">t<sub>*</sub> = <output id="tstar"></output></p>
+<div class="meta"><span><span lang="zh-Hans">完整压缩</span><span lang="en">Full compression</span></span><output id="full" class="read"></output></div>
+<div class="meta"><span><span lang="zh-Hans">二阶截断</span><span lang="en">Second order</span></span><output id="truncated" class="read"></output></div></div>
+<figure><svg viewBox="0 0 550 222" id="phase" role="img" aria-label="Absolute errors under second-order truncation and full compression"></svg><figcaption><span lang="zh-Hans">自关联函数绝对误差随时间比的变化。实线：二阶截断；虚线：完整压缩。</span><span lang="en">Absolute error versus reduced time. Solid: second order. Dashed: full compression.</span></figcaption></figure></section>
+</main>
+<footer><span lang="zh-Hans">研究预印本 · 解析示例与有限维检验，不构成一般命题的形式化证明。</span><span lang="en">Research preprint · Analytic examples and finite-dimensional tests, not a formal proof of the general statements.</span><a href="../data/boundaries.csv"><span lang="zh-Hans">反例数据</span><span lang="en">Counterexample data</span> (CSV)</a></footer>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),put=(id,s)=>el(id).textContent=s;
+const PI=Math.PI, sin=Math.sin, cos=Math.cos;
+function line(x,y,u,v,style='stroke="#171717" stroke-width="1.2"'){return `<line x1="${x}" y1="${y}" x2="${u}" y2="${v}" ${style}/>`}
+function txt(x,y,s,anchor='middle'){return `<text x="${x}" y="${y}" text-anchor="${anchor}">${s}</text>`}
+function dot(x,y,r=3,open=false){return `<circle cx="${x}" cy="${y}" r="${r}" fill="${open?'white':'#111'}" stroke="#111" stroke-width="1.45"/>`}
+function grid(ticks){let s='';for(const [y,t] of ticks){s+=line(52,y,526,y,'stroke="#ccc" stroke-dasharray="3 3"')+txt(43,y+4,t,'end')}return s+line(52,15,52,187)+line(52,187,526,187)}
+function draw(){
+ const l=+el('coupling').value/1000, r=Math.hypot(1,2*l), N=+el('sites').value,n=+el('cycles').value,t=+el('time').value/100;
+ const h=4*l*l/(r*r),w=(1+1/r)/2,p=j=>sin(j*Math.atan(2*l))**2;
+ put('lval',l.toFixed(3));put('rval',r.toFixed(6));put('size',N);put('nval',n);put('timeval',t.toFixed(2));put('probability',p(n).toFixed(8));put('mass',h.toFixed(8));put('wave',(l*(1-cos(2*PI/N))).toPrecision(6));
+ const Y=z=>18-27.5*Math.log10(z);
+ let a=grid([[Y(1),'1'],[Y(1e-2),'10⁻²'],[Y(1e-4),'10⁻⁴'],[Y(1e-6),'10⁻⁶']]);
+ for(const k of [0,1]){const x0=67+253*k,offset=k*r;
+  for(let j=0;j<=Math.floor(N/2);j++){
+   const f=(1-cos(2*PI*j/N))/2,deg=(j===0||2*j===N)?1:2;
+   const x=x0+190*f,y=Y((k?h:1-h)*deg/N);
+   a+=line(x,186,x,y)+dot(x,y,2.7,!!k);
+  }
+  for(const j of [0,1,2])a+=txt(x0+j*95,208,(offset+l*j).toFixed(3));
+ }
+ a+=line(283,183,289,191,'stroke="white" stroke-width="20"')+line(280,192,287,182)+line(287,192,294,182);
+ el('spectrum').innerHTML=a;
+ let b=grid([[18,'1'],[100,'0.5'],[182,'0']]);
+ for(let j=0;j<=40;j++){let x=59+11.5*j,y=182-164*p(j); if(j%5===0)b+=txt(x,208,j);b+=dot(x,y,j===n?5.5:2.35,j===n)}
+ el('pulses').innerHTML=b;
+ const err=s=>Math.hypot(1-w,2*Math.sqrt(w)*sin(PI*s/2));
+ put('tstar',(PI*(1+r)**2/(4*l**4)).toExponential(6));put('full',(1-w).toFixed(8));put('truncated',err(t).toFixed(8));
+ let c=grid([[18,'2'],[100,'1'],[182,'0']]);let path='';
+ for(let j=0;j<=320;j++){const s=j/160,x=59+230*s,y=182-82*err(s);path+=`${j?'L':'M'}${x},${y} `;if(j%80===0)c+=txt(x,208,s.toFixed(1))}
+ const x=59+230*t,y=182-82*(1-w);
+ c+=`<path d="${path}" fill="none" stroke="#161616" stroke-width="2"/>`+line(59,y,519,y,'stroke="#333" stroke-width="2" stroke-dasharray="7 4"')+line(x,18,x,182,'stroke="#777" stroke-dasharray="2 3"')+dot(x,182-82*err(t),4.5,true)+dot(x,y,3);
+ el('phase').innerHTML=c;
+}
+for(const input of document.querySelectorAll('input'))input.addEventListener('input',draw);
+el('reset').onclick=()=>{for(const input of document.querySelectorAll('input'))input.value=input.defaultValue;draw()};
+el('language').onclick=()=>{const z=document.documentElement.lang==='zh-Hans';document.documentElement.lang=z?'en':'zh-Hans';put('language',z?'中文':'English')};
+draw();
+</script>
+</body></html>

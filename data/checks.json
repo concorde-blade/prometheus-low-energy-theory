@@ -1,0 +1,61 @@
+{
+  "seed": 73143,
+  "python": "3.13.7",
+  "numpy": "2.4.2",
+  "scipy": "1.18.0",
+  "matplotlib": "3.10.8",
+  "rings": [
+    {
+      "N": 3,
+      "coupling": 0.02,
+      "levels": 64,
+      "intertwining_residual": 1.2043241258821837e-17,
+      "max_bin_error": 5.440092820663267e-15,
+      "measured_high_weight": 0.00159744408945687,
+      "predicted": 0.0015974440894571673
+    },
+    {
+      "N": 3,
+      "coupling": 0.08,
+      "levels": 64,
+      "intertwining_residual": 2.696130352470174e-17,
+      "max_bin_error": 9.43689570931383e-16,
+      "measured_high_weight": 0.02496099843993755,
+      "predicted": 0.02496099843993771
+    },
+    {
+      "N": 4,
+      "coupling": 0.02,
+      "levels": 256,
+      "intertwining_residual": 3.1475113096519755e-17,
+      "max_bin_error": 7.771561172376096e-16,
+      "measured_high_weight": 0.0015974440894568679,
+      "predicted": 0.0015974440894571673
+    },
+    {
+      "N": 4,
+      "coupling": 0.08,
+      "levels": 256,
+      "intertwining_residual": 1.7346761952856755e-17,
+      "max_bin_error": 9.992007221626409e-16,
+      "measured_high_weight": 0.02496099843993759,
+      "predicted": 0.02496099843993771
+    }
+  ],
+  "rectangular": {
+    "trials": 64,
+    "max_product_error": 1.1069488940938619e-15,
+    "max_double_error": 2.5405733490531605e-16,
+    "wrong_sign_min": 2.2318425677574636
+  },
+  "coherent_records": {
+    "probabilities": [
+      0.9744149121402449,
+      0.02187234893616293,
+      8.117298431873735e-05,
+      0.003631565939273218
+    ],
+    "branch_error": 1.1102230246251565e-16,
+    "TV_vs_reduced": 0.025585087859755107
+  }
+}

@@ -1,0 +1,18 @@
+#!/bin/bash
+# Run in an isolated output directory; never overwrite the frozen paper.
+set -euo pipefail
+root=$(cd "$(dirname "$0")/.." && pwd)
+build="$root/work/paper"
+mkdir -p "$build" "$root/work/tmp"
+export TMPDIR="$root/work/tmp"
+cp "$root"/paper/*.tex "$root"/paper/*.bib "$root"/paper/chain.pdf "$build/"
+cd "$build"
+for doc in main supplement; do
+  pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode "$doc" > "$doc-pass1.log"
+  bibtex "$doc" > "$doc-bib.log"
+  for pass in 2 3; do
+    pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode "$doc" > "$doc-pass$pass.log"
+  done
+  if grep -Ei 'Overfull|Missing character|undefined|multiply defined' "$doc.log"; then exit 1; fi
+  printf 'Built work/paper/%s.pdf\n' "$doc"
+done

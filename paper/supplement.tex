@@ -1,0 +1,27 @@
+% !TeX program = pdflatex
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage[hidelinks]{hyperref}
+\input{notation}
+\newtheorem{lemma}{Lemma}
+\newtheorem{theorem}[lemma]{Theorem}
+\newtheorem{corollary}[lemma]{Corollary}
+\renewcommand{\theequation}{S\arabic{equation}}
+\renewcommand{\thesection}{S\arabic{section}}
+\allowdisplaybreaks[2]
+\raggedbottom
+\title{Supplemental Material for\\ Exact Low-Energy Effective Theory\\without a Many-Body Spectral Gap}
+\author{}\date{}
+\begin{document}\maketitle
+\noindent Sections S1--S4 establish the common change of variables. Section S5 proves the multi-time comparison and its operational consequences. Section S6 gives exact tests. Section S7 treats the full thermal trace separately.
+\input{sm_setup}
+\input{sm_transport}
+\input{sm_filters}
+\input{sm_energy}
+\input{sm_response}
+\input{sm_examples}
+\input{sm_thermal}
+\small\bibliographystyle{unsrt}\bibliography{references}
+\end{document}

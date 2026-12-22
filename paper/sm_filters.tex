@@ -1,0 +1,93 @@
+\section{Uniformity of the two frequency scales}\label{sec:filters}
+\subsection{A finite preliminary rotation}
+Fix an integer $k\ge2$. This suffices for the spectral and response claims. We choose a larger fixed $k$ for the thermal comparison, as specified in Sec.~\ref{sec:thermal}. Successive local Schrieffer--Wolff steps \cite{DFF,BDL} give a finite product $V$ of symmetry-preserving unitaries, with integrated contact strength $O(l)$, such that
+\begin{equation}\label{eq:normal}
+ H'=VHV^*=H^d+E,\quad H^d=H_0+D,\quad [D_X,P_X]=0,\quad
+ \|D\|_{\mu r}\le Cl,\quad \|E\|_{\mu r}\le Cl^{k+1}.
+\end{equation}
+Here $D$ is finite range. The superscript $d$ refers only to the local kernel versus its complement. In particular, $D$ need not commute with $H_0$.
+
+For the current degree-$m$ coefficient $A_X$ use $h_X=\sum_{i\in X}h_i$ and
+\begin{equation}\label{eq:sw}
+ J_{m,X}=h_X^+(1-P_X)A_X P_X-\hc,\quad J_m=\sum_X J_{m,X},\quad V=e^{\lambda^kJ_k}\cdots e^{\lambda J_1}.
+\end{equation}
+The commutator $[J_{m,X},H_0]$ cancels precisely both rectangular blocks. Its generator has norm at most $2\|A_X\|/g$. No two positive energies are subtracted in a denominator. At each power, collect nested commutators with their union supports; disjoint contacts vanish. Only boundedly many contacts occur at fixed order. For a degree-$j$ term truncate its conjugation by the $m$th stage at $n=\lfloor(k-j)/m\rfloor$ commutators. The remainder is $\lambda^{j+m(n+1)}$ times the integral of the conjugated $(n+1)$st commutator with weight $(1-t)^n/n!$. It has a uniform exponential diameter bound by Sec.~\ref{sec:setup}. Previously accumulated remainders can be conjugated by the remaining finitely many steps at successively smaller positive rates. This proves \eqref{eq:normal}; no convergence of an infinite perturbation series is invoked.
+
+\subsection{Strictly descending rows}
+Let $u$ range over a positive-energy eigenbasis of $h_i$, $h_i u=\nu_{iu}u$, and $a'$ over a kernel basis. Use definite parities and, where required, charges. Set $d_i=\rank P_i$, $\alpha=(i,u,a')$, $\nu_\alpha=\nu_{iu}$ and
+\begin{equation}\label{eq:C}
+ C_\alpha=d_i^{-1/2}\ket{a'}\bra u,\qquad \sum_{\alpha:i} C_\alpha^*C_\alpha=Q_i,\qquad [H_0,C_\alpha]=-\nu_\alpha C_\alpha .
+\end{equation}
+There are at most $D_*^2$ rows at a site. Let $\chi$ be real, even, one near zero and supported strictly inside $(-1,1)$, with $\chi(x)=\int f(s)e^{\ii sx}\dd s$, $|f(s)|\le C e^{-c\sqrt{|s|}}$. Take $\chi=\varphi*\Id_{[-1/2,1/2]}$ with $\varphi$ the nonnegative bump $e^{-1/(1-x^2)}\Id_{|x|<1}$ rescaled to radius $1/4$ and unit integral. Then $\chi=1$ on $[-1/4,1/4]$ and $\supp\chi\subset[-3/4,3/4]$. At distance $d'$ from an endpoint, a complex circle of radius $c d'$ gives derivative bound $C^{m+1}m!(d')^{-m}e^{-c'/d'}$, hence $C^{m+1}(m!)^2$. Integrate by parts $\lfloor c''\sqrt{|s|}\rfloor$ times. Define
+\begin{align}
+ {\cal F}_{b,\alpha}^G(O)&=\chi((\ad_G+\nu_\alpha)/b)O
+ =\int f(s)e^{\ii s\nu_\alpha/b}\alpha^G_{s/b}(O)\dd s,\qquad \alpha^G_t(O)=e^{\ii tG}Oe^{-\ii tG},\label{eq:filter}\\
+ N^b_\alpha&={\cal F}_{b,\alpha}^{H'}(C_\alpha),\qquad N^{d,b}_\alpha={\cal F}_{b,\alpha}^{H^d}(C_\alpha).\notag
+\end{align}
+The integral converges in norm by $\|f\|_1<\infty$ and unitarity. On a matrix unit of $G$ it multiplies by $\chi((E_{\rm out}-E_{\rm in}+\nu_\alpha)/b)$. Here an energy transfer is output minus input. The exact row $N^b_\alpha$ only transfers energies in $-\nu_\alpha+[-b,b]$. Spatially truncated rows are not claimed to have this property. Use $b=Al$ or $b=\eta$, where $A\ge1$, $Al<\eta<g/4$, and $\eta$ is fixed.
+
+\begin{lemma}\label{lem:tails}
+With rates and constants independent of $b,l,A$ under these inequalities,
+\begin{equation}\label{eq:two}
+ N^{d,b}_\alpha-C_\alpha=\loc(l/b),\qquad N^b_\alpha-N^{d,b}_\alpha=\loc(l^{k+1}/b).
+\end{equation}
+The first difference has ball layers $D^b_{\alpha,h}$ satisfying $D^b_{\alpha,h}P_{B_h(i)}=0$.
+\end{lemma}
+\begin{proof}
+In the interaction picture of $H_0$ both dynamics have propagation factor $e^{Cl|t|-\mu r}$. For the first estimate compute the reference evolution in each successive ball, retaining just the terms inside. Each such reference Hamiltonian preserves the product kernel of that ball. Hence the difference from the bare filtered row annihilates the ball kernel on the right. Explicitly put $R_h={\cal F}^{H^d|_{B_h(i)}}_{b,\alpha}(C_\alpha)$, where only terms entirely in the ball are used. Take $D^b_{\alpha,0}=R_0-C_\alpha$ and $D^b_{\alpha,h}=R_h-R_{h-1}$ for $h\ge1$. Both summands kill $P_{B_h(i)}$ since $P_{B_{h-1}(i)}P_{B_h(i)}=P_{B_h(i)}$. The full reference difference need not kill every smaller ball kernel. In the comparison to bare dynamics the Duhamel source $[D,\alpha_s^{H_0}(C_\alpha)]$ is of fixed support and size $Cl$; it is unchanged by restrictions beyond the interaction range. By \eqref{eq:LR} adjacent differences of the time integrand are bounded by $Cl|t|\min(1,Ce^{Cl|t|-c h})$ up to a constant, with the crude bound on the first few balls. The bare filter gives $C_\alpha$.
+
+For the second estimate use
+\begin{equation}\label{eq:smallsource}
+ \alpha_t^{H'}(C_\alpha)-\alpha_t^{H^d}(C_\alpha)
+ =\ii\int_0^t\alpha^{H'}_{t-u}([E,\alpha^{H^d}_u(C_\alpha)])\dd u .
+\end{equation}
+\paragraph{Composition of propagation bounds.}
+Here are details ensuring that the two time estimates bound the \emph{same} decomposition. Write $L=l|t|$. At each propagation use the evolution restricted to the starting ball, followed by differences of successive restrictions, with zero differences once the component is exhausted. For a unit-norm input labeled $h$ let $A_{h,r}$ bound the norm sum of outputs of extra thickness $r$, still centered at the initial site. By \eqref{eq:LR}, also using the interaction picture and the trivial bound from unitarity,
+\[
+ A_{h,r}\le C\min\{1,C(1+h)^d e^{CL-\mu r}\},\qquad r\ge0 .
+\]
+This applies for both evolutions and both time signs. For every fixed $m\ge0$ and $0<\sigma<\mu$ it gives
+\begin{align*}
+ \sum_{r\ge0} A_{h,r}(1+h+r)^m &\le C_m(1+h+L)^{m+d+2},\\
+ \sum_{r\ge0} A_{h,r} e^{\sigma(h+r)} &\le C_\sigma(1+h)^d e^{\sigma h+CL}.
+\end{align*}
+Indeed split the first sum at $C'(1+L)$ so that the large-$r$ exponential is at most $e^{-\mu r/2}$, and sum the second as a geometric series. For the commutator with $E$ let $D_{h,r}$ bound attachments of diameter $r$ on a unit input of radius $h$, labeling each union by $h+r$. Counting the possible contact sites and applying \eqref{eq:normal} gives
+\[
+ \sum_r D_{h,r} e^{\sigma r}\le C(1+h)^d l^{k+1} .
+\]
+All terms of $E$ are even, so disjoint contacts vanish including for odd inputs. The three successive operations in \eqref{eq:smallsource} have path weights bounded by
+\[
+ A_{0,r_1}D_{r_1,r_2}A_{r_1+r_2,r_3},\qquad h_{\rm out}=r_1+r_2+r_3 .
+\]
+Here either propagation may have duration less than $|t|$. For the unweighted sum, sum $r_3$ first with $m=0$; use $(1+r_1+r_2+L)^{d+2}\le(1+r_1+L)^{d+2}(1+r_2)^{d+2}$ and the exponential moment of $D$ to sum $r_2$. Finally use the polynomial bound on $r_1$ with $m=2d+2$, allowing an additional factor $(1+L)^{d+2}$. This yields $C l^{k+1}(1+L)^j$ for fixed $j$. For the weighted sum insert $e^{c h_{\rm out}}$, choosing $0<c<\sigma<\mu$. After summing $r_3$, absorb $(1+r_1+r_2)^d$ at a rate strictly between $c$ and $\sigma$. Sum $r_2$ by the $D$ bound; absorb its remaining polynomial in $r_1$ at rate $\sigma$ and apply the second $A$ bound. The resulting cost is $Cl^{k+1}e^{C'L}$. The weighted bound times $e^{-cr}$ controls the same paths with $h_{\rm out}\ge r$. Integration in $u$ therefore bounds their norm sum by
+\[
+ Cl^{k+1}|t|\min\big\{(1+L)^j,e^{CL-cr}\big\}.
+\]
+For the first difference the same tail bound holds with $l$ in place of $l^{k+1}$. Now $t=s/b$ gives $L\le |s|$. Use the exponential bound for $|s|\le c' r$ with $c'$ small and the polynomial bound times the kernel tail otherwise. After extracting the stated prefactor, the bound is at most
+\[
+ C e^{-cr/2}\int |s f(s)|\dd s+C\int_{|s|>c'r}|s|(1+|s|)^j e^{-c''\sqrt{|s|}}\dd s\le C' e^{-c'''\sqrt r} .
+\]
+This proves \eqref{eq:two} with its explicit prefactors. The argument for a single propagation also shows that a fixed-width filter sends $\loc(z)$ to $\loc(z)$: split the incoming radii at half the target radius. Neither a many-body norm of $E$ nor a propagation speed of order one has been used.
+\end{proof}
+
+\subsection{Two left inverses on the row index}
+For $B=B_h(i)$ and a row $\gamma$ centered at $j\in B$, define
+\begin{equation}\label{eq:matrix}
+ M^b_{\alpha\gamma,h}=D^b_{\alpha,h}F_{B,j}C_\gamma^*,\qquad M^b_{\alpha\gamma}=\sum_h M^b_{\alpha\gamma,h},\qquad N^{d,b}=(1+M^b)C.
+\end{equation}
+Use zero entries for $j\notin B$. The last equality uses \eqref{eq:C} and $\sum_{j\in B}F_{B,j}Q_j=1-P_B$ on the right. No interchange of odd factors is made. For a matrix equipped with this decomposition, bound both
+\begin{equation}\label{eq:bi}
+ \sup_\alpha\sum_{\gamma,h}e^{c'\sqrt h}\|M^b_{\alpha\gamma,h}\|,\qquad
+ \sup_\gamma\sum_{\alpha,h}e^{c'\sqrt h}\|M^b_{\alpha\gamma,h}\|
+\end{equation}
+by $Cl/b$: in either direction the number of centers per radius is bounded by one ball volume. For example, fixing the column first gives a bound $C(l/b)\sum_{h\ge0}(1+h)^d e^{-(c-c')\sqrt h}$ by the pointwise layer estimate. This converges for $c'<c$ without any cutoff proportional to $1/l$. Multiplying matrices adds radii along paths. The union of all supports and the terminal center lie in the starting ball of this summed radius. Both bounds are submultiplicative by $\sqrt{x+y}\le\sqrt{x}+\sqrt{y}$. Choose $A$ large first and then $l_0$ small so the maximum of \eqref{eq:bi} is below $1/2$ at both widths. Thus $S^b=(1+M^b)^{-1}$ exists by a Neumann series, with $S^b-1$ of size $Cl/b$ in both sums. These estimates also show that $S^b$ preserves ball rows with a root-exponential tail at a possibly reduced rate.
+
+Form the following columns in this order:
+\begin{align}
+ \NN&=N^{Al},\qquad Y=S^{Al}\NN=C+\loc(l^k),\label{eq:Y}\\
+ L_\alpha&={\cal F}_{\eta,\alpha}^{H'}(Y_\alpha),\qquad Z^{\rm row}=S^\eta L=C+\loc(l^k),\label{eq:wide}\\
+ r_i&=\sum_{\alpha:i} C_\alpha^* Z^{\rm row}_\alpha=Q_i-D_i,\qquad Q_iD_i=D_i=\loc(l^k).\label{eq:rows}
+\end{align}
+Indeed $S^b N^{d,b}=C$; subtract the reference first in \eqref{eq:Y} and use $L-N^{d,\eta}=\loc(l^k)$ in \eqref{eq:wide}. A narrow reference row differs from the bare one by $O(1/A)$, not generally $O(l)$. The second inverse removes the reference part of the wide row, needed to retain high order. Neither left inverse is assumed to preserve a frequency band.
+
+If $\Pi$ commutes with $H'$ and $\NN\Pi=0$, then $Y\Pi=0$, $L\Pi=0$, and $r_i\Pi=0$: the outer operations are left multiplications and the intervening filter preserves this right zero by \eqref{eq:filter}. In particular take $K'=VKV^*$ and $\Pi=\Id_{K'<g-Al}$. By Lemma~\ref{lem:transport} with $\theta=l^k$ we obtain $(1-P)\WW\Pi=0$. This proves the exact window with $\UU=\WW V$. At each site the family $C$ transforms unitarily among rows of the same frequency under an on-site symmetry. The ball reference rows transform likewise and $M^b$ transforms by conjugation in row indices. This proves covariance throughout, and after contraction with $C^*$ each constraint is even and invariant. One may resolve a conserved charge into its increments at the row level. This argument requires symmetries of the terms and does not presume preservation of all spectral projections of $H$ by $\UU$.
