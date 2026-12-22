@@ -1,4 +1,4 @@
-"""Three exact examples. Only writes to work/results; no fitting or remote data."""
+"""Exact examples and finite-size energy scales, from SM S6. No fit or remote data."""
 from pathlib import Path
 import os
 root = Path(__file__).resolve().parents[1]
@@ -38,4 +38,41 @@ c.plot(s,z,'k-',lw=1.6,label='Second-order truncation'); c.axhline(1-w,linestyle
 c.set(xlim=(0,2),ylim=(-.08,2.2),xticks=[0,.5,1,1.5,2],yticks=[0,1,2],xlabel='Reduced time  $t/t_*$' ,ylabel='Correlation error')
 c.text(1,1.23,'Second order',ha='center');c.text(1,.22,'Full compression',ha='center',color='.25')
 fig.savefig(out/'overview.pdf',metadata={'CreationDate':None,'ModDate':None})
-fig.savefig(out/'overview.png',dpi=180);plt.close(fig)
+fig.savefig(out/'overview.png',dpi=180)
+
+# The same axes, exported separately for narrow screens.
+fig.canvas.draw()
+for axis, name in zip(axes, ('spectrum', 'pulses', 'phase')):
+    box = axis.get_tightbbox(fig.canvas.get_renderer()).transformed(fig.dpi_scale_trans.inverted())
+    fig.savefig(out / (name + '.png'), dpi=240, bbox_inches=box.padded(.12))
+plt.close(fig)
+
+# Even exchange rings, SM S6, Eq. (S43). The spin-wave eigenvalue is
+# an upper bound on the many-body gap, not an assumption about its value.
+# N*l/2 is a product-state expectation, not necessarily an eigenvalue.
+sites = 2 ** np.arange(2, 9)
+omega = 2 * l * np.sin(np.pi / sites) ** 2
+alternating = sites * l / 2
+fig, ax = plt.subplots(figsize=(6.25, 3.35))
+fig.subplots_adjust(left=.137, right=.964, top=.946, bottom=.195)
+ax.set_xscale('log', base=2)
+ax.set_yscale('log')
+ax.set_xlim(3.65, 280)
+ax.set_ylim(1.e-5, 22.)
+ax.set_xticks(sites, [str(n) for n in sites])
+ax.set_yticks([1.e-5, 1.e-3, 1.e-1, 1., 10.])
+ax.minorticks_off()
+ax.tick_params(labelsize=12, length=3.5, width=.8)
+ax.set_axisbelow(True)
+ax.grid(axis='y', ls=':', lw=.65, color='.79')
+ax.set_xlabel(r'Ring size $N$', fontsize=12)
+ax.set_ylabel(r'Energy / $g$', fontsize=12)
+ax.plot(sites, alternating, 's-', ms=5.4, mfc='white', mew=1.2, lw=1.4, color='.26')
+ax.axhline(r, ls=(0, (5, 3)), lw=1.45, color='.12')
+ax.plot(sites, omega, 'o-', ms=5.0, lw=1.5, color='black')
+ax.text(43, 4.8, r'$N\ell/2$', va='center', ha='center', fontsize=13)
+ax.text(5.0, 2.8, r'$r=\sqrt{1+4\ell^2}$', va='center', fontsize=12)
+ax.text(17, .0012, r'$\omega_1$', va='center', ha='center', fontsize=14)
+fig.savefig(out/'ring-scales.pdf', metadata={'CreationDate':None, 'ModDate':None})
+fig.savefig(out/'ring-scales.png', dpi=240)
+plt.close(fig)

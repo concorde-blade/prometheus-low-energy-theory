@@ -40,7 +40,10 @@ def main():
         if not n.endswith(('.md','.html')): continue
         src = ROOT / n
         text = src.read_text(encoding='utf-8')
-        urls = re.findall(r'\]\(([^)\s]+)\)', text) if n.endswith('.md') else re.findall(r'href="([^"]+)"', text)
+        # GitHub Markdown also permits embedded figures with explicit widths.
+        urls = re.findall(r'\b(?:href|src)="([^"]+)"', text)
+        if n.endswith('.md'):
+            urls.extend(re.findall(r'\]\(([^)\s]+)\)', text))
         for url in urls:
             u=urlsplit(url)
             if u.scheme or u.netloc: continue

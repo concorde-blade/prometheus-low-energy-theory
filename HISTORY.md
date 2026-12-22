@@ -1,17 +1,19 @@
 # 研究稿修订与形式化范围 / Revision history and scope
 
-**v0.1.0-preview.1 · R2–M08** — 首次公开的独立 P03 研究版本。归档标识指向固定的论文与证明源文件集合，不随在研分支的变化自动更新。此处记录数学修订，不刊载审查对话。
+[首页](README.md) · [English overview](README.en.md) · [形式化范围](VERIFICATION.md) · [归档版本](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
+
+**R2–M08 · 网页修订。** 当前文档将精确低能嵌入、全谱二次型下界及谱投影恒等式并列陈述，增加周期交换链的有限尺寸标度图。下列数学修订已包含在首次公开的预印本中。此次网页修订未改变论文、证明源文件或首版归档。
+
+The current documentation presents the main statements together and adds a finite-size scaling plot for the exchange ring. The mathematical revisions below were already part of the first public preprint. The manuscript, Lean snapshot and archive are unchanged.
 
 ## 研究稿的关键修订 / Manuscript revisions
 
-| 部分 | 修订内容 | 对结论的影响 |
-|---|---|---|
-| [摘要](paper/abstract.tex)、[S5](paper/sm_response.tex#L1-L11) | 局域探针明确为与 $`P`$ 对易的收缩算符，费米情形须为偶算符 | 单侧不变性不足以推出二阶误差 |
-| [正文](paper/letter.tex#L61-L70)、[S6](paper/sm_examples.tex#L21-L27) | 固定 $`\mathcal U=\mathcal W V`$ 及 $`\iota^*J_1\iota=0`$；加入三能级相位反例 | 多时比较不对任意谱嵌入成立 |
-| [S3](paper/sm_filters.tex#L44) | 展开连续传播估计复合时的支撑直径增长和加权求和 | 不能仅由局域代数归属断言动力学衰减 |
-| [S7](paper/sm_thermal.tex#L24-L56) | 区分固定测量结果内的 Kraus 算符、条件输出谱与不同结果的混合 | 奇算符次序的符号在双侧作用中消去；不假定跨结果输出正交 |
-| [S4](paper/sm_energy.tex#L26) | 最优相对常数限定为非负，单列 $`B=0`$ 情形 | 排除在零维正谱子空间上取极值的歧义 |
-| [正文图 1](paper/letter.tex) | 区分示例参数和一般存在性阈值 | 不由 $`\ell=0.08`$ 推断 $`\ell_0`$ |
+1. **局域探针。** [摘要](paper/abstract.tex)和 [S5](paper/sm_response.tex#L1-L11) 明确要求探针为与 $`P`$ 对易的收缩算符；费米情形还须为偶算符。单侧不变性不足以推出二阶误差。
+2. **一阶规范。** [正文](paper/letter.tex#L61-L70)固定 $`\mathcal{U}=\mathcal{W}V`$ 及 $`\iota^{\ast}J_1\iota=0`$。[三能级相位反例](paper/sm_examples.tex#L24-L25)表明，多时比较不对任意谱嵌入成立。
+3. **传播估计。** [S3](paper/sm_filters.tex#L44) 展开复合传播中支撑直径的增长及加权求和。仅由局域代数归属不能推出动力学衰减。
+4. **分级重置。** [S7](paper/sm_thermal.tex#L24-L56) 区分固定测量结果内的 Kraus 算符、条件输出谱与不同结果的混合。奇算符次序的符号在双侧作用中消去；不假定不同结果的输出正交。
+5. **广义 Rayleigh 商。** [S4](paper/sm_energy.tex#L26) 将最优相对常数限定为非负并单列 $`B=0`$ 的情形，排除在零维正谱子空间上取极值的歧义。
+6. **模型参数。** [正文图 1](paper/letter.tex#L90-L96) 区分示例参数和一般存在性阈值，不由 $`\ell=0.08`$ 推断 $`\ell_0`$。
 
 The revised manuscript specifies the commuting contraction and first-order gauge conditions, expands the composition of propagation estimates and the graded reset argument, treats the zero-detector case separately, and distinguishes the illustrative coupling from a proven threshold. Two explicit counterexamples are documented in [S6](paper/sm_examples.tex). This revision record does not certify the complete argument.
 

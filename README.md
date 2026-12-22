@@ -1,55 +1,71 @@
 # 无多体谱隙假设下的精确低能有效理论
 
-*Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*
+[English](README.en.md) · [正文 PDF，4 页](paper/main.pdf) · [补充证明 PDF，15 页](paper/supplement.pdf) · [定理与证明依赖](THEORY.md) · [复现协议](REPRODUCE.md)
 
-[English](README.en.md) · [研究稿，4 页](paper/main.pdf) · [补充材料，15 页](paper/supplement.pdf) · [命题与证明范围](THEORY.md) · [形式化对照表](VERIFICATION.md) · [复现方法](REPRODUCE.md) · [完整离线资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+**P03 · R2–M08**　研究预印本，未经同行评审。[Lean 4 部分形式化](VERIFICATION.md)。
 
-**P03 · R2–M08 · 研究预印本，部分形式化。** 本版本未经同行评审。Lean 核验覆盖带明示前提的命题及辅助引理，尚未从原始模型假设推出全文结论。数学推导、写作及数值检验使用了人工智能辅助工具，详见文末声明。
+**摘要。** 对具有一致单格点激发隙的弱耦合量子格点系统，本文构造**同一个准局域酉变换**，既精确保留指定低能窗内的全部能级及其重数，又在整个希尔伯特空间上给出修饰激发能下界。局域基态允许简并；不假设相互作用体系有体积一致的多体谱隙，也不要求截断能量与谱分离。
 
-## 摘要
+## 主定理：精确低能嵌入与全谱二次型下界
 
-本文研究有限量子格点系统在弱耦合下的低能压缩。各格点具有一致的局域激发隙，局域基态子空间允许简并。研究稿给出同一个准局域酉变换的构造，用于实现给定低能窗内的精确谱嵌入，并在全希尔伯特空间上建立修饰激发能的二次型下界。构造不假设相互作用体系具有体积一致的多体谱隙，也不要求截断能量与谱分离。进一步讨论完整压缩哈密顿量下的多时关联函数比较及全空间配分函数之比。
+**（1）模型。** 设 $`H=H_0+\lambda T`$，$`H_0=\sum_i h_i`$。单格点项满足 $`gQ_i\le h_i\le g_*Q_i`$，$`0<g\le g_*<\infty`$。令 $`P_i=1-Q_i`$ 为非零核投影，$`P=\prod_i P_i`$。记 $`K=H-E_0`$，其中 $`E_0`$ 为基态能，$`\ell=|\lambda|`$。
 
-## 模型与主要命题
+在[球体积至多按多项式增长、格点维数一致有界的有限图族](paper/sm_setup.tex#L1-L7)上，取有限程且逐点强度一致有界的相互作用。费米情形要求各项为偶算符，对称性保持分级。当 $`\ell`$ 充分小时，每个系统存在与输入态无关的准局域酉算符 $`\mathcal{U}`$，保持各项共有的格点酉对称性。取 $`a=g-A\ell>0`$，常数 $`A,C`$ 不依赖体积或多体能级间距。
 
-考虑度量球体积至多按多项式增长的有限图族，格点希尔伯特空间维数一致有界。令
+**（2）精确低能嵌入。** 严格低于阈值的整个谱子空间经旋转后都落在保留空间内：
 
-$$
-H=H_0+\lambda T,\qquad H_0=\sum_i h_i,\qquad g Q_i\le h_i\le g_* Q_i,\qquad P_i=1-Q_i\ne0 .
-$$
+```math
+(1-P)\mathcal{U}\,\mathbf{1}_{[0,a)}(K)=0.
+```
 
-其中 $`0<g\le g_*<\infty`$，相互作用 $`T=\sum_X T_X`$ 为有限程且逐点相互作用范数一致有界。费米情形要求哈密顿量各项为偶算符。记 $`P=\prod_i P_i`$，$`K=H-\min\operatorname{spec}H`$，$`\ell=|\lambda|`$。
+**（3）全谱二次型下界。** 对任意向量，包括不同能量本征态的叠加，均有
 
-研究稿的主命题为：当 $`\ell`$ 充分小时，存在与体积无关的常数 $`A,C>0`$ 和每个有限系统上的准局域酉算符 $`\mathcal U`$，使得对 $`a=g-A\ell>0`$，
+```math
+K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
+```
 
-$$
-(1-P)\mathcal U\,\mathbf 1_{[0,a)}(K)=0,\qquad
-K\ge (1-C\ell)\mathcal U^* H_0\mathcal U .
-$$
+**（4）低能谱投影恒等式。** 令 $`\iota`$ 为保留空间到全空间的自然嵌入，$`K_P=\iota^{\ast}\mathcal{U}K\mathcal{U}^{\ast}\iota`$ 为完整压缩。对任意 Borel 集 $`I\subseteq[0,a)`$，
 
-前式是谱子空间包含关系，后式对任意向量成立。二者不等价。定义 $`K_P`$ 为 $`P\mathcal U K\mathcal U^*P`$ 在 $`P\mathcal H`$ 上的限制；这里不对 $`K_P`$ 作有限阶截断。
+```math
+\mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\ast}
+=\iota\,\mathbf{1}_I(K_P)\iota^{\ast}.
+```
 
-| 研究内容 | 文稿定位 | M08 的形式化范围 |
-|---|---|---|
-| 精确低能嵌入、二次型比较及低能谱投影恒等式 | 正文 (1)–(4)，补充材料 (S1)–(S2) | [带附加假设的定理](Lean/FromIncrements.lean#L17-L83)。保留局域代数、预旋转及三类滤波增量假设 |
-| 约束输运、双频宽滤波及能量降低算符估计 | 正文 (5)–(9)，(S4)–(S33) | [加权输运](Lean/HilbertTransport.lean)、[有限球分解](Lean/ShellReduction.lean)和[探测算符估计](Lean/DetectorQuotient.lean#L70)等。部分动力学估计尚待形式化 |
-| 多时关联函数与能量测量记录 | 正文 (10)–(15)，(S34)–(S42) | [算符乘积估计](Lean/Words.lean#L172)依赖单因子估计；尚未完成从微观模型的推导 |
-| 全空间配分函数之比及低温自由能密度 | (S3)，(S46)–(S50) | [重置映射相关引理](Lean/Reset.lean)；不构成完整热力学证明 |
+式（4）由式（2）推出。压缩在窗内既不遗漏本征态，也不引入伪能级。单凭式（3）不能推出式（2）；阈值本身不在结论之内。这里不对压缩哈密顿量作有限阶截断。
 
-**尚待形式化的主要步骤。** [顶层声明第 17–49 行](Lean/FromIncrements.lean#L17-L49)仍要求给定局域算符代数及降能矩阵元、预旋转的局域相互作用分解，以及 `refSize`、`diffSize`、`propSize` 三类相邻球截断差的定量上界。费米分级、对称性及体积一致常数从原始模型的完整推导仍需核验。617 条具名定理和引理是源代码声明数，不是独立物理命题数。
+[正文（1）–（4）](paper/letter.tex#L7-L24) · [补充材料（S1）–（S3）](paper/sm_setup.tex#L1-L21) · [构造与估计](THEORY.md) · [形式化命题及其前提](Lean/FromIncrements.lean#L17-L83)
 
-## 可解模型与适用边界
+## 可解实例：多体谱隙趋零时的精确压缩
 
-[![A：局域谱测度。B：周期脉冲下的激发概率。C：完整压缩与二阶截断的自关联函数误差。](figures/overview.png)](figures/overview.pdf)
+在[周期交换链](paper/sm_examples.tex#L1-L13)上，每个格点包含自旋和一个二能级辅助自由度。对角化辅助自由度后，交换项非负且保持辅助激发数。含至少一个辅助激发的扇区中，激发能不低于 $`r=\sqrt{1+4\ell^2}`$。因此在这个模型中，**纯自旋压缩精确给出区间 $`[0,r)`$ 内的谱**。
 
-**图 1.** 取能量单位 $`g=1`$，$`\ell=0.08`$。A：含 12 个四维格点的周期交换链，按简并频率合并谱权重，纵轴为对数尺度。B：单格点两能级系统中重复施加脉冲及自由演化的激发概率。C：三能级系统的自关联函数绝对误差，$`t_*=\pi/(\ell^2-\Delta)`$。三图分别由解析表达式生成；参数选择不构成一般小耦合阈值的估计。
+<p align="center">
+  <a href="figures/ring-scales.pdf"><img src="figures/ring-scales.png" width="630" alt="周期交换链的三个能标：自旋波能量随格点数按负二次幂衰减，辅助激发代价恒定，交错自旋乘积态的能量期望线性增长。"></a>
+</p>
 
-[模型、归一化及反例](MODELS.md) · [矢量图](figures/overview.pdf) · [离线参数图版](exhibit/index.html) · [数值数据](data/) · [修订记录](HISTORY.md)
+**有限尺寸标度。** 取 $`g=1`$、$`\ell=0.08`$。实心圆为自旋波能量 $`\omega_1=\ell[1-\cos(2\pi/N)]`$，它给出最低正激发能的**上界**，随格点数按 $`N^{-2}`$ 趋零。虚线为辅助激发代价。空心方块为偶数格点上交错自旋乘积态的能量期望 $`N\ell/2`$，并非指定本征值。保留空间的能宽可超过辅助激发代价。图中参数不用于估计一般定理的小耦合阈值。
 
-## 版本及可复现性
+[矢量图](figures/ring-scales.pdf) · [绘图源码](tools/overview.py) · [谱测度、脉冲序列与截断误差](MODELS.md)
 
-- [LaTeX 正文](paper/main.tex) · [补充证明](paper/supplement.tex) · [BibTeX](paper/references.bib)
-- [Lean 工程](Lean/) · [逐声明公理依赖](verification/declarations.csv) · [公式索引](verification/correspondence.csv) · [内核回放记录](verification/replay.log)
-- [复现流程](REPRODUCE.md) · [依赖锁定](Lean/lake-manifest.json) · [文件校验清单](SHA256SUMS.txt)
+## 多时关联函数与低温自由能
 
-本版本不主张中性激发具有统一正隙，不涉及超导长程序的证明，也不作优先权声明。请以版本标签、公式编号和相应 Lean 声明的显式前提为引用及复核依据。
+**多时关联函数。** 初末态的能量支撑与阈值之间保留固定正裕量，酉变换采用指定的一阶规范。对 $`n`$ 个支撑大小一致有界、与 $`P`$ 对易的局域收缩探针（费米情形为偶算符），完整压缩的关联函数误差为 $`O(n^2\ell^2)`$，常数对体积及所有等待时间一致。双能级脉冲模型表明，探针次数的二次依赖一般不能改为线性。[正文（10）–（15）](paper/letter.tex#L61-L89) · [反例与适用条件](MODELS.md)
+
+**全空间热迹。** 按[式（S46）](paper/sm_thermal.tex#L1-L7)选取较高的固定预旋转阶数。记 $`F`$ 和 $`F_P`$ 分别为原体系和完整压缩体系的自由能。在固定单位制下，对 $`\beta\ge1`$，由配分函数比的双侧界得到
+
+```math
+0\le \frac{F_P-F}{|\Lambda|}\le \frac{C}{\beta}e^{-\beta(g-C\ell)}.
+```
+
+这一估计针对全空间热迹，不蕴含固定粒子数扇区的相同结论，也不意味着局域 Gibbs 态相等。[式（S3）及其证明](paper/sm_thermal.tex)
+
+## 证明范围与复现材料
+
+**手稿与形式化的区别。** M08 的[顶层定理](Lean/FromIncrements.lean#L17-L49)仍以局域代数和降能算符数据、预旋转分解及三类滤波增量界为前提。多时响应与热力学部分仅有若干引理完成形式化，尚未从微观假设贯通全部结论。
+
+- **论文：** [LaTeX 正文](paper/main.tex) · [补充材料](paper/supplement.tex) · [BibTeX](paper/references.bib) · [关键修订](HISTORY.md)
+- **形式化：** [证明范围](VERIFICATION.md) · [公式与 Lean 声明对照](verification/correspondence.csv) · [逐声明公理依赖](verification/declarations.csv) · [内核回放记录](verification/replay.log)
+- **复算：** [解析与矩阵检验](MODELS.md) · [数值数据](data/) · [复现协议](REPRODUCE.md) · [当前文件校验清单](SHA256SUMS.txt)
+- **离线阅读：** [下载首版预印本归档 ZIP](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)，解压后在浏览器中打开 `exhibit/index.html`。首版归档不随本页修订。
+
+手稿披露了人工智能工具在数学推导、写作和数值检验中的使用。本研究不主张一般中性谱隙或超导长程序，也不作优先权声明。

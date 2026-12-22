@@ -1,53 +1,71 @@
 # Exact Low-Energy Effective Theory without a Many-Body Spectral Gap
 
-[中文](README.md) · [Manuscript, 4 pp.](paper/main.pdf) · [Supplement, 15 pp.](paper/supplement.pdf) · [Theorem statements](THEORY.en.md) · [Formalization scope](VERIFICATION.md) · [Reproduction](REPRODUCE.md) · [Offline research archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+[中文](README.md) · [Letter, 4 pages](paper/main.pdf) · [Supplement, 15 pages](paper/supplement.pdf) · [Theorems and proofs](THEORY.en.md) · [Reproduction](REPRODUCE.md)
 
-**P03 · R2–M08 · Research preprint with a partial formalization.** This version has not been peer reviewed. The Lean project checks conditional statements and auxiliary lemmas. It does not derive all manuscript claims from the microscopic hypotheses. The manuscript discloses the use of AI tools in mathematical derivations, writing and numerical checks.
+**P03 · R2–M08** · Research preprint, not peer reviewed. [Partial Lean 4 formalization](VERIFICATION.md).
 
-## Abstract
+**Abstract.** For weakly coupled quantum lattice systems with a uniform on-site excitation gap, we construct **one quasi-local unitary** that preserves all levels and multiplicities in a prescribed low-energy window and bounds the dressed excitation cost on the full Hilbert space. The on-site ground spaces may be degenerate. We assume neither a uniform many-body gap above the interacting ground space nor spectral separation at the cutoff.
 
-We study the compression of weakly interacting finite quantum lattice systems with a uniform on-site excitation gap and possibly degenerate on-site ground spaces. The manuscript constructs a common quasi-local unitary for exact spectral inclusion on a prescribed low-energy window and a quadratic-form lower bound on the dressed excitation cost on the full Hilbert space. Neither a uniform many-body gap above the interacting ground space nor spectral separation at the cutoff is assumed. Additional results concern multi-time correlation functions under the full compressed Hamiltonian and the ratio of full-space to compressed partition functions.
+## Main theorem: exact inclusion and an all-state energy bound
 
-## Microscopic hypotheses and principal statements
+**(1) Model.** Let $`H=H_0+\lambda T`$ and $`H_0=\sum_i h_i`$, with $`gQ_i\le h_i\le g_*Q_i`$ and $`0<g\le g_*<\infty`$. Let $`P_i=1-Q_i`$ be the nonzero on-site kernel projections and $`P=\prod_i P_i`$. Write $`K=H-E_0`$ for the energy above the ground state and $`\ell=|\lambda|`$.
 
-Consider a family of finite graphs of polynomial volume growth with uniformly bounded site dimensions. Set
+Consider [finite graphs of polynomial volume growth](paper/sm_setup.tex#L1-L7) with uniformly bounded site dimensions and finite-range interactions of bounded strength per site. For fermions the Hamiltonian terms are even and the symmetries preserve the grading. At sufficiently small $`\ell`$, each system admits a state-independent quasi-local unitary $`\mathcal{U}`$ preserving common on-site unitary symmetries of the terms. Set $`a=g-A\ell>0`$. The constants $`A,C`$ are independent of volume and many-body level spacings.
 
-$$
-H=H_0+\lambda T,\qquad H_0=\sum_i h_i,\qquad g Q_i\le h_i\le g_*Q_i,\qquad P_i=1-Q_i\ne0 .
-$$
+**(2) Exact low-energy inclusion.** The rotation maps the entire spectral subspace strictly below the cutoff into the retained space:
 
-Here $`0<g\le g_*<\infty`$, the interaction $`T=\sum_X T_X`$ is finite range with uniformly bounded strength per site, and all Hamiltonian terms are even in the fermionic case. Write $`P=\prod_i P_i`$, $`K=H-\min\operatorname{spec} H`$ and $`\ell=|\lambda|`$.
+```math
+(1-P)\mathcal{U}\,\mathbf{1}_{[0,a)}(K)=0.
+```
 
-For sufficiently small $`\ell`$, the manuscript asserts the existence of volume-independent $`A,C>0`$ and a quasi-local unitary $`\mathcal U`$ for each finite system such that, with $`a=g-A\ell>0`$,
+**(3) All-state quadratic-form bound.** The following inequality holds on arbitrary vectors, including superpositions of different energies:
 
-$$
-(1-P)\mathcal U\,\mathbf 1_{[0,a)}(K)=0,\qquad
-K\ge (1-C\ell)\mathcal U^*H_0\mathcal U .
-$$
+```math
+K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
+```
 
-The first assertion is an exact subspace inclusion. The second is a quadratic-form inequality on arbitrary vectors; it does not by itself imply the first. The compressed operator $`K_P`$ is the restriction of $`P\mathcal U K\mathcal U^*P`$ to $`P\mathcal H`$, not a finite-order perturbative truncation.
+**(4) Equality of spectral projections.** Let $`\iota`$ include the retained space into the full Hilbert space, and define the full compression $`K_P=\iota^{\ast}\mathcal{U}K\mathcal{U}^{\ast}\iota`$. For every Borel set $`I\subseteq[0,a)`$,
 
-| Statement | Manuscript | Scope of the M08 formalization |
-|---|---|---|
-| Low-energy inclusion, relative form bound and spectral projections | (1)–(4), (S1)–(S2) | [Conditional theorem](Lean/FromIncrements.lean#L17-L83) under local algebra, preliminary rotation and quantitative filter assumptions |
-| Constraint transport, two filter widths and energy-decreasing operator estimates | (5)–(9), (S4)–(S33) | [Weighted transport](Lean/HilbertTransport.lean), [finite-ball reduction](Lean/ShellReduction.lean), [detector bound](Lean/DetectorQuotient.lean#L70); dynamical inputs remain |
-| Multi-time correlation functions and energy records | (10)–(15), (S34)–(S42) | [Product estimate](Lean/Words.lean#L172) from single-factor hypotheses; not the full physical realization |
-| Partition functions and low-temperature free-energy density | (S3), (S46)–(S50) | [Reset identities](Lean/Reset.lean); the thermal theorem is not formalized end to end |
+```math
+\mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\ast}
+=\iota\,\mathbf{1}_I(K_P)\iota^{\ast}.
+```
 
-**Outstanding hypotheses.** The [signature of the main Lean theorem](Lean/FromIncrements.lean#L17-L49) still requires local algebra and lowering-operator data, the local interaction decomposition after a preliminary rotation, and quantitative bounds `refSize`, `diffSize`, `propSize` on adjacent finite-ball differences. The microscopic derivation of uniform constants, fermionic grading and symmetries is incomplete. The 617 named theorems and lemmas count source declarations, not independent physical results.
+Equation (4) follows from (2): the compression neither loses eigenstates nor introduces spurious levels in the window. Equation (3) alone does not imply (2). The threshold is excluded, and the compressed Hamiltonian is not truncated at any finite perturbative order.
 
-## Solvable models and limitations
+[Letter (1)–(4)](paper/letter.tex#L7-L24) · [Supplement (S1)–(S3)](paper/sm_setup.tex#L1-L21) · [Construction and estimates](THEORY.en.md) · [Conditional Lean result](Lean/FromIncrements.lean#L17-L83)
 
-[![A: local spectral measure; B: transition probability under periodic pulses; C: autocorrelation errors for full compression and second-order truncation.](figures/overview.png)](figures/overview.pdf)
+## Solvable example: exact compression with a closing many-body gap
 
-**Figure 1.** Units $`g=1`$, $`\ell=0.08`$. A: local spectral measure of a 12-site exchange ring, with coincident lines aggregated on a logarithmic ordinate. B: excited-state probability of a two-level site under repeated pulses interleaved with free evolution. C: absolute autocorrelation error in a three-level system, $`t_*=\pi/(\ell^2-\Delta)`$. The panels are evaluated from closed-form expressions. The chosen parameters do not estimate the general weak-coupling threshold.
+In the [periodic exchange chain](paper/sm_examples.tex#L1-L13), each site carries a spin and a two-level auxiliary degree of freedom. In the rotated basis the exchange term is positive semidefinite and preserves the number of auxiliary excitations. Every sector with at least one such excitation costs at least $`r=\sqrt{1+4\ell^2}`$. Thus **the spin-only compression reproduces the spectrum on $`[0,r)`$ exactly** in this model.
 
-[Models and counterexamples](MODELS.md) · [Vector figure](figures/overview.pdf) · [Offline parametric plots](exhibit/index.html) · [Numerical data](data/) · [Revision history](HISTORY.md)
+<p align="center">
+  <a href="figures/ring-scales.pdf"><img src="figures/ring-scales.png" width="630" alt="As the exchange ring grows, the spin-wave energy decreases as the inverse square of its size, the auxiliary cost stays fixed, and the alternating product-state expectation increases linearly."></a>
+</p>
 
-## Reproducibility
+**Finite-size scaling.** With $`g=1`$ and $`\ell=0.08`$, the filled circles show the spin-wave energy $`\omega_1=\ell[1-\cos(2\pi/N)]`$. This **upper bound** on the first positive energy vanishes as $`N^{-2}`$. The dashed line is the auxiliary excitation cost. Open squares show the expectation $`N\ell/2`$ in the alternating spin product state on even rings, not an assigned eigenvalue. The retained bandwidth can exceed the auxiliary cost. The illustrative coupling does not estimate the general smallness threshold.
 
-- [LaTeX manuscript](paper/main.tex) · [Supplement](paper/supplement.tex) · [BibTeX](paper/references.bib)
-- [Lean sources](Lean/) · [Declaration-level axiom audit](verification/declarations.csv) · [Equation index](verification/correspondence.csv) · [Kernel replay](verification/replay.log)
-- [Reproduction procedure](REPRODUCE.md) · [Locked dependencies](Lean/lake-manifest.json) · [Checksums](SHA256SUMS.txt)
+[Vector figure](figures/ring-scales.pdf) · [Plot source](tools/overview.py) · [Spectral measures, pulses and truncation errors](MODELS.md)
 
-No inference of a uniform neutral gap or superconducting long-range order is intended. No priority claim is made. For verification, identify the release tag, equation number and explicit hypotheses of the corresponding Lean declaration.
+## Multi-time correlations and low-temperature free energy
+
+**Multi-time correlations.** Restrict the initial and final states to an interior window with fixed positive margin and use the specified first-order gauge. For $`n`$ local contractions of uniformly bounded support commuting with $`P`$ (even for fermions), the correlation error under full compression is $`O(n^2\ell^2)`$, uniformly in volume and all waiting times. A two-level pulse protocol excludes a general linear dependence on the probe count. [Letter (10)–(15)](paper/letter.tex#L61-L89) · [Counterexamples and scope](MODELS.md)
+
+**Full thermal trace.** Choose the higher fixed order of the preliminary rotation in [(S46)](paper/sm_thermal.tex#L1-L7). For $`\beta\ge1`$ in fixed units, the two-sided partition-function comparison bounds the difference between the full and compressed free energies $`F`$ and $`F_P`$:
+
+```math
+0\le \frac{F_P-F}{|\Lambda|}\le \frac{C}{\beta}e^{-\beta(g-C\ell)}.
+```
+
+This full-trace estimate does not establish the corresponding fixed-number result or equality of local Gibbs states. [Proof of (S3)](paper/sm_thermal.tex)
+
+## Formal scope and reproducibility
+
+**Manuscript versus formalization.** The [principal M08 theorem](Lean/FromIncrements.lean#L17-L49) still assumes local algebra and lowering-operator data, a preliminary rotation and three quantitative filter-increment bounds. Only component lemmas of the multi-time and thermal arguments are formalized. The microscopic hypotheses have not been connected to every conclusion in Lean.
+
+- **Manuscript:** [Letter source](paper/main.tex) · [Supplement](paper/supplement.tex) · [BibTeX](paper/references.bib) · [Revisions](HISTORY.md)
+- **Formalization:** [Scope](VERIFICATION.md) · [Equation-to-declaration index](verification/correspondence.csv) · [Axiom audit](verification/declarations.csv) · [Kernel replay](verification/replay.log)
+- **Replication:** [Analytic and matrix tests](MODELS.md) · [Data](data/) · [Protocol](REPRODUCE.md) · [Current file manifest](SHA256SUMS.txt)
+- **Offline reading:** [Download the original preprint archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip), extract it and open `exhibit/index.html` in a browser. The archive is independent of revisions to this page.
+
+The manuscript discloses the use of AI tools in mathematical derivations, writing and numerical checks. No claim of a general neutral gap, superconducting long-range order or priority is made.
