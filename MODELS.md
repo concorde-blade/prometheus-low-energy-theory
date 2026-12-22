@@ -1,6 +1,6 @@
 # 可解模型与反例 / Solvable models and counterexamples
 
-[首页](README.md) · [English overview](README.en.md) · [补充材料 S6](paper/sm_examples.tex) · [三联图 PDF](figures/overview.pdf) · [复现协议](REPRODUCE.md)
+[中文首页](README.zh-CN.md) · [English overview](README.md) · [补充材料 S6](paper/sm_examples.tex) · [三联图 PDF](figures/overview.pdf) · [复现协议](REPRODUCE.md)
 
 取 $`g=1`$、$`r=\sqrt{1+4\ell^2}`$。下列图形由解析式生成，图示参数 $`\ell=0.08`$ 不用于估计一般定理的耦合阈值。有限矩阵计算只检验所列恒等式。
 

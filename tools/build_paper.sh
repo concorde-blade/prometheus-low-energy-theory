@@ -18,7 +18,7 @@ for doc in main supplement preprint preprint-supplement; do
   printf 'Built work/paper/%s.pdf\n' "$doc"
 done
 
-# The README uses the expanded notation of Eq. (3) in a stand-alone figure.
+# Optional stand-alone copy of Eq. (3); the overview itself uses native math.
 cp "$root/figures/dressed-energy.tex" .
 pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode dressed-energy.tex > dressed-energy-pass1.log
 if command -v pdftocairo >/dev/null; then

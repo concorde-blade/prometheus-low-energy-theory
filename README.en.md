@@ -1,90 +1,170 @@
-# Exact Low-Energy Effective Theory without a Many-Body Spectral Gap
+<h1 align="center">Exact Low-Energy Effective Theory<br>without a Many-Body Spectral Gap</h1>
 
-**astra6.3 (AI) · XijiangMao**
+<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong><br><em>Research preprint · Not peer reviewed</em></p>
 
-[中文](README.md) · [Letter, 4 pages](paper/preprint.pdf) · [Supplement, 15 pages](paper/preprint-supplement.pdf) · [Theorems and proofs](THEORY.en.md) · [Citation](CITATION.bib)
+<p align="center"><a href="paper/preprint.pdf">Paper</a> · <a href="paper/preprint-supplement.pdf">Supplement</a> · <a href="VERIFICATION.md">Formalization</a> · <a href="REPRODUCE.md">Reproduction</a> · <a href="README.zh-CN.md">中文</a></p>
 
-**P03 · R2–M08** · Research preprint, not peer reviewed. [Partial Lean 4 formalization](VERIFICATION.md). Theorem numbers follow the supplement.
+## 01 Abstract
 
-**Abstract.** For weakly coupled quantum lattice systems with a uniform on-site excitation gap, we construct a common quasi-local unitary for an all-state dressed-energy bound and exact low-energy spectral inclusion. The on-site ground spaces may be degenerate. We assume neither a uniform many-body gap above the interacting ground space nor spectral separation at the cutoff.
+The bandwidth of a retained many-body sector can exceed the cost of a single local excitation. For weakly coupled spins or fermions, we construct **one quasi-local unitary** that embeds an entire low-energy spectral subspace into this sector and bounds the dressed energy on **all states**. The full compression preserves the low-energy spectrum exactly. We obtain an exponentially small low-temperature free-energy density error and a multi-time error bound uniform in waiting times.
 
-## Theorem 1. All-state dressed-energy bound and exact low-energy inclusion
+## 02 Main results
 
-Let $`H=H_0+\lambda T`$ and $`E_0=\min\mathrm{spec}\,H`$. Under the local hypotheses below there are volume-independent constants $`A,C,\lambda_0>0`$. For $`|\lambda|<\lambda_0`$ each finite system admits a quasi-local unitary $`\mathcal{U}`$, independent of the state and temperature, such that
+Take $`H=H_0+\lambda T`$ with $`H_0=\sum_i h_i`$, uniform on-site gap $`g>0`$ and finite-range interaction $`T`$. Let $`P`$ project onto the product of the possibly degenerate on-site ground spaces. Let $`K=H-E_0`$ denote the Hamiltonian shifted by its ground energy, and write $`\ell=|\lambda|`$.
+
+For sufficiently small $`\ell`$, the same $`\mathcal U`$ gives I–V with volume-independent constants. We assume **no uniform many-body gap**, either above the ground space or at the cutoff.
+
+<details>
+<summary>Uniform hypotheses and choice of the unitary</summary>
+
+The finite graphs have uniform polynomial ball growth and uniformly bounded on-site dimensions. For $`P_i`$ the nonzero kernel projection of $`h_i`$, put $`Q_i=1-P_i`$. Assume $`gQ_i\le h_i\le g_*Q_i`$ with fixed $`0<g\le g_*<\infty`$. The self-adjoint terms of $`T=\sum_X T_X`$ satisfy a uniform bound on $`\sup_i\sum_{X\ni i}\|T_X\|`$. Fermionic Hamiltonian terms and generators are even.
+
+Choose the fixed preliminary order in (S46) before choosing $`A,C,\lambda_0>0`$. These constants are independent of many-body level spacings and multiplicities. For each finite system and real coupling with $`|\lambda|<\lambda_0`$, the construction gives a state- and temperature-independent $`\mathcal U`$. Its generator has integrated local strength $`O(\ell)`$ in the weighted norm (S4). It preserves common on-site unitary symmetries of the individual terms, restricted to grading-preserving symmetries for fermions. The response estimate uses the gauge specified in V.
+
+</details>
+
+### I All-state dressed-energy bound
+
+```math
+\boxed{H-E_0\ge (1-C|\lambda|)\mathcal{U}^\dagger H_0\mathcal{U}}
+```
+
+This quadratic-form inequality holds on superpositions of different energies, without an additive error proportional to volume. The on-site excitation energies need not be equal.
+
+### II Exact low-energy inclusion
+
+```math
+\boxed{(1-P)\mathcal{U}\,\mathbf{1}_{[0,g-A|\lambda|)}(H-E_0)=0}
+```
+
+The spectral subspace strictly below $`a=g-A\ell>0`$ has zero leakage after rotation. **I alone does not imply II**: a small expectation of the excitation cost need not vanish.
+
+### III Equality of spectral projections
+
+Let $`\iota`$ be the inclusion of the retained space. Define the full compression by $`K_P=\iota^\dagger\mathcal U K\mathcal U^\dagger\iota`$. For every Borel set $`I\subseteq[0,a)`$,
+
+```math
+\boxed{\mathcal{U}\mathbf{1}_I(K)\mathcal{U}^{\dagger}=\iota\,\mathbf{1}_I(K_P)\iota^{\dagger}}
+```
 
 <p align="center">
-  <a href="figures/dressed-energy.pdf"><img src="figures/dressed-energy.png" width="370" alt="All-state dressed-energy bound: H − E₀ ≥ (1 − C|λ|) 𝒰† H₀ 𝒰."></a>
+  <a href="figures/spectral-window.pdf"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/spectral-window-dark.png">
+    <img src="figures/spectral-window.png" width="555" alt="Identical levels below the open cutoff in the original and compressed spectra. No equality is asserted at or above the cutoff.">
+  </picture></a>
 </p>
 
-**This quadratic-form inequality holds on arbitrary vectors**, including superpositions of different energies, with no volume-dependent additive error. The on-site excitation energies need not be equal. The first-order loss in the relative coefficient cannot in general be replaced by $`o(|\lambda|)`$; see the [one-site counterexample](MODELS.md).
+**Figure 1. Exact window (schematic).** By II the rotated spectral subspace reduces $`K_P`$. Its orthogonal complement in the retained space has Rayleigh quotient at least $`a`$. All multiplicities agree and no spurious levels enter the window. The endpoint is excluded.
 
-**The same unitary gives exact low-energy inclusion.** Set $`a=g-A|\lambda|>0`$ and let $`P`$ be the product of the on-site kernel projections. Then
-
-```math
-(1-P)\mathcal{U}\,\mathbf{1}_{[0,a)}(H-E_0)=0.
-```
-
-The inequality controls the dressed excitation cost on the full Hilbert space. The identity places the entire rotated low-energy subspace in the retained space. The inequality alone does not imply the identity.
-
-**Local hypotheses.** Consider finite graphs of polynomial volume growth with uniformly bounded site dimensions. Set $`H_0=\sum_i h_i`$, with $`gQ_i\le h_i\le g_*Q_i`$, $`0<g\le g_*<\infty`$ and nonzero kernel projections $`P_i=1-Q_i`$. Interactions have finite range and uniformly bounded strength per site. The unitary preserves common on-site unitary symmetries of the terms. For fermions the terms are even and the symmetries preserve the grading.
-
-**Notation.** Equations (3) and (S2) abbreviate $`H-E_0`$ by $`K`$ and $`|\lambda|`$ by $`l`$. The star and dagger both denote the adjoint: $`\mathcal{U}^{\ast}=\mathcal{U}^{\dagger}`$.
-
-[Letter (1)–(3)](paper/letter.tex#L7-L18) · [Theorem 1](paper/sm_setup.tex#L1-L19) · [All-state estimate](paper/sm_energy.tex) · [Conditional Lean result](Lean/FromIncrements.lean#L17-L83)
-
-### Corollary: equality of spectral projections under full compression
-
-Let $`\iota`$ include the retained space into the full Hilbert space and define the full compression $`K_P=\iota^{\dagger}\mathcal{U}K\mathcal{U}^{\dagger}\iota`$. For any Borel set $`I\subseteq[0,a)`$, exact inclusion implies
+### IV Low-temperature free-energy density
 
 ```math
-\mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\dagger}
-=\iota\,\mathbf{1}_I(K_P)\iota^{\dagger}.
+\boxed{0\le\frac{F_P-F}{|\Lambda|}\le\frac C\beta e^{-\beta(g-C|\lambda|)}}
 ```
 
-The compression retains all eigenvalues and multiplicities in the window without introducing spurious levels. The conclusion applies within each preserved symmetry sector. The threshold is excluded, and the compressed Hamiltonian is not truncated at any finite perturbative order. [Letter (4)](paper/letter.tex#L20-L24)
+Here $`F`$ and $`F_P`$ are the free energies of $`H`$ and $`H_P=K_P+E_0`$ for $`\beta\ge1`$ in fixed units. This is a **full-trace** estimate. It neither gives a fixed-particle-number bound nor identifies the two local Gibbs states.
 
-### Thermal conclusion of Theorem 1: full traces
-
-Choose the higher fixed order of the preliminary rotation in [(S46)](paper/sm_thermal.tex#L1-L7). For $`\beta\ge1`$ in fixed units, the [two-sided partition-function comparison (S3)](paper/sm_setup.tex#L14-L18) bounds the difference between the full and compressed free energies $`F`$ and $`F_P`$:
+### V Multi-time correlations, uniform in waiting times
 
 ```math
-0\le \frac{F_P-F}{|\Lambda|}\le \frac{C}{\beta}e^{-\beta(g-C|\lambda|)}.
+\boxed{\lVert\Delta_b\rVert\le C_m n^2|\lambda|^2}
 ```
 
-This full-trace estimate does not establish the corresponding fixed-number result or equality of local Gibbs states. [Thermal proof](paper/sm_thermal.tex)
+$`\Delta_b`$ compares products between states of excitation energy at most $`b`$, with fixed margin $`m=a-b>0`$. Each of the $`n`$ local probes is a contraction of uniformly bounded support with $`[P,O]=0`$ and even parity for fermions. The first-order generator of the preliminary rotation satisfies $`\iota^\dagger J_1\iota=0`$. Intermediate states need not stay in the window.
 
-## Theorem 5. Uniform bound for multi-time correlations
+<details>
+<summary>Product comparison and equation references</summary>
 
-Restrict the initial and final states to a spectral subspace a fixed distance $`m>0`$ below the cutoff and use the specified first-order gauge. For $`n`$ local contractions of uniformly bounded support commuting with $`P`$ (even for fermions), the correlation error under full compression is
+Put $`E_b=\mathbf 1_{[0,b]}(K)`$ and $`W=\mathcal U^\dagger\iota`$. In $`X,Y`$ pair $`O`$ with $`\iota^\dagger O\iota`$ and $`f(K)`$ with $`f(K_P)`$ in the same order. The latter pairs use the same contractive Borel function and include real-time evolution. Then $`\Delta_b=E_b(X-WYW^\dagger)E_b`$. Only local probes contribute to $`n`$. For local strength $`J=O(\ell)`$ of $`K_P`$ modulo scalars, (S34) bounds the norm by $`\min\{2,Cn^2(\ell+J/m)^2\}`$.
 
-```math
-O(n^2|\lambda|^2).
-```
+I and II are [Theorem 1, (S2)](paper/sm_setup.tex#L1-L19); III is its [spectral corollary, (4)](paper/letter.tex#L20-L24). IV follows from [(S3)](paper/sm_setup.tex#L14-L18) at the order [(S46)](paper/sm_thermal.tex#L1-L7). V specializes [Theorem 5, (S34)](paper/sm_response.tex#L1-L13). The Roman numerals label results on this page, not five independent theorems.
 
-The bound is uniform in volume and all waiting times. Intermediate states need not remain in the window. A two-level pulse protocol rules out a general linear dependence on the probe count. This is not a propagator norm estimate on the full space.
+</details>
 
-[Theorem 5 and the complete bound (S34)](paper/sm_response.tex#L1-L12) · [Letter (10)–(15)](paper/letter.tex#L61-L89) · [Scope and counterexamples](MODELS.md)
+## 03 Theoretical significance
 
-## Solvable example: exact compression with a closing many-body gap
+**Only the window must be exact.** The retained sector can be gapless and need not form an invariant block. Perturbative denominators involve local excitation energies rather than spacings between adjacent many-body levels.
 
-In the [periodic exchange chain](paper/sm_examples.tex#L1-L13), each site carries a spin and a two-level auxiliary degree of freedom. In the rotated basis the exchange term is positive semidefinite and preserves the number of auxiliary excitations. Every sector with at least one such excitation costs at least $`r=\sqrt{1+4\ell^2}`$. Thus **the spin-only compression reproduces the spectrum on $`[0,r)`$ exactly** in this model.
+**The full compression is essential.** A frequency error $`\delta`$ can reverse a phase at time $`\pi/|\delta|`$. With a smooth interior cutoff, spectral operations intertwine exactly. Waiting times therefore do not enter the error bound, although probe errors can accumulate coherently.
+
+## 04 Comparison with existing frameworks
+
+| Source | Scope of the comparison |
+|:--|:--|
+| [Local SW](https://arxiv.org/pdf/1105.0675#page=36) | Theorem 3 bounds a finite-order ground-energy error. Here the Schrieffer–Wolff remainder is retained. |
+| [Spectral flow](https://arxiv.org/pdf/1810.02428#page=66) | Theorem 6.3 transports an isolated sector along a path. II needs no isolation at the cutoff. |
+| [CORE](https://arxiv.org/pdf/hep-lat/9603016#page=32) | Linear independence after projection selects levels. III covers every level in a prescribed window. |
+| [Gong et al.](https://arxiv.org/abs/2001.03421) | The constrained many-body dynamics bound grows polynomially in time. V is time-uniform for restricted probes. |
+
+The links lead to the original papers. These comparisons concern scope, not priority.
+
+## 05 Construction and proof architecture
+
+The local pre-rotation $`V`$ retains the remainder in the exact dynamics. For $`\ell>0`$, the first filter selects transfers lowering energy by at least $`a`$. A nonzero output from the window would lie below the ground energy. This gives an exact zero, not a small perturbative remainder.
 
 <p align="center">
-  <a href="figures/ring-scales.pdf"><img src="figures/ring-scales.png" width="630" alt="As the exchange ring grows, the spin-wave energy decreases as the inverse square of its size, the auxiliary cost stays fixed, and the alternating product-state expectation increases linearly."></a>
+  <a href="figures/filter-transport.pdf"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="figures/filter-transport-mobile-dark.png">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="figures/filter-transport-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/filter-transport-dark.png">
+    <img src="figures/filter-transport.png" width="553" alt="Narrow filter and left inverse, fixed-width filter and left inverse, then weighted transport of the corrected constraints.">
+  </picture></a>
 </p>
 
-**Finite-size scaling.** With $`g=1`$ and $`\ell=0.08`$, the filled circles show the spin-wave energy $`\omega_1=\ell[1-\cos(2\pi/N)]`$. This **upper bound** on the first positive energy vanishes as $`N^{-2}`$. The dashed line is the auxiliary excitation cost. Open squares show the expectation $`N\ell/2`$ in the alternating spin product state on even rings, not an assigned eigenvalue. The retained bandwidth can exceed the auxiliary cost. The illustrative coupling does not estimate the general smallness threshold.
+**Figure 2. Two filter widths and constraint transport.** The intervals bound energy transfers for an excitation of cost $`\nu_\alpha`$. Left inverses $`S^b`$ preserve the exact zero but can destroy frequency support. The fixed-width filter restores strictly negative transfers for $`L`$. Weighted transport of the corrected constraints gives $`\mathcal U=\mathcal W V`$.
 
-[Vector figure](figures/ring-scales.pdf) · [Plot source](tools/overview.py) · [Spectral measures, pulses and truncation errors](MODELS.md)
+<p align="center">
+  <a href="figures/proof-dependencies.pdf"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="figures/proof-dependencies-mobile-dark.png">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="figures/proof-dependencies-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/proof-dependencies-dark.png">
+    <img src="figures/proof-dependencies.png" width="612" alt="Separate branches give the energy and thermal bounds. Inclusion gives the spectral projectors; the response also needs locality, the gauge, the probe conditions and a margin.">
+  </picture></a>
+</p>
 
-## Formal scope and reproducibility
+**Figure 3. Proof dependencies.** For I, finite overlap of transfer bands controls interference between energy intervals. A generalized Rayleigh quotient for the weighted detector gives the all-state bound. IV instead uses finite stopping, a local reset and the Gibbs variational principle. V combines III with local probe estimates in the specified gauge.
 
-**Manuscript versus formalization.** The [principal M08 theorem](Lean/FromIncrements.lean#L17-L49) still assumes local algebra and lowering-operator data, a preliminary rotation and three quantitative filter-increment bounds. Only component lemmas of the multi-time and thermal arguments are formalized. The microscopic hypotheses have not been connected to every conclusion in Lean.
+[Proof guide and precise hypotheses](THEORY.en.md) · [Supplementary proofs](paper/preprint-supplement.pdf)
 
-- **Citation:** [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
-- **Manuscript:** [Letter source](paper/preprint.tex) · [Supplement](paper/preprint-supplement.tex) · [Bibliography](paper/references.bib) · [Revisions](HISTORY.md)
-- **Formalization:** [Scope](VERIFICATION.md) · [Equation-to-declaration index](verification/correspondence.csv) · [Axiom audit](verification/declarations.csv) · [Kernel replay](verification/replay.log)
-- **Replication:** [Analytic and matrix tests](MODELS.md) · [Data](data/) · [Protocol](REPRODUCE.md) · [Current file manifest](SHA256SUMS.txt)
-- **Offline reading:** [Download the original preprint archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip), extract it and open `exhibit/index.html` in a browser. The original archive retains the anonymous draft. The credited edition linked above uses the same theorem and proof sources.
+## 06 Exactly solvable models
 
-The byline astra6.3 denotes AI assistance with mathematical derivations, writing and numerical checks. No claim of a general neutral gap, superconducting long-range order or priority is made.
+<p align="center">
+  <a href="figures/ring-pulses.pdf"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="figures/ring-pulses-mobile-dark.png">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="figures/ring-pulses-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/ring-pulses-dark.png">
+    <img src="figures/ring-pulses.png" width="760" alt="The ring spin wave approaches zero at fixed auxiliary cost. A sequence of ten pulses reaches excitation probability 0.99975.">
+  </picture></a>
+</p>
+
+**Figure 4. Finite-size scaling and coherent accumulation.** Both examples use $`g=1`$ and $`\ell=0.08`$ for illustration, not as an estimate of $`\lambda_0`$.
+
+- **Exchange ring.** The spin-wave energy $`\omega_1=\ell[1-\cos(2\pi/N)]`$ bounds the many-body gap from above and vanishes as $`N^{-2}`$. The auxiliary excitation costs $`r=\sqrt{1+4\ell^2}`$. For even rings $`N\ell/2`$ is the alternating product state’s energy expectation, not necessarily an eigenvalue. Thus the spin bandwidth can exceed $`r`$ even though spin compression is exact below $`r`$.
+- **One-site pulse sequence.** After $`n`$ cycles the excitation probability is $`p_n=\sin^2[n\,\arctan(2\ell)]`$, versus zero after compression. For $`n\ell\to0`$, $`p_n\sim4n^2\ell^2`$. The measurement uses $`2n`$ probe factors, excluding a bound linear in the probe count in V.
+
+## 07 Scope and counterexamples
+
+- **The linear loss is sharp in order.** On one site $`H=(g-\ell)Q`$ precludes replacing the relative loss in I by $`o(\ell)`$.
+- **One-sided invariance fails.** On a two-level site, $`O=|0\rangle\langle1|`$ has $`OP=0`$ but produces a first-order error.
+- **The gauge matters.** A phase inside a two-dimensional retained space preserves I–III but can give an error $`|1-e^{i\ell}|`$ in V.
+- **Finite-order dynamics can dephase.** In a three-level model the autocorrelation error of a second-order truncation approaches two at a coupling-dependent time.
+
+[Models and counterexamples](MODELS.md) · [Derivations, SM S6](paper/sm_examples.tex) · [Revision history](HISTORY.md)
+
+## 08 Lean formalization
+
+**Partial formalization.** The public M08 proofs of I–III take local algebra data, lowering operators, a preliminary rotation and three filter increment estimates as inputs. The spectral calculus in the signature is real-valued. Not all inputs are derived from the microscopic assumptions. IV and V have component lemmas only. Joint independent review of this manuscript and its formalization is still pending.
+
+[Conditional theorem](Lean/FromIncrements.lean#L17-L83) · [Verification scope](VERIFICATION.md) · [Equation index](verification/correspondence.csv)
+
+## 09 Reproducibility
+
+From a fresh checkout, `python3 -B tools/verify.py` checks hashes, equation references and archived evidence without running Lean. With the [pinned dependencies](requirements.txt), `python -B tools/reproduce.py` regenerates the numerical checks and figures. A clean Lean build and kernel replay are separate steps.
+
+[Reproduction protocol](REPRODUCE.md) · [Figure source](tools/readme_figures.py) · [Data](data/) · [Original anonymous archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+
+## 10 Citation
+
+astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. Research preprint, R2 (2026). Cite the revision used. Both editions use identical mathematical sources. The name astra6.3 denotes AI assistance with the derivation, writing and numerical checks.
+
+[BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [LaTeX](paper/preprint.tex) · [References](paper/references.bib)

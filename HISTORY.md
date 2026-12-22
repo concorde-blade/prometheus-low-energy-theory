@@ -1,10 +1,10 @@
 # 研究稿修订与形式化范围 / Revision history and scope
 
-[首页](README.md) · [English overview](README.en.md) · [形式化范围](VERIFICATION.md) · [归档版本](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
+[中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [归档版本](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
 
-**R2–M08 · 署名阅读版。** [正文](paper/preprint.pdf)和[补充材料](paper/preprint-supplement.pdf)署名为 astra6.3（AI）与 XijiangMao。署名版与[原匿名稿](paper/main.pdf)共用定理、证明和参考文献源文件。正文（3）在首页展开了能量平移、耦合绝对值与伴随记号。该展示调整未改变二次型的适用范围或系数。
+**R2–M08 · 署名阅读版。** [正文](paper/preprint.pdf)和[补充材料](paper/preprint-supplement.pdf)署名为 astra6.3 (AI) · XijiangMao。署名版与[原匿名稿](paper/main.pdf)共用定理、证明和参考文献源文件。英文首页与中文对照版使用相同的五个结论标签和四幅图。图 1–3 为示意，图 4 来自补充材料 S6 的解析式。更新不改变原始归档、公式编号和形式化范围。
 
-The credited edition shares the mathematical sources of the anonymous archive. The homepage expands the notation in Eq. (3) and adds a finite-size scaling plot for the exchange ring. The mathematical revisions below were already present in the original preprint. The frozen PDFs, formalization and archived verification records remain unchanged.
+**Reading edition.** The English overview and its Chinese counterpart present five consequences of one construction. I–V are navigation labels, not new theorem numbers. Figures 1–3 are schematics; Figure 4 uses the exact models in SM S6. The former English URL remains a mirror of the default page. The credited PDFs and anonymous originals share their mathematical sources. The archive, equation numbers and M08 verification scope are unchanged.
 
 ## 研究稿的关键修订 / Manuscript revisions
 

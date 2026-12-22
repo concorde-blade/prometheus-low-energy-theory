@@ -1,6 +1,6 @@
 # 复现协议 / Reproduction protocol
 
-[首页](README.md) · [English overview](README.en.md) · [形式化范围](VERIFICATION.md) · [原始预印本归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
+[中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [原始预印本归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
 
 **R2–M08。** 从当前仓库副本或首版归档的根目录运行，使用各自随附的校验清单。生成物默认置于 `work/`，不覆盖归档证据。当前分支增加了署名阅读版和网页版图形，原匿名稿及 Lean 快照不变。
 
@@ -37,6 +37,16 @@ The reference interpreter is CPython 3.13.7. Do not use optimized Python: assert
 
 `python -B tools/overview.py`
 
+### 首页四图 / Overview figures
+
+`python -B tools/readme_figures.py`
+
+[绘图源码 / Source](tools/readme_figures.py) · [图 1 / Window](figures/spectral-window.pdf) · [图 2 / Filters](figures/filter-transport.pdf) · [图 3 / Dependencies](figures/proof-dependencies.pdf) · [图 4 / Models](figures/ring-pulses.pdf)
+
+图 1–3 为谱对应、滤波构造和证明依赖关系的示意图，不是数值谱。图 4a 按式（S43）的解析色散关系计算，[表中](figures/ring-scales.csv)列出首个非零动量的自旋波能量、辅助激发代价和交错乘积态能量期望。图 4b 读取[脉冲概率](data/figure_cycles.csv)，逐点核对式（S45）。两例均取单位局域隙和 0.08 的正耦合。所有输出写到 `work/results/`。
+
+Figures 1–3 are schematics, not numerical spectra. Figure 4a uses the exchange ring of (S43) with even sizes 4 through 256 in powers of two. Figure 4b checks all 21 archived pulse probabilities against (S45). Both use unit on-site gap and positive coupling 0.08. The script writes four vector PDFs, monochrome light/dark PNGs, narrow layouts for Figures 2–4 and a ring table under `work/results/`. The full reproduction command also checks the ring table against the archived values. The first anonymous archive predates these overview figures.
+
 离线图版：[下载首版资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
 
 For interactive plots, extract the archive and open `exhibit/index.html` locally. No server or network is required.
@@ -49,9 +59,9 @@ For interactive plots, extract the archive and open `exhibit/index.html` locally
 
 - **署名版 / Credited edition:** [preprint.pdf](paper/preprint.pdf) · [preprint-supplement.pdf](paper/preprint-supplement.pdf)
 - **原匿名稿 / Anonymous archive:** [main.pdf](paper/main.pdf) · [supplement.pdf](paper/supplement.pdf)
-- **首页主公式 / Display of Eq. (3):** [LaTeX](figures/dressed-energy.tex) · [PDF](figures/dressed-energy.pdf) · [PNG](figures/dressed-energy.png)
+- **独立公式图 / Stand-alone Eq. (3):** [LaTeX](figures/dressed-energy.tex) · [PDF](figures/dressed-energy.pdf) · [PNG](figures/dressed-energy.png)
 
-The script runs pdfLaTeX and BibTeX for each entry point under `work/paper/`. Both editions have a four-page letter and a fifteen-page supplement. It also compiles the displayed equation with `standalone`; `pdftocairo`, if available, produces the PNG. Fonts, timestamps and tool versions can affect binary hashes.
+The script runs pdfLaTeX and BibTeX for each entry point under `work/paper/`. Both editions have a four-page letter and a fifteen-page supplement. The overview now uses native math throughout. For separate reuse the script also compiles Eq. (3) with `standalone`; `pdftocairo`, if available, produces the PNG. Fonts, timestamps and tool versions can affect binary hashes.
 
 ## 4. 形式化复编与内核回放 / Lean rebuild and kernel replay
 

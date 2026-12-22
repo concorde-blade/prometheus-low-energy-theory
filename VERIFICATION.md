@@ -1,6 +1,6 @@
 # 形式化命题与证据范围 / Formal verification scope
 
-[首页](README.md) · [English overview](README.en.md) · [公式逐项索引](verification/correspondence.csv) · [Lean 声明索引](verification/declarations.csv) · [顶层声明](Lean/FromIncrements.lean#L17-L83) · [复核命令](REPRODUCE.md)
+[中文首页](README.zh-CN.md) · [English overview](README.md) · [公式逐项索引](verification/correspondence.csv) · [Lean 声明索引](verification/declarations.csv) · [顶层声明](Lean/FromIncrements.lean#L17-L83) · [复核命令](REPRODUCE.md)
 
 **核验单位为带类型及明示前提的 Lean 声明。** 通过内核回放并不证明手稿的所有物理假设足以实例化这些声明。该版本尚未完成对同版手稿与形式化工程的联合独立审查。
 

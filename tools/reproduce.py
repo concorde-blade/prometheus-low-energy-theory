@@ -26,12 +26,20 @@ def load(p):
     if p.suffix=='.json': return json.loads(p.read_text())
     with p.open(newline='') as f: return list(csv.DictReader(f))
 
-for name in ('examples','graded_reset','boundaries','overview'):
+for name in ('examples','graded_reset','boundaries','overview','readme_figures'):
     subprocess.run([sys.executable,'-B',str(root/'tools'/(name+'.py'))],cwd=root,check=True)
 for data in sorted((root/'data').iterdir()):
     if data.suffix in ('.csv','.json'):
         same(load(data),load(results/data.name),data.name)
         print('Matched:',data.name)
-for asset in ('chain.pdf','overview.pdf','overview.png'):
-    assert (results/asset).stat().st_size>1000,asset
+ring = root/'figures/ring-scales.csv'
+same(load(ring), load(results/ring.name), ring.name)
+print('Matched:', ring.name)
+assets = ['chain.pdf', 'overview.pdf', 'overview.png']
+for stem in ('spectral-window', 'filter-transport', 'proof-dependencies', 'ring-pulses'):
+    assets.extend(stem + suffix for suffix in ('.pdf', '.png', '-dark.png'))
+    if stem != 'spectral-window':
+        assets.extend(stem + suffix for suffix in ('-mobile.png', '-mobile-dark.png'))
+for asset in assets:
+    assert (results/asset).stat().st_size > 1000, asset
 print('Finite checks passed. See work/results/. These checks do not establish a uniform theorem.')

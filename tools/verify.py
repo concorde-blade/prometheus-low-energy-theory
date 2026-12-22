@@ -35,13 +35,20 @@ def main():
             require(q in names, q)
             points.append('Lean/'+names[q]['module_file']+':'+names[q]['line'])
         require('; '.join(points)==row['lean_locations'],row['equation'])
+    # Keep the established English URL usable and the five displays identical.
+    en = (ROOT/'README.md').read_text(encoding='utf-8')
+    zh = (ROOT/'README.zh-CN.md').read_text(encoding='utf-8')
+    require(en == (ROOT/'README.en.md').read_text(encoding='utf-8'), 'English overview mirror')
+    def displays(text):
+        return re.findall(r'^```math\n(.*?)\n```$', text, re.M | re.S)
+    require(len(displays(en)) == 5 and displays(en) == displays(zh), 'overview equations')
     links=0
     for n in sorted(recorded):
         if not n.endswith(('.md','.html')): continue
         src = ROOT / n
         text = src.read_text(encoding='utf-8')
-        # GitHub Markdown also permits embedded figures with explicit widths.
-        urls = re.findall(r'\b(?:href|src)="([^"]+)"', text)
+        # The overview uses one relative file per responsive picture source.
+        urls = re.findall(r'\b(?:href|src|srcset)="([^"]+)"', text)
         if n.endswith('.md'):
             urls.extend(re.findall(r'\]\(([^)\s]+)\)', text))
         for url in urls:

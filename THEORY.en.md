@@ -1,6 +1,6 @@
 # Hypotheses, statements and proof dependencies
 
-[Overview](README.en.md) · [中文](THEORY.md) · [Manuscript](paper/preprint.pdf) · [Supplement](paper/preprint-supplement.pdf) · [Formalization scope](VERIFICATION.md)
+[Overview](README.md) · [中文](THEORY.md) · [Manuscript](paper/preprint.pdf) · [Supplement](paper/preprint-supplement.pdf) · [Formalization scope](VERIFICATION.md)
 
 This document describes the mathematical claims of the R2–M08 manuscript. It does not identify them with the conditional propositions verified in Lean.
 

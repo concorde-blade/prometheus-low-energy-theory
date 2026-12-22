@@ -1,6 +1,6 @@
 # 模型假设、主要命题与证明依赖
 
-[首页](README.md) · [English](THEORY.en.md) · [正文](paper/preprint.pdf) · [补充材料](paper/preprint-supplement.pdf) · [形式化范围](VERIFICATION.md)
+[中文首页](README.zh-CN.md) · [English](THEORY.en.md) · [正文](paper/preprint.pdf) · [补充材料](paper/preprint-supplement.pdf) · [形式化范围](VERIFICATION.md)
 
 本文档陈述 R2–M08 研究稿的数学内容。以下命题的量词取自手稿；它们并非均已由 Lean 从微观假设导出。公式编号沿用正文与补充材料。
 

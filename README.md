@@ -1,90 +1,170 @@
-# 无多体谱隙假设下的精确低能有效理论
+<h1 align="center">Exact Low-Energy Effective Theory<br>without a Many-Body Spectral Gap</h1>
 
-**astra6.3（AI） · XijiangMao**
+<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong><br><em>Research preprint · Not peer reviewed</em></p>
 
-[English](README.en.md) · [正文 PDF，4 页](paper/preprint.pdf) · [补充证明 PDF，15 页](paper/preprint-supplement.pdf) · [定理与证明依赖](THEORY.md) · [引用](CITATION.bib)
+<p align="center"><a href="paper/preprint.pdf">Paper</a> · <a href="paper/preprint-supplement.pdf">Supplement</a> · <a href="VERIFICATION.md">Formalization</a> · <a href="REPRODUCE.md">Reproduction</a> · <a href="README.zh-CN.md">中文</a></p>
 
-**P03 · R2–M08**　研究预印本，未经同行评审。[Lean 4 部分形式化](VERIFICATION.md)。定理编号沿用补充材料。
+## 01 Abstract
 
-**摘要。** 对具有一致单格点激发隙的弱耦合量子格点系统，本文用同一个准局域酉变换建立全谱修饰能量下界和精确低能谱嵌入。局域基态允许简并；不要求相互作用体系具有体积一致的多体谱隙，也不要求截断能量与谱分离。
+The bandwidth of a retained many-body sector can exceed the cost of a single local excitation. For weakly coupled spins or fermions, we construct **one quasi-local unitary** that embeds an entire low-energy spectral subspace into this sector and bounds the dressed energy on **all states**. The full compression preserves the low-energy spectrum exactly. We obtain an exponentially small low-temperature free-energy density error and a multi-time error bound uniform in waiting times.
 
-## 定理 1　全谱修饰能量下界与精确低能嵌入
+## 02 Main results
 
-设 $`H=H_0+\lambda T`$，$`E_0=\min\mathrm{spec}\,H`$。在下述局域假设下，存在与体积无关的常数 $`A,C,\lambda_0>0`$。当 $`|\lambda|<\lambda_0`$ 时，每个有限系统存在一个不依赖输入态和温度的准局域酉算符 $`\mathcal{U}`$，使得
+Take $`H=H_0+\lambda T`$ with $`H_0=\sum_i h_i`$, uniform on-site gap $`g>0`$ and finite-range interaction $`T`$. Let $`P`$ project onto the product of the possibly degenerate on-site ground spaces. Let $`K=H-E_0`$ denote the Hamiltonian shifted by its ground energy, and write $`\ell=|\lambda|`$.
+
+For sufficiently small $`\ell`$, the same $`\mathcal U`$ gives I–V with volume-independent constants. We assume **no uniform many-body gap**, either above the ground space or at the cutoff.
+
+<details>
+<summary>Uniform hypotheses and choice of the unitary</summary>
+
+The finite graphs have uniform polynomial ball growth and uniformly bounded on-site dimensions. For $`P_i`$ the nonzero kernel projection of $`h_i`$, put $`Q_i=1-P_i`$. Assume $`gQ_i\le h_i\le g_*Q_i`$ with fixed $`0<g\le g_*<\infty`$. The self-adjoint terms of $`T=\sum_X T_X`$ satisfy a uniform bound on $`\sup_i\sum_{X\ni i}\|T_X\|`$. Fermionic Hamiltonian terms and generators are even.
+
+Choose the fixed preliminary order in (S46) before choosing $`A,C,\lambda_0>0`$. These constants are independent of many-body level spacings and multiplicities. For each finite system and real coupling with $`|\lambda|<\lambda_0`$, the construction gives a state- and temperature-independent $`\mathcal U`$. Its generator has integrated local strength $`O(\ell)`$ in the weighted norm (S4). It preserves common on-site unitary symmetries of the individual terms, restricted to grading-preserving symmetries for fermions. The response estimate uses the gauge specified in V.
+
+</details>
+
+### I All-state dressed-energy bound
+
+```math
+\boxed{H-E_0\ge (1-C|\lambda|)\mathcal{U}^\dagger H_0\mathcal{U}}
+```
+
+This quadratic-form inequality holds on superpositions of different energies, without an additive error proportional to volume. The on-site excitation energies need not be equal.
+
+### II Exact low-energy inclusion
+
+```math
+\boxed{(1-P)\mathcal{U}\,\mathbf{1}_{[0,g-A|\lambda|)}(H-E_0)=0}
+```
+
+The spectral subspace strictly below $`a=g-A\ell>0`$ has zero leakage after rotation. **I alone does not imply II**: a small expectation of the excitation cost need not vanish.
+
+### III Equality of spectral projections
+
+Let $`\iota`$ be the inclusion of the retained space. Define the full compression by $`K_P=\iota^\dagger\mathcal U K\mathcal U^\dagger\iota`$. For every Borel set $`I\subseteq[0,a)`$,
+
+```math
+\boxed{\mathcal{U}\mathbf{1}_I(K)\mathcal{U}^{\dagger}=\iota\,\mathbf{1}_I(K_P)\iota^{\dagger}}
+```
 
 <p align="center">
-  <a href="figures/dressed-energy.pdf"><img src="figures/dressed-energy.png" width="370" alt="全谱修饰能量下界：H − E₀ ≥ (1 − C|λ|) 𝒰† H₀ 𝒰。"></a>
+  <a href="figures/spectral-window.pdf"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="figures/spectral-window-dark.png">
+    <img src="figures/spectral-window.png" width="555" alt="Identical levels below the open cutoff in the original and compressed spectra. No equality is asserted at or above the cutoff.">
+  </picture></a>
 </p>
 
-**这是对任意态成立的二次型不等式**，包括不同能量本征态的叠加；右端无随体积增长的加性误差。各格点的激发能可以不同。相对系数的一阶损失一般不能改为 $`o(|\lambda|)`$，见[单格点反例](MODELS.md)。
+**Figure 1. Exact window (schematic).** By II the rotated spectral subspace reduces $`K_P`$. Its orthogonal complement in the retained space has Rayleigh quotient at least $`a`$. All multiplicities agree and no spurious levels enter the window. The endpoint is excluded.
 
-**同一个酉变换还给出严格的低能嵌入。** 令 $`a=g-A|\lambda|>0`$，$`P`$ 为各单格点核投影之积。则
-
-```math
-(1-P)\mathcal{U}\,\mathbf{1}_{[0,a)}(H-E_0)=0.
-```
-
-前一不等式控制全空间上的修饰激发能；后一等式断言整个低能子空间经旋转后严格落在保留空间内。仅凭能量下界不能推出精确嵌入。
-
-**局域假设。** 有限图族的球体积至多按多项式增长，格点维数一致有界。取 $`H_0=\sum_i h_i`$，其中 $`gQ_i\le h_i\le g_*Q_i`$、$`0<g\le g_*<\infty`$，核投影 $`P_i=1-Q_i\ne0`$。相互作用有限程且逐点强度一致有界。酉变换保持各项共有的格点酉对称性。费米情形要求哈密顿量各项为偶算符，对称性保持分级。
-
-**与论文记号的对应。** 正文（3）与补充材料（S2）将 $`H-E_0`$ 记作 $`K`$，将 $`|\lambda|`$ 记作 $`l`$，以星号表示伴随，即 $`\mathcal{U}^{\ast}=\mathcal{U}^{\dagger}`$。
-
-[正文（1）–（3）](paper/letter.tex#L7-L18) · [定理 1 原文](paper/sm_setup.tex#L1-L19) · [全谱估计的证明](paper/sm_energy.tex) · [Lean 中带前提的对应结论](Lean/FromIncrements.lean#L17-L83)
-
-### 推论：完整压缩精确保留低能谱投影
-
-记 $`\iota`$ 为保留空间到全空间的自然嵌入，$`K_P=\iota^{\dagger}\mathcal{U}K\mathcal{U}^{\dagger}\iota`$ 为完整压缩。对任意 Borel 集 $`I\subseteq[0,a)`$，由精确嵌入得到
+### IV Low-temperature free-energy density
 
 ```math
-\mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\dagger}
-=\iota\,\mathbf{1}_I(K_P)\iota^{\dagger}.
+\boxed{0\le\frac{F_P-F}{|\Lambda|}\le\frac C\beta e^{-\beta(g-C|\lambda|)}}
 ```
 
-窗内的全部本征值及其重数均被保留，压缩不引入伪能级。这一结论也适用于酉变换所保持的对称性扇区。阈值本身不在结论之内，压缩哈密顿量未经有限阶截断。[正文（4）](paper/letter.tex#L20-L24)
+Here $`F`$ and $`F_P`$ are the free energies of $`H`$ and $`H_P=K_P+E_0`$ for $`\beta\ge1`$ in fixed units. This is a **full-trace** estimate. It neither gives a fixed-particle-number bound nor identifies the two local Gibbs states.
 
-### 定理 1 的热力学结论：全空间热迹
-
-按[式（S46）](paper/sm_thermal.tex#L1-L7)选取较高的固定预旋转阶数。记 $`F`$ 和 $`F_P`$ 分别为原体系和完整压缩体系的自由能。在固定单位制下，对 $`\beta\ge1`$，由[配分函数比的双侧界（S3）](paper/sm_setup.tex#L14-L18)得到
+### V Multi-time correlations, uniform in waiting times
 
 ```math
-0\le \frac{F_P-F}{|\Lambda|}\le \frac{C}{\beta}e^{-\beta(g-C|\lambda|)}.
+\boxed{\lVert\Delta_b\rVert\le C_m n^2|\lambda|^2}
 ```
 
-该估计针对全空间热迹，不蕴含固定粒子数扇区的同一结论，也不意味着局域 Gibbs 态相等。[热迹比较的证明](paper/sm_thermal.tex)
+$`\Delta_b`$ compares products between states of excitation energy at most $`b`$, with fixed margin $`m=a-b>0`$. Each of the $`n`$ local probes is a contraction of uniformly bounded support with $`[P,O]=0`$ and even parity for fermions. The first-order generator of the preliminary rotation satisfies $`\iota^\dagger J_1\iota=0`$. Intermediate states need not stay in the window.
 
-## 定理 5　多时关联函数的一致误差界
+<details>
+<summary>Product comparison and equation references</summary>
 
-将初末态限制在距低能窗上沿至少 $`m>0`$ 的谱子空间，采用指定的一阶规范。对 $`n`$ 个支撑大小一致有界、与 $`P`$ 对易的局域收缩探针（费米情形为偶算符），固定正裕量时，完整压缩的关联函数误差为
+Put $`E_b=\mathbf 1_{[0,b]}(K)`$ and $`W=\mathcal U^\dagger\iota`$. In $`X,Y`$ pair $`O`$ with $`\iota^\dagger O\iota`$ and $`f(K)`$ with $`f(K_P)`$ in the same order. The latter pairs use the same contractive Borel function and include real-time evolution. Then $`\Delta_b=E_b(X-WYW^\dagger)E_b`$. Only local probes contribute to $`n`$. For local strength $`J=O(\ell)`$ of $`K_P`$ modulo scalars, (S34) bounds the norm by $`\min\{2,Cn^2(\ell+J/m)^2\}`$.
 
-```math
-O(n^2|\lambda|^2).
-```
+I and II are [Theorem 1, (S2)](paper/sm_setup.tex#L1-L19); III is its [spectral corollary, (4)](paper/letter.tex#L20-L24). IV follows from [(S3)](paper/sm_setup.tex#L14-L18) at the order [(S46)](paper/sm_thermal.tex#L1-L7). V specializes [Theorem 5, (S34)](paper/sm_response.tex#L1-L13). The Roman numerals label results on this page, not five independent theorems.
 
-常数对体积和所有等待时间一致，不要求探针之间的中间态仍在低能窗内。双能级脉冲模型表明，探针次数的二次依赖一般不能改为线性。该结论并非全空间传播算符的范数比较。
+</details>
 
-[定理 5 原文及完整误差界（S34）](paper/sm_response.tex#L1-L12) · [正文（10）–（15）](paper/letter.tex#L61-L89) · [适用边界与反例](MODELS.md)
+## 03 Theoretical significance
 
-## 可解实例：多体谱隙趋零时的精确压缩
+**Only the window must be exact.** The retained sector can be gapless and need not form an invariant block. Perturbative denominators involve local excitation energies rather than spacings between adjacent many-body levels.
 
-在[周期交换链](paper/sm_examples.tex#L1-L13)上，每个格点包含自旋和一个二能级辅助自由度。对角化辅助自由度后，交换项非负且保持辅助激发数。含至少一个辅助激发的扇区中，激发能不低于 $`r=\sqrt{1+4\ell^2}`$。因此在这个模型中，**纯自旋压缩精确给出区间 $`[0,r)`$ 内的谱**。
+**The full compression is essential.** A frequency error $`\delta`$ can reverse a phase at time $`\pi/|\delta|`$. With a smooth interior cutoff, spectral operations intertwine exactly. Waiting times therefore do not enter the error bound, although probe errors can accumulate coherently.
+
+## 04 Comparison with existing frameworks
+
+| Source | Scope of the comparison |
+|:--|:--|
+| [Local SW](https://arxiv.org/pdf/1105.0675#page=36) | Theorem 3 bounds a finite-order ground-energy error. Here the Schrieffer–Wolff remainder is retained. |
+| [Spectral flow](https://arxiv.org/pdf/1810.02428#page=66) | Theorem 6.3 transports an isolated sector along a path. II needs no isolation at the cutoff. |
+| [CORE](https://arxiv.org/pdf/hep-lat/9603016#page=32) | Linear independence after projection selects levels. III covers every level in a prescribed window. |
+| [Gong et al.](https://arxiv.org/abs/2001.03421) | The constrained many-body dynamics bound grows polynomially in time. V is time-uniform for restricted probes. |
+
+The links lead to the original papers. These comparisons concern scope, not priority.
+
+## 05 Construction and proof architecture
+
+The local pre-rotation $`V`$ retains the remainder in the exact dynamics. For $`\ell>0`$, the first filter selects transfers lowering energy by at least $`a`$. A nonzero output from the window would lie below the ground energy. This gives an exact zero, not a small perturbative remainder.
 
 <p align="center">
-  <a href="figures/ring-scales.pdf"><img src="figures/ring-scales.png" width="630" alt="周期交换链的三个能标：自旋波能量随格点数按负二次幂衰减，辅助激发代价恒定，交错自旋乘积态的能量期望线性增长。"></a>
+  <a href="figures/filter-transport.pdf"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="figures/filter-transport-mobile-dark.png">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="figures/filter-transport-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/filter-transport-dark.png">
+    <img src="figures/filter-transport.png" width="553" alt="Narrow filter and left inverse, fixed-width filter and left inverse, then weighted transport of the corrected constraints.">
+  </picture></a>
 </p>
 
-**有限尺寸标度。** 取 $`g=1`$、$`\ell=0.08`$。实心圆为自旋波能量 $`\omega_1=\ell[1-\cos(2\pi/N)]`$，它给出最低正激发能的**上界**，随格点数按 $`N^{-2}`$ 趋零。虚线为辅助激发代价。空心方块为偶数格点上交错自旋乘积态的能量期望 $`N\ell/2`$，并非指定本征值。保留空间的能宽可超过辅助激发代价。图中参数不用于估计一般定理的小耦合阈值。
+**Figure 2. Two filter widths and constraint transport.** The intervals bound energy transfers for an excitation of cost $`\nu_\alpha`$. Left inverses $`S^b`$ preserve the exact zero but can destroy frequency support. The fixed-width filter restores strictly negative transfers for $`L`$. Weighted transport of the corrected constraints gives $`\mathcal U=\mathcal W V`$.
 
-[矢量图](figures/ring-scales.pdf) · [绘图源码](tools/overview.py) · [谱测度、脉冲序列与截断误差](MODELS.md)
+<p align="center">
+  <a href="figures/proof-dependencies.pdf"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="figures/proof-dependencies-mobile-dark.png">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="figures/proof-dependencies-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/proof-dependencies-dark.png">
+    <img src="figures/proof-dependencies.png" width="612" alt="Separate branches give the energy and thermal bounds. Inclusion gives the spectral projectors; the response also needs locality, the gauge, the probe conditions and a margin.">
+  </picture></a>
+</p>
 
-## 证明范围与复现材料
+**Figure 3. Proof dependencies.** For I, finite overlap of transfer bands controls interference between energy intervals. A generalized Rayleigh quotient for the weighted detector gives the all-state bound. IV instead uses finite stopping, a local reset and the Gibbs variational principle. V combines III with local probe estimates in the specified gauge.
 
-**手稿与形式化的区别。** M08 的[顶层定理](Lean/FromIncrements.lean#L17-L49)仍以局域代数和降能算符数据、预旋转分解及三类滤波增量界为前提。多时响应与热力学部分仅有若干引理完成形式化，尚未从微观假设贯通全部结论。
+[Proof guide and precise hypotheses](THEORY.en.md) · [Supplementary proofs](paper/preprint-supplement.pdf)
 
-- **引用：** [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
-- **论文：** [LaTeX 正文](paper/preprint.tex) · [补充材料](paper/preprint-supplement.tex) · [参考文献库](paper/references.bib) · [关键修订](HISTORY.md)
-- **形式化：** [证明范围](VERIFICATION.md) · [公式与 Lean 声明对照](verification/correspondence.csv) · [逐声明公理依赖](verification/declarations.csv) · [内核回放记录](verification/replay.log)
-- **复算：** [解析与矩阵检验](MODELS.md) · [数值数据](data/) · [复现协议](REPRODUCE.md) · [当前文件校验清单](SHA256SUMS.txt)
-- **离线阅读：** [下载首版预印本归档 ZIP](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)，解压后在浏览器中打开 `exhibit/index.html`。首版归档保留匿名稿；本页链接至署名版，两者共用定理和证明源文件。
+## 06 Exactly solvable models
 
-署名 astra6.3 标识人工智能对数学推导、写作和数值检验的辅助。本研究不主张一般中性谱隙或超导长程序，也不作优先权声明。
+<p align="center">
+  <a href="figures/ring-pulses.pdf"><picture>
+    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="figures/ring-pulses-mobile-dark.png">
+    <source media="(max-width: 640px) and (prefers-color-scheme: light)" srcset="figures/ring-pulses-mobile.png">
+    <source media="(prefers-color-scheme: dark)" srcset="figures/ring-pulses-dark.png">
+    <img src="figures/ring-pulses.png" width="760" alt="The ring spin wave approaches zero at fixed auxiliary cost. A sequence of ten pulses reaches excitation probability 0.99975.">
+  </picture></a>
+</p>
+
+**Figure 4. Finite-size scaling and coherent accumulation.** Both examples use $`g=1`$ and $`\ell=0.08`$ for illustration, not as an estimate of $`\lambda_0`$.
+
+- **Exchange ring.** The spin-wave energy $`\omega_1=\ell[1-\cos(2\pi/N)]`$ bounds the many-body gap from above and vanishes as $`N^{-2}`$. The auxiliary excitation costs $`r=\sqrt{1+4\ell^2}`$. For even rings $`N\ell/2`$ is the alternating product state’s energy expectation, not necessarily an eigenvalue. Thus the spin bandwidth can exceed $`r`$ even though spin compression is exact below $`r`$.
+- **One-site pulse sequence.** After $`n`$ cycles the excitation probability is $`p_n=\sin^2[n\,\arctan(2\ell)]`$, versus zero after compression. For $`n\ell\to0`$, $`p_n\sim4n^2\ell^2`$. The measurement uses $`2n`$ probe factors, excluding a bound linear in the probe count in V.
+
+## 07 Scope and counterexamples
+
+- **The linear loss is sharp in order.** On one site $`H=(g-\ell)Q`$ precludes replacing the relative loss in I by $`o(\ell)`$.
+- **One-sided invariance fails.** On a two-level site, $`O=|0\rangle\langle1|`$ has $`OP=0`$ but produces a first-order error.
+- **The gauge matters.** A phase inside a two-dimensional retained space preserves I–III but can give an error $`|1-e^{i\ell}|`$ in V.
+- **Finite-order dynamics can dephase.** In a three-level model the autocorrelation error of a second-order truncation approaches two at a coupling-dependent time.
+
+[Models and counterexamples](MODELS.md) · [Derivations, SM S6](paper/sm_examples.tex) · [Revision history](HISTORY.md)
+
+## 08 Lean formalization
+
+**Partial formalization.** The public M08 proofs of I–III take local algebra data, lowering operators, a preliminary rotation and three filter increment estimates as inputs. The spectral calculus in the signature is real-valued. Not all inputs are derived from the microscopic assumptions. IV and V have component lemmas only. Joint independent review of this manuscript and its formalization is still pending.
+
+[Conditional theorem](Lean/FromIncrements.lean#L17-L83) · [Verification scope](VERIFICATION.md) · [Equation index](verification/correspondence.csv)
+
+## 09 Reproducibility
+
+From a fresh checkout, `python3 -B tools/verify.py` checks hashes, equation references and archived evidence without running Lean. With the [pinned dependencies](requirements.txt), `python -B tools/reproduce.py` regenerates the numerical checks and figures. A clean Lean build and kernel replay are separate steps.
+
+[Reproduction protocol](REPRODUCE.md) · [Figure source](tools/readme_figures.py) · [Data](data/) · [Original anonymous archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+
+## 10 Citation
+
+astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. Research preprint, R2 (2026). Cite the revision used. Both editions use identical mathematical sources. The name astra6.3 denotes AI assistance with the derivation, writing and numerical checks.
+
+[BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [LaTeX](paper/preprint.tex) · [References](paper/references.bib)
