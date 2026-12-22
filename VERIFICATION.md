@@ -20,7 +20,7 @@ The archival build and a separate prepublication rebuild used empty project buil
 
 ## 2. 顶层形式化命题 / Principal conditional result
 
-[RTwo.from_increments](Lean/FromIncrements.lean#L17-L83) 取有限维复 Hilbert 空间上自伴算符 `A`，给定的预旋转酉算符 `V` 及下表数据。代码中的 `A` 对应手稿的总哈密顿量，而非截断参数；`W` 是末级酉旋转，对应补充材料中的 $\mathcal W$，不同于多时比较中的等距嵌入 $W$。
+[RTwo.from_increments](Lean/FromIncrements.lean#L17-L83) 取有限维复 Hilbert 空间上自伴算符 `A`，给定的预旋转酉算符 `V` 及下表数据。代码中的 `A` 对应手稿的总哈密顿量，而非截断参数；`W` 是末级酉旋转，对应补充材料中的 $`\mathcal W`$，不同于多时比较中的等距嵌入 $`W`$。
 
 | 签名位置 | 已给定的数据 / Required inputs |
 |---|---|
@@ -29,8 +29,8 @@ The archival build and a separate prepublication rebuild used empty project buil
 | [35–42](Lean/FromIncrements.lean#L35-L42) | `D` 与 `L` 的局域性、局部核对易关系、`cost` 及 `rot` / Reference and rotated interactions, local kernel commutation, contact norm and rotated-Hamiltonian identity |
 | [43–49](Lean/FromIncrements.lean#L43-L49) | `refSize`、`diffSize`、`propSize`：参考滤波、双路径之差和固定频宽传播的相邻球增量界 / Adjacent-ball differences for the reference, the difference of two paths and fixed-width propagation |
 
-[结论第 50–83 行](Lean/FromIncrements.lean#L50-L83) 对同一组输入构造两组左逆、约束列与末级旋转，令 $U=WV$。第 73–76 行给出实际基态能量及任意向量二次型下界；第 77–83 行给出低能子空间包含、本征空间对应、阈值下实值谱函数及闭区间谱投影恒等式。取包含所有格点的列表对应文稿的全保留投影。零耦合另见 [RTwo.zero_coupling](Lean/Unperturbed.lean#L49)，其前提包括共同零态的存在。  
-The conclusion constructs two left inverses, the constraint column and a final rotation. The same $U=WV$ enters the all-vector form comparison and the exact low-window conclusions. The spectral calculus in this signature is real-valued. A list containing all sites gives the retained projection of the manuscript. The zero-coupling case is separate and assumes a common zero state.
+[结论第 50–83 行](Lean/FromIncrements.lean#L50-L83) 对同一组输入构造两组左逆、约束列与末级旋转，令 $`U=WV`$。第 73–76 行给出实际基态能量及任意向量二次型下界；第 77–83 行给出低能子空间包含、本征空间对应、阈值下实值谱函数及闭区间谱投影恒等式。取包含所有格点的列表对应文稿的全保留投影。零耦合另见 [RTwo.zero_coupling](Lean/Unperturbed.lean#L49)，其前提包括共同零态的存在。  
+The conclusion constructs two left inverses, the constraint column and a final rotation. The same $`U=WV`$ enters the all-vector form comparison and the exact low-window conclusions. The spectral calculus in this signature is real-valued. A list containing all sites gives the retained projection of the manuscript. The zero-coupling case is separate and assumes a common zero state.
 
 ## 3. 证明依赖与尚待形式化的环节 / Dependencies and outstanding steps
 

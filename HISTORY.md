@@ -6,12 +6,12 @@
 
 | 部分 | 修订内容 | 对结论的影响 |
 |---|---|---|
-| [摘要](paper/abstract.tex)、[S5](paper/sm_response.tex#L1-L11) | 局域探针明确为与 $P$ 对易的收缩算符，费米情形须为偶算符 | 单侧不变性不足以推出二阶误差 |
-| [正文](paper/letter.tex#L61-L70)、[S6](paper/sm_examples.tex#L21-L27) | 固定 $\mathcal U=\mathcal W V$ 及 $\iota^*J_1\iota=0$；加入三能级相位反例 | 多时比较不对任意谱嵌入成立 |
+| [摘要](paper/abstract.tex)、[S5](paper/sm_response.tex#L1-L11) | 局域探针明确为与 $`P`$ 对易的收缩算符，费米情形须为偶算符 | 单侧不变性不足以推出二阶误差 |
+| [正文](paper/letter.tex#L61-L70)、[S6](paper/sm_examples.tex#L21-L27) | 固定 $`\mathcal U=\mathcal W V`$ 及 $`\iota^*J_1\iota=0`$；加入三能级相位反例 | 多时比较不对任意谱嵌入成立 |
 | [S3](paper/sm_filters.tex#L44) | 展开连续传播估计复合时的支撑直径增长和加权求和 | 不能仅由局域代数归属断言动力学衰减 |
 | [S7](paper/sm_thermal.tex#L24-L56) | 区分固定测量结果内的 Kraus 算符、条件输出谱与不同结果的混合 | 奇算符次序的符号在双侧作用中消去；不假定跨结果输出正交 |
-| [S4](paper/sm_energy.tex#L26) | 最优相对常数限定为非负，单列 $B=0$ 情形 | 排除在零维正谱子空间上取极值的歧义 |
-| [正文图 1](paper/letter.tex) | 区分示例参数和一般存在性阈值 | 不由 $\ell=0.08$ 推断 $\ell_0$ |
+| [S4](paper/sm_energy.tex#L26) | 最优相对常数限定为非负，单列 $`B=0`$ 情形 | 排除在零维正谱子空间上取极值的歧义 |
+| [正文图 1](paper/letter.tex) | 区分示例参数和一般存在性阈值 | 不由 $`\ell=0.08`$ 推断 $`\ell_0`$ |
 
 The revised manuscript specifies the commuting contraction and first-order gauge conditions, expands the composition of propagation estimates and the graded reset argument, treats the zero-detector case separately, and distinguishes the illustrative coupling from a proven threshold. Two explicit counterexamples are documented in [S6](paper/sm_examples.tex). This revision record does not certify the complete argument.
 

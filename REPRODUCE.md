@@ -21,7 +21,7 @@ python -m pip install -r requirements.txt
 python -B tools/reproduce.py
 ```
 
-基准环境为 CPython 3.13.7，直接依赖版本见 [requirements.txt](requirements.txt)。不使用 Python 的 `-O` 模式。脚本执行矩阵对角化、非对易乘积恒等式、双能级脉冲、辅助寄存器、费米重置及两项反例检验。`work/results/` 内生成图版和七份数据，按相对容差 $2\times10^{-8}$、绝对容差 $2\times10^{-10}$ 比较数值字段；各脚本另设解析残差判据。环境版本字段不作数值比较。  
+基准环境为 CPython 3.13.7，直接依赖版本见 [requirements.txt](requirements.txt)。不使用 Python 的 `-O` 模式。脚本执行矩阵对角化、非对易乘积恒等式、双能级脉冲、辅助寄存器、费米重置及两项反例检验。`work/results/` 内生成图版和七份数据，按相对容差 $`2\times10^{-8}`$、绝对容差 $`2\times10^{-10}`$ 比较数值字段；各脚本另设解析残差判据。环境版本字段不作数值比较。  
 The reference interpreter is CPython 3.13.7. Do not use optimized Python: assertions form part of the diagnostics. The direct dependencies are pinned. Seven CSV/JSON outputs are compared using relative tolerance `2e-8` and absolute tolerance `2e-10`, in addition to the internal residual checks. Numerical backends and fonts may change floating-point roundoff or figure bytes. No finite calculation certifies a volume-uniform estimate.
 
 | 程序 / Program | 内容 / Scope |

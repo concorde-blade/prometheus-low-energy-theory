@@ -16,16 +16,16 @@ $$
 H=H_0+\lambda T,\qquad H_0=\sum_i h_i,\qquad g Q_i\le h_i\le g_*Q_i,\qquad P_i=1-Q_i\ne0 .
 $$
 
-Here $0<g\le g_*<\infty$, the interaction $T=\sum_X T_X$ is finite range with uniformly bounded strength per site, and all Hamiltonian terms are even in the fermionic case. Write $P=\prod_i P_i$, $K=H-\min\operatorname{spec} H$ and $\ell=|\lambda|$.
+Here $`0<g\le g_*<\infty`$, the interaction $`T=\sum_X T_X`$ is finite range with uniformly bounded strength per site, and all Hamiltonian terms are even in the fermionic case. Write $`P=\prod_i P_i`$, $`K=H-\min\operatorname{spec} H`$ and $`\ell=|\lambda|`$.
 
-For sufficiently small $\ell$, the manuscript asserts the existence of volume-independent $A,C>0$ and a quasi-local unitary $\mathcal U$ for each finite system such that, with $a=g-A\ell>0$,
+For sufficiently small $`\ell`$, the manuscript asserts the existence of volume-independent $`A,C>0`$ and a quasi-local unitary $`\mathcal U`$ for each finite system such that, with $`a=g-A\ell>0`$,
 
 $$
 (1-P)\mathcal U\,\mathbf 1_{[0,a)}(K)=0,\qquad
 K\ge (1-C\ell)\mathcal U^*H_0\mathcal U .
 $$
 
-The first assertion is an exact subspace inclusion. The second is a quadratic-form inequality on arbitrary vectors; it does not by itself imply the first. The compressed operator $K_P$ is the restriction of $P\mathcal U K\mathcal U^*P$ to $P\mathcal H$, not a finite-order perturbative truncation.
+The first assertion is an exact subspace inclusion. The second is a quadratic-form inequality on arbitrary vectors; it does not by itself imply the first. The compressed operator $`K_P`$ is the restriction of $`P\mathcal U K\mathcal U^*P`$ to $`P\mathcal H`$, not a finite-order perturbative truncation.
 
 | Statement | Manuscript | Scope of the M08 formalization |
 |---|---|---|
@@ -40,7 +40,7 @@ The first assertion is an exact subspace inclusion. The second is a quadratic-fo
 
 [![A: local spectral measure; B: transition probability under periodic pulses; C: autocorrelation errors for full compression and second-order truncation.](figures/overview.png)](figures/overview.pdf)
 
-**Figure 1.** Units $g=1$, $\ell=0.08$. A: local spectral measure of a 12-site exchange ring, with coincident lines aggregated on a logarithmic ordinate. B: excited-state probability of a two-level site under repeated pulses interleaved with free evolution. C: absolute autocorrelation error in a three-level system, $t_*=\pi/(\ell^2-\Delta)$. The panels are evaluated from closed-form expressions. The chosen parameters do not estimate the general weak-coupling threshold.
+**Figure 1.** Units $`g=1`$, $`\ell=0.08`$. A: local spectral measure of a 12-site exchange ring, with coincident lines aggregated on a logarithmic ordinate. B: excited-state probability of a two-level site under repeated pulses interleaved with free evolution. C: absolute autocorrelation error in a three-level system, $`t_*=\pi/(\ell^2-\Delta)`$. The panels are evaluated from closed-form expressions. The chosen parameters do not estimate the general weak-coupling threshold.
 
 [Models and counterexamples](MODELS.md) · [Vector figure](figures/overview.pdf) · [Offline parametric plots](exhibit/index.html) · [Numerical data](data/) · [Revision history](HISTORY.md)
 

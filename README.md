@@ -18,16 +18,16 @@ $$
 H=H_0+\lambda T,\qquad H_0=\sum_i h_i,\qquad g Q_i\le h_i\le g_* Q_i,\qquad P_i=1-Q_i\ne0 .
 $$
 
-其中 $0<g\le g_*<\infty$，相互作用 $T=\sum_X T_X$ 为有限程且逐点相互作用范数一致有界。费米情形要求哈密顿量各项为偶算符。记 $P=\prod_i P_i$，$K=H-\min\operatorname{spec}H$，$\ell=|\lambda|$。
+其中 $`0<g\le g_*<\infty`$，相互作用 $`T=\sum_X T_X`$ 为有限程且逐点相互作用范数一致有界。费米情形要求哈密顿量各项为偶算符。记 $`P=\prod_i P_i`$，$`K=H-\min\operatorname{spec}H`$，$`\ell=|\lambda|`$。
 
-研究稿的主命题为：当 $\ell$ 充分小时，存在与体积无关的常数 $A,C>0$ 和每个有限系统上的准局域酉算符 $\mathcal U$，使得对 $a=g-A\ell>0$，
+研究稿的主命题为：当 $`\ell`$ 充分小时，存在与体积无关的常数 $`A,C>0`$ 和每个有限系统上的准局域酉算符 $`\mathcal U`$，使得对 $`a=g-A\ell>0`$，
 
 $$
 (1-P)\mathcal U\,\mathbf 1_{[0,a)}(K)=0,\qquad
 K\ge (1-C\ell)\mathcal U^* H_0\mathcal U .
 $$
 
-前式是谱子空间包含关系，后式对任意向量成立。二者不等价。定义 $K_P$ 为 $P\mathcal U K\mathcal U^*P$ 在 $P\mathcal H$ 上的限制；这里不对 $K_P$ 作有限阶截断。
+前式是谱子空间包含关系，后式对任意向量成立。二者不等价。定义 $`K_P`$ 为 $`P\mathcal U K\mathcal U^*P`$ 在 $`P\mathcal H`$ 上的限制；这里不对 $`K_P`$ 作有限阶截断。
 
 | 研究内容 | 文稿定位 | M08 的形式化范围 |
 |---|---|---|
@@ -42,7 +42,7 @@ $$
 
 [![A：局域谱测度。B：周期脉冲下的激发概率。C：完整压缩与二阶截断的自关联函数误差。](figures/overview.png)](figures/overview.pdf)
 
-**图 1.** 取能量单位 $g=1$，$\ell=0.08$。A：含 12 个四维格点的周期交换链，按简并频率合并谱权重，纵轴为对数尺度。B：单格点两能级系统中重复施加脉冲及自由演化的激发概率。C：三能级系统的自关联函数绝对误差，$t_*=\pi/(\ell^2-\Delta)$。三图分别由解析表达式生成；参数选择不构成一般小耦合阈值的估计。
+**图 1.** 取能量单位 $`g=1`$，$`\ell=0.08`$。A：含 12 个四维格点的周期交换链，按简并频率合并谱权重，纵轴为对数尺度。B：单格点两能级系统中重复施加脉冲及自由演化的激发概率。C：三能级系统的自关联函数绝对误差，$`t_*=\pi/(\ell^2-\Delta)`$。三图分别由解析表达式生成；参数选择不构成一般小耦合阈值的估计。
 
 [模型、归一化及反例](MODELS.md) · [矢量图](figures/overview.pdf) · [离线参数图版](exhibit/index.html) · [数值数据](data/) · [修订记录](HISTORY.md)
 
