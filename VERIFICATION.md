@@ -8,6 +8,10 @@
 
 ## 1. 归档对象 / Archived evidence
 
+[冻结清单](verification/snapshot.json)及[公式索引](verification/correspondence.csv)仍指向[原匿名稿](paper/main.pdf)和[原补充材料](paper/supplement.pdf)。[署名版正文](paper/preprint.tex)和[补充材料](paper/preprint-supplement.tex)共用相同的数学源文件，公式编号与页码一致。署名更新未引入新的形式化结论。
+
+The snapshot and equation index refer to the original anonymous documents. The credited edition uses the same mathematical inputs, equation numbering and page references. It adds no new verification claim.
+
 - **构建与回放 / Build and replay.** 92 个项目模块。[构建记录](verification/build.log) · [内核回放](verification/replay.log)
 - **声明 / Declarations.** 617 条具名 `theorem` 或 `lemma`，含辅助及私有引理；不计结构体、定义和自动生成声明。这不是独立物理命题数。
 - **公理依赖 / Axiom dependencies.** 每条声明的打印结果为 `propext`、`Classical.choice`、`Quot.sound` 的子集。[审计输入](verification/Audit.lean) · [审计输出](verification/signatures.log)

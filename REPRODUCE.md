@@ -2,9 +2,9 @@
 
 [首页](README.md) · [English overview](README.en.md) · [形式化范围](VERIFICATION.md) · [原始预印本归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
 
-**R2–M08。** 从当前仓库副本或首版归档的根目录运行，使用各自随附的校验清单。生成物默认置于 `work/`，不覆盖归档证据。当前分支增加了网页版图形，论文与 Lean 快照不变。
+**R2–M08。** 从当前仓库副本或首版归档的根目录运行，使用各自随附的校验清单。生成物默认置于 `work/`，不覆盖归档证据。当前分支增加了署名阅读版和网页版图形，原匿名稿及 Lean 快照不变。
 
-Run from the root of a checkout or the original archive, using the manifest supplied with that copy. Generated artifacts go to `work/`. The current branch adds web figures without changing the archived manuscript or Lean snapshot.
+Run from the root of a checkout or the original archive, using the manifest supplied with that copy. Generated artifacts go to `work/`. The current branch adds a credited reading edition and web figures. The archived manuscript and Lean snapshot are unchanged.
 
 ## 1. 文件一致性 / Integrity and recorded evidence
 
@@ -45,9 +45,13 @@ For interactive plots, extract the archive and open `exhibit/index.html` locally
 
 `bash tools/build_paper.sh`
 
-需要 Bash、pdfLaTeX、BibTeX、REVTeX 4.2、AMS 数学宏包及常规 TeX Live 组件。分别执行 LaTeX、BibTeX 及两轮交叉引用更新。输出为 `work/paper/main.pdf` 和 `work/paper/supplement.pdf`。编译使用已归档的 `paper/chain.pdf`。
+需要 Bash、pdfLaTeX、BibTeX、REVTeX 4.2、AMS 宏包及 `standalone` 文档类。输出位于 `work/paper/`。两版均引用相同的 LaTeX 正文、证明、图和参考文献；只有署名和 PDF 元数据不同。
 
-Requires Bash, pdfLaTeX, BibTeX, REVTeX 4.2, AMS packages and standard TeX Live components. The build uses the archived figure. The reference outputs have 4 and 15 pages. Dates, installed fonts and tool versions can affect binary hashes.
+- **署名版 / Credited edition:** [preprint.pdf](paper/preprint.pdf) · [preprint-supplement.pdf](paper/preprint-supplement.pdf)
+- **原匿名稿 / Anonymous archive:** [main.pdf](paper/main.pdf) · [supplement.pdf](paper/supplement.pdf)
+- **首页主公式 / Display of Eq. (3):** [LaTeX](figures/dressed-energy.tex) · [PDF](figures/dressed-energy.pdf) · [PNG](figures/dressed-energy.png)
+
+The script runs pdfLaTeX and BibTeX for each entry point under `work/paper/`. Both editions have a four-page letter and a fifteen-page supplement. It also compiles the displayed equation with `standalone`; `pdftocairo`, if available, produces the PNG. Fonts, timestamps and tool versions can affect binary hashes.
 
 ## 4. 形式化复编与内核回放 / Lean rebuild and kernel replay
 

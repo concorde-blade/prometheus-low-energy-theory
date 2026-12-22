@@ -1,6 +1,6 @@
 # 模型假设、主要命题与证明依赖
 
-[首页](README.md) · [English](THEORY.en.md) · [正文](paper/main.pdf) · [补充材料](paper/supplement.pdf) · [形式化范围](VERIFICATION.md)
+[首页](README.md) · [English](THEORY.en.md) · [正文](paper/preprint.pdf) · [补充材料](paper/preprint-supplement.pdf) · [形式化范围](VERIFICATION.md)
 
 本文档陈述 R2–M08 研究稿的数学内容。以下命题的量词取自手稿；它们并非均已由 Lean 从微观假设导出。公式编号沿用正文与补充材料。
 
@@ -10,7 +10,7 @@
 
 对实耦合常数 $`\lambda`$，设 $`H_0=\sum_i h_i`$，$`H=H_0+\lambda T`$，$`T=\sum_X T_X`$，$`K=H-E_0`$，$`E_0=\min\mathrm{spec}\,H`$，$`P=\prod_iP_i`$，$`\ell=|\lambda|`$。一致常数可依赖上述局域参数及固定构造参数，不依赖格点数、相互作用体系的谱重数及正能级间距。有限体积的一致估计不等同于无穷体积动力学的存在性定理。
 
-## 2. 共同酉变换与严格低能窗
+## 2. 定理 1：全谱修饰能量下界与严格低能窗
 
 [补充材料 (S1)–(S3)](paper/sm_setup.tex#L1-L21) 的主命题给出 $`A,C,\ell_0>0`$，使得对 $`0\le\ell<\ell_0`$，每个系统存在一个不依赖输入态和温度的准局域酉变换 $`\mathcal{U}`$。令 $`a=g-A\ell>0`$，则
 
@@ -39,7 +39,7 @@ K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
 3. **加权约束输运** [(S7)–(S17)](paper/sm_transport.tex)。列空间度量为 $`M_i=h_i+gP_i`$。当各格点的激发能不等时，簇平均采用与局域能量成比例的权重。相应的约束输运与有限步余项估计用于构造共同酉变换。
 4. **全空间二次型估计** [(S29)–(S33)](paper/sm_energy.tex)。由能量转移频带的有限重叠性控制跨能窗叠加，再以加权探测算符和广义 Rayleigh 商建立相对界。仅有各截断子空间上的算符范数界并不足够，见[反例](MODELS.md)。
 
-## 4. 多时关联函数
+## 4. 定理 5：多时关联函数
 
 [补充材料 (S34)–(S42)](paper/sm_response.tex) 取 $`0\le b<a`$、$`m=a-b`$、$`E_b=\mathbf{1}_{[0,b]}(K)`$、$`W=\mathcal{U}^{\ast}\iota`$。按相同次序构造乘积 $`X,Y`$，因子为谱函数对 $`f(K),f(K_P)`$ 或局域探针对 $`O,\iota^{\ast}O\iota`$。谱函数为收缩值 Borel 函数；探针为支撑大小一致有界、满足 $`[P,O]=0`$ 的收缩算符，费米情形还须为偶算符。允许有限维辅助寄存器。令 $`n`$ 为局域探针数，$`J`$ 为移除标量项后 $`K_P`$ 的局域相互作用强度。令 $`\varepsilon_m=\ell+J/m`$，则
 
@@ -53,7 +53,7 @@ K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
 
 固定正裕量 $`m`$ 时，$`J=O(\ell)`$ 给出 $`O(n^2\ell^2)`$。常数对等待时间一致，但误差不对任意 $`n`$ 一致趋零。该估计使用指定的一阶规范 $`\iota^{\ast}J_1\iota=0`$，不适用于任意谱嵌入，也不是全空间传播算符的范数估计。
 
-## 5. 全空间热迹
+## 5. 定理 1 的热力学结论：全空间热迹
 
 令 $`H_P=K_P+E_0`$，记 $`Z=\mathrm{Tr}\,e^{-\beta H}`$，$`Z_P=\mathrm{Tr}_{P\mathcal{H}}\,e^{-\beta H_P}`$。定义单格点激发权重与两组乘积：
 

@@ -2,9 +2,9 @@
 
 [首页](README.md) · [English overview](README.en.md) · [形式化范围](VERIFICATION.md) · [归档版本](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
 
-**R2–M08 · 网页修订。** 当前文档将精确低能嵌入、全谱二次型下界及谱投影恒等式并列陈述，增加周期交换链的有限尺寸标度图。下列数学修订已包含在首次公开的预印本中。此次网页修订未改变论文、证明源文件或首版归档。
+**R2–M08 · 署名阅读版。** [正文](paper/preprint.pdf)和[补充材料](paper/preprint-supplement.pdf)署名为 astra6.3（AI）与 XijiangMao。署名版与[原匿名稿](paper/main.pdf)共用定理、证明和参考文献源文件。正文（3）在首页展开了能量平移、耦合绝对值与伴随记号。该展示调整未改变二次型的适用范围或系数。
 
-The current documentation presents the main statements together and adds a finite-size scaling plot for the exchange ring. The mathematical revisions below were already part of the first public preprint. The manuscript, Lean snapshot and archive are unchanged.
+The credited edition shares the mathematical sources of the anonymous archive. The homepage expands the notation in Eq. (3) and adds a finite-size scaling plot for the exchange ring. The mathematical revisions below were already present in the original preprint. The frozen PDFs, formalization and archived verification records remain unchanged.
 
 ## 研究稿的关键修订 / Manuscript revisions
 

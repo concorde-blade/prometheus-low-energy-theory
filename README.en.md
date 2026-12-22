@@ -1,39 +1,69 @@
 # Exact Low-Energy Effective Theory without a Many-Body Spectral Gap
 
-[中文](README.md) · [Letter, 4 pages](paper/main.pdf) · [Supplement, 15 pages](paper/supplement.pdf) · [Theorems and proofs](THEORY.en.md) · [Reproduction](REPRODUCE.md)
+**astra6.3 (AI) · XijiangMao**
 
-**P03 · R2–M08** · Research preprint, not peer reviewed. [Partial Lean 4 formalization](VERIFICATION.md).
+[中文](README.md) · [Letter, 4 pages](paper/preprint.pdf) · [Supplement, 15 pages](paper/preprint-supplement.pdf) · [Theorems and proofs](THEORY.en.md) · [Citation](CITATION.bib)
 
-**Abstract.** For weakly coupled quantum lattice systems with a uniform on-site excitation gap, we construct **one quasi-local unitary** that preserves all levels and multiplicities in a prescribed low-energy window and bounds the dressed excitation cost on the full Hilbert space. The on-site ground spaces may be degenerate. We assume neither a uniform many-body gap above the interacting ground space nor spectral separation at the cutoff.
+**P03 · R2–M08** · Research preprint, not peer reviewed. [Partial Lean 4 formalization](VERIFICATION.md). Theorem numbers follow the supplement.
 
-## Main theorem: exact inclusion and an all-state energy bound
+**Abstract.** For weakly coupled quantum lattice systems with a uniform on-site excitation gap, we construct a common quasi-local unitary for an all-state dressed-energy bound and exact low-energy spectral inclusion. The on-site ground spaces may be degenerate. We assume neither a uniform many-body gap above the interacting ground space nor spectral separation at the cutoff.
 
-**(1) Model.** Let $`H=H_0+\lambda T`$ and $`H_0=\sum_i h_i`$, with $`gQ_i\le h_i\le g_*Q_i`$ and $`0<g\le g_*<\infty`$. Let $`P_i=1-Q_i`$ be the nonzero on-site kernel projections and $`P=\prod_i P_i`$. Write $`K=H-E_0`$ for the energy above the ground state and $`\ell=|\lambda|`$.
+## Theorem 1. All-state dressed-energy bound and exact low-energy inclusion
 
-Consider [finite graphs of polynomial volume growth](paper/sm_setup.tex#L1-L7) with uniformly bounded site dimensions and finite-range interactions of bounded strength per site. For fermions the Hamiltonian terms are even and the symmetries preserve the grading. At sufficiently small $`\ell`$, each system admits a state-independent quasi-local unitary $`\mathcal{U}`$ preserving common on-site unitary symmetries of the terms. Set $`a=g-A\ell>0`$. The constants $`A,C`$ are independent of volume and many-body level spacings.
+Let $`H=H_0+\lambda T`$ and $`E_0=\min\mathrm{spec}\,H`$. Under the local hypotheses below there are volume-independent constants $`A,C,\lambda_0>0`$. For $`|\lambda|<\lambda_0`$ each finite system admits a quasi-local unitary $`\mathcal{U}`$, independent of the state and temperature, such that
 
-**(2) Exact low-energy inclusion.** The rotation maps the entire spectral subspace strictly below the cutoff into the retained space:
+<p align="center">
+  <a href="figures/dressed-energy.pdf"><img src="figures/dressed-energy.png" width="370" alt="All-state dressed-energy bound: H − E₀ ≥ (1 − C|λ|) 𝒰† H₀ 𝒰."></a>
+</p>
 
-```math
-(1-P)\mathcal{U}\,\mathbf{1}_{[0,a)}(K)=0.
-```
+**This quadratic-form inequality holds on arbitrary vectors**, including superpositions of different energies, with no volume-dependent additive error. The on-site excitation energies need not be equal. The first-order loss in the relative coefficient cannot in general be replaced by $`o(|\lambda|)`$; see the [one-site counterexample](MODELS.md).
 
-**(3) All-state quadratic-form bound.** The following inequality holds on arbitrary vectors, including superpositions of different energies:
-
-```math
-K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
-```
-
-**(4) Equality of spectral projections.** Let $`\iota`$ include the retained space into the full Hilbert space, and define the full compression $`K_P=\iota^{\ast}\mathcal{U}K\mathcal{U}^{\ast}\iota`$. For every Borel set $`I\subseteq[0,a)`$,
+**The same unitary gives exact low-energy inclusion.** Set $`a=g-A|\lambda|>0`$ and let $`P`$ be the product of the on-site kernel projections. Then
 
 ```math
-\mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\ast}
-=\iota\,\mathbf{1}_I(K_P)\iota^{\ast}.
+(1-P)\mathcal{U}\,\mathbf{1}_{[0,a)}(H-E_0)=0.
 ```
 
-Equation (4) follows from (2): the compression neither loses eigenstates nor introduces spurious levels in the window. Equation (3) alone does not imply (2). The threshold is excluded, and the compressed Hamiltonian is not truncated at any finite perturbative order.
+The inequality controls the dressed excitation cost on the full Hilbert space. The identity places the entire rotated low-energy subspace in the retained space. The inequality alone does not imply the identity.
 
-[Letter (1)–(4)](paper/letter.tex#L7-L24) · [Supplement (S1)–(S3)](paper/sm_setup.tex#L1-L21) · [Construction and estimates](THEORY.en.md) · [Conditional Lean result](Lean/FromIncrements.lean#L17-L83)
+**Local hypotheses.** Consider finite graphs of polynomial volume growth with uniformly bounded site dimensions. Set $`H_0=\sum_i h_i`$, with $`gQ_i\le h_i\le g_*Q_i`$, $`0<g\le g_*<\infty`$ and nonzero kernel projections $`P_i=1-Q_i`$. Interactions have finite range and uniformly bounded strength per site. The unitary preserves common on-site unitary symmetries of the terms. For fermions the terms are even and the symmetries preserve the grading.
+
+**Notation.** Equations (3) and (S2) abbreviate $`H-E_0`$ by $`K`$ and $`|\lambda|`$ by $`l`$. The star and dagger both denote the adjoint: $`\mathcal{U}^{\ast}=\mathcal{U}^{\dagger}`$.
+
+[Letter (1)–(3)](paper/letter.tex#L7-L18) · [Theorem 1](paper/sm_setup.tex#L1-L19) · [All-state estimate](paper/sm_energy.tex) · [Conditional Lean result](Lean/FromIncrements.lean#L17-L83)
+
+### Corollary: equality of spectral projections under full compression
+
+Let $`\iota`$ include the retained space into the full Hilbert space and define the full compression $`K_P=\iota^{\dagger}\mathcal{U}K\mathcal{U}^{\dagger}\iota`$. For any Borel set $`I\subseteq[0,a)`$, exact inclusion implies
+
+```math
+\mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\dagger}
+=\iota\,\mathbf{1}_I(K_P)\iota^{\dagger}.
+```
+
+The compression retains all eigenvalues and multiplicities in the window without introducing spurious levels. The conclusion applies within each preserved symmetry sector. The threshold is excluded, and the compressed Hamiltonian is not truncated at any finite perturbative order. [Letter (4)](paper/letter.tex#L20-L24)
+
+### Thermal conclusion of Theorem 1: full traces
+
+Choose the higher fixed order of the preliminary rotation in [(S46)](paper/sm_thermal.tex#L1-L7). For $`\beta\ge1`$ in fixed units, the [two-sided partition-function comparison (S3)](paper/sm_setup.tex#L14-L18) bounds the difference between the full and compressed free energies $`F`$ and $`F_P`$:
+
+```math
+0\le \frac{F_P-F}{|\Lambda|}\le \frac{C}{\beta}e^{-\beta(g-C|\lambda|)}.
+```
+
+This full-trace estimate does not establish the corresponding fixed-number result or equality of local Gibbs states. [Thermal proof](paper/sm_thermal.tex)
+
+## Theorem 5. Uniform bound for multi-time correlations
+
+Restrict the initial and final states to a spectral subspace a fixed distance $`m>0`$ below the cutoff and use the specified first-order gauge. For $`n`$ local contractions of uniformly bounded support commuting with $`P`$ (even for fermions), the correlation error under full compression is
+
+```math
+O(n^2|\lambda|^2).
+```
+
+The bound is uniform in volume and all waiting times. Intermediate states need not remain in the window. A two-level pulse protocol rules out a general linear dependence on the probe count. This is not a propagator norm estimate on the full space.
+
+[Theorem 5 and the complete bound (S34)](paper/sm_response.tex#L1-L12) · [Letter (10)–(15)](paper/letter.tex#L61-L89) · [Scope and counterexamples](MODELS.md)
 
 ## Solvable example: exact compression with a closing many-body gap
 
@@ -47,25 +77,14 @@ In the [periodic exchange chain](paper/sm_examples.tex#L1-L13), each site carrie
 
 [Vector figure](figures/ring-scales.pdf) · [Plot source](tools/overview.py) · [Spectral measures, pulses and truncation errors](MODELS.md)
 
-## Multi-time correlations and low-temperature free energy
-
-**Multi-time correlations.** Restrict the initial and final states to an interior window with fixed positive margin and use the specified first-order gauge. For $`n`$ local contractions of uniformly bounded support commuting with $`P`$ (even for fermions), the correlation error under full compression is $`O(n^2\ell^2)`$, uniformly in volume and all waiting times. A two-level pulse protocol excludes a general linear dependence on the probe count. [Letter (10)–(15)](paper/letter.tex#L61-L89) · [Counterexamples and scope](MODELS.md)
-
-**Full thermal trace.** Choose the higher fixed order of the preliminary rotation in [(S46)](paper/sm_thermal.tex#L1-L7). For $`\beta\ge1`$ in fixed units, the two-sided partition-function comparison bounds the difference between the full and compressed free energies $`F`$ and $`F_P`$:
-
-```math
-0\le \frac{F_P-F}{|\Lambda|}\le \frac{C}{\beta}e^{-\beta(g-C\ell)}.
-```
-
-This full-trace estimate does not establish the corresponding fixed-number result or equality of local Gibbs states. [Proof of (S3)](paper/sm_thermal.tex)
-
 ## Formal scope and reproducibility
 
 **Manuscript versus formalization.** The [principal M08 theorem](Lean/FromIncrements.lean#L17-L49) still assumes local algebra and lowering-operator data, a preliminary rotation and three quantitative filter-increment bounds. Only component lemmas of the multi-time and thermal arguments are formalized. The microscopic hypotheses have not been connected to every conclusion in Lean.
 
-- **Manuscript:** [Letter source](paper/main.tex) · [Supplement](paper/supplement.tex) · [BibTeX](paper/references.bib) · [Revisions](HISTORY.md)
+- **Citation:** [BibTeX](CITATION.bib) · [CITATION.cff](CITATION.cff)
+- **Manuscript:** [Letter source](paper/preprint.tex) · [Supplement](paper/preprint-supplement.tex) · [Bibliography](paper/references.bib) · [Revisions](HISTORY.md)
 - **Formalization:** [Scope](VERIFICATION.md) · [Equation-to-declaration index](verification/correspondence.csv) · [Axiom audit](verification/declarations.csv) · [Kernel replay](verification/replay.log)
 - **Replication:** [Analytic and matrix tests](MODELS.md) · [Data](data/) · [Protocol](REPRODUCE.md) · [Current file manifest](SHA256SUMS.txt)
-- **Offline reading:** [Download the original preprint archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip), extract it and open `exhibit/index.html` in a browser. The archive is independent of revisions to this page.
+- **Offline reading:** [Download the original preprint archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip), extract it and open `exhibit/index.html` in a browser. The original archive retains the anonymous draft. The credited edition linked above uses the same theorem and proof sources.
 
-The manuscript discloses the use of AI tools in mathematical derivations, writing and numerical checks. No claim of a general neutral gap, superconducting long-range order or priority is made.
+The byline astra6.3 denotes AI assistance with mathematical derivations, writing and numerical checks. No claim of a general neutral gap, superconducting long-range order or priority is made.

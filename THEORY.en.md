@@ -1,6 +1,6 @@
 # Hypotheses, statements and proof dependencies
 
-[Overview](README.en.md) · [中文](THEORY.md) · [Manuscript](paper/main.pdf) · [Supplement](paper/supplement.pdf) · [Formalization scope](VERIFICATION.md)
+[Overview](README.en.md) · [中文](THEORY.md) · [Manuscript](paper/preprint.pdf) · [Supplement](paper/preprint-supplement.pdf) · [Formalization scope](VERIFICATION.md)
 
 This document describes the mathematical claims of the R2–M08 manuscript. It does not identify them with the conditional propositions verified in Lean.
 
@@ -10,7 +10,7 @@ Consider finite graphs with $`|B_r(i)|\le C_0(1+r)^d`$ for $`d\ge1`$, with site 
 
 For real $`\lambda`$, set $`H_0=\sum_i h_i`$, $`H=H_0+\lambda\sum_X T_X`$, $`K=H-E_0`$, $`E_0=\min\mathrm{spec}\,H`$, $`P=\prod_i P_i`$ and $`\ell=|\lambda|`$. Constants can depend on the preceding uniform bounds and fixed construction parameters, but not on volume, multiplicities or positive many-body level spacings. Uniformity in finite volume is not an existence theorem for infinite-volume dynamics.
 
-## 2. Common rotation and spectral inclusion
+## 2. Theorem 1: dressed-energy bound and spectral inclusion
 
 [Equations (S1)–(S3)](paper/sm_setup.tex#L1-L21) assert the existence of $`A,C,\ell_0>0`$ such that, for $`0\le\ell<\ell_0`$, each finite system admits one quasi-local unitary $`\mathcal{U}`$, independent of the state and temperature. For $`a=g-A\ell>0`$,
 
@@ -39,7 +39,7 @@ The included spectral subspace reduces the compression; every vector in its orth
 3. [Weighted constraint transport, (S7)–(S17)](paper/sm_transport.tex): the column metric is $`M_i=h_i+gP_i`$. The cluster projection is weighted by on-site excitation energies, not by uniform site counts. Transport and finite-stage remainder estimates enter the common rotation.
 4. [All-state comparison, (S29)–(S33)](paper/sm_energy.tex): finite overlap controls interference between energy intervals. A weighted detector and a generalized Rayleigh quotient supply the relative bound. Cutoff norm estimates alone do not suffice; see [counterexamples](MODELS.md).
 
-## 4. Multi-time comparison
+## 4. Theorem 5: multi-time comparison
 
 In [(S34)–(S42)](paper/sm_response.tex), take $`0\le b<a`$, $`m=a-b`$, $`E_b=\mathbf{1}_{[0,b]}(K)`$ and $`W=\mathcal{U}^{\ast}\iota`$. Pair factors in the same order in products $`X,Y`$: spectral operations $`f(K),f(K_P)`$ for a common contraction-valued Borel function, or local contractions $`O,\iota^{\ast} O\iota`$ of bounded support satisfying $`[P,O]=0`$ and even parity for fermions. A finite auxiliary register is allowed. For $`n`$ local factors and interaction strength $`J`$ of $`K_P`$ modulo scalars, set $`\varepsilon_m=\ell+J/m`$. Then
 
@@ -53,7 +53,7 @@ In [(S34)–(S42)](paper/sm_response.tex), take $`0\le b<a`$, $`m=a-b`$, $`E_b=\
 
 For fixed positive $`m`$, $`J=O(\ell)`$ yields an error of order $`n^2\ell^2`$, uniform in waiting times but not vanishing uniformly over unbounded operation counts. This uses the specified first-order gauge $`\iota^{\ast}J_1\iota=0`$. It is not a full-space propagator norm estimate and does not hold for every spectral embedding.
 
-## 5. Full thermal trace
+## 5. Thermal conclusion of Theorem 1: full traces
 
 Let $`H_P=K_P+E_0`$, $`Z=\mathrm{Tr}\,e^{-\beta H}`$ and $`Z_P=\mathrm{Tr}_{P\mathcal{H}}\,e^{-\beta H_P}`$. Define the on-site excitation weights and the two products
 

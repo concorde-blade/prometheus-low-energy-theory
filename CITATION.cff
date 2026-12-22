@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and specify the revision used. The label astra6.3 denotes AI assistance."
+title: "Exact Low-Energy Effective Theory without a Many-Body Spectral Gap"
+authors:
+  - name: "astra6.3"
+  - name: "XijiangMao"
+repository-code: "https://github.com/concorde-blade/prometheus-low-energy-theory"
