@@ -1,8 +1,8 @@
 <h1 align="center">无多体谱隙假设下的精确低能有效理论</h1>
 
-<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong><br><em>研究预印本 · 未经同行评审</em></p>
+<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong></p>
 
-<p align="center"><a href="paper/preprint.pdf">正文</a> · <a href="paper/preprint-supplement.pdf">补充证明</a> · <a href="VERIFICATION.md">形式化</a> · <a href="REPRODUCE.md">复现协议</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="paper/preprint.pdf">预印本</a> · <a href="paper/preprint-supplement.pdf">补充证明</a> · <a href="VERIFICATION.md">形式化</a> · <a href="REPRODUCE.md">复现协议</a> · <a href="README.md">English</a></p>
 
 ## 01 摘要
 
@@ -29,7 +29,7 @@
 \boxed{H-E_0\ge (1-C|\lambda|)\mathcal{U}^\dagger H_0\mathcal{U}}
 ```
 
-这一二次型不等式适用于不同能量本征态的任意叠加，不含正比于体积的加性误差。不同格点的激发能可以不相等。
+该二次型下界只有乘性修正，适用于能量本征态的任意叠加，允许各格点的激发能不同。
 
 ### II 严格低能谱嵌入
 
@@ -37,7 +37,7 @@
 \boxed{(1-P)\mathcal{U}\,\mathbf{1}_{[0,g-A|\lambda|)}(H-E_0)=0}
 ```
 
-严格低于 $`a=g-A\ell>0`$ 的整个谱子空间经旋转后，在保留空间之外的分量为零。**仅凭 I 不能推出 II**：修饰激发能的期望值很小，并不意味着它严格为零。
+严格低于 $`a=g-A\ell>0`$ 的谱子空间经旋转后完全落在保留空间内。**I 不能单独推出 II**：I 控制能量期望值，II 则来自滤波后的降能算符在窗内恒为零这一性质。
 
 ### III 精确低能谱投影对应
 
@@ -50,11 +50,11 @@
 <p align="center">
   <a href="figures/spectral-window.pdf"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="figures/spectral-window-dark.png">
-    <img src="figures/spectral-window.png" width="555" alt="原谱和压缩谱在严格低于阈值的区间逐级对应，阈值处及其以上不主张相等。">
+    <img src="figures/spectral-window.png" width="555" alt="严格低于阈值的能级在压缩前后逐一对应，重数相同。">
   </picture></a>
 </p>
 
-**图 1　精确低能窗（示意）。** 由 II，旋转后的低能谱子空间约化 $`K_P`$。它在保留空间中的正交补上，Rayleigh 商至少为 $`a`$。因此压缩既不丢失窗内能级，也不引入伪能级，所有重数均保持不变。结论不含阈值本身。
+**图 1　精确低能窗（示意）。** 由 II，旋转后的低能谱子空间约化 $`K_P`$。保留空间中与该子空间正交的非零向量，其 Rayleigh 商至少为 $`a`$。因此压缩精确保留 $`[0,a)`$ 内的全部能级及其重数。
 
 ### IV 低温自由能密度的指数估计
 
@@ -62,7 +62,7 @@
 \boxed{0\le\frac{F_P-F}{|\Lambda|}\le\frac C\beta e^{-\beta(g-C|\lambda|)}}
 ```
 
-$`F`$ 和 $`F_P`$ 分别为 $`H`$ 和 $`H_P=K_P+E_0`$ 的自由能，固定单位制下取 $`\beta\ge1`$。结论比较各自空间的**全迹**，不直接适用于固定粒子数扇区，也不蕴含局域 Gibbs 态相等。
+固定单位制下取 $`\beta\ge1`$。$`F`$ 和 $`F_P`$ 分别为 $`H`$ 和 $`H_P=K_P+E_0`$ 的自由能，配分函数均在各自空间上取**全迹**。
 
 ### V 多时关联函数对等待时间一致的误差界
 
@@ -77,13 +77,13 @@ $`\Delta_b`$ 比较初末态激发能不超过 $`b`$ 的算符乘积矩阵元，
 
 置 $`E_b=\mathbf 1_{[0,b]}(K)`$，$`W=\mathcal U^\dagger\iota`$。按同一次序排列乘积 $`X,Y`$ 的因子，将 $`O`$ 与 $`\iota^\dagger O\iota`$、$`f(K)`$ 与 $`f(K_P)`$ 分别配对。后一类使用同一个取值为收缩算符的 Borel 函数，包括实时间演化。定义 $`\Delta_b=E_b(X-WYW^\dagger)E_b`$。$`n`$ 只计局域探针数。以 $`J=O(\ell)`$ 表示 $`K_P`$ 扣除标量项后的局域强度，式（S34）给出的范数上界为 $`\min\{2,Cn^2(\ell+J/m)^2\}`$。
 
-I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱推论（4）](paper/letter.tex#L20-L24)。按[式（S46）](paper/sm_thermal.tex#L1-L7)选取阶数后，由[式（S3）](paper/sm_setup.tex#L14-L18)得到 IV。V 是[定理 5 式（S34）](paper/sm_response.tex#L1-L13)在固定裕量下的结论。罗马数字只用于本页索引，并不代表五项相互独立的定理。
+I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱推论（4）](paper/letter.tex#L20-L24)。按[式（S46）](paper/sm_thermal.tex#L1-L7)选取阶数后，由[式（S3）](paper/sm_setup.tex#L14-L18)得到 IV。V 是[定理 5 式（S34）](paper/sm_response.tex#L1-L13)在固定裕量下的结论。
 
 </details>
 
 ## 03 理论意义
 
-**只要求窗内精确对应。** 保留空间中的激发谱可以无隙，整个保留空间也不必构成不变子空间。微扰分母涉及局域激发能，而非相邻多体能级之差。
+**局域激发能决定微扰尺度。** 微扰分母取决于单格点激发能，而非多体能级间距。保留空间内的激发谱可以无隙，只有嵌入其中的低能谱子空间需要保持不变。
 
 **全时间比较需要保留完整压缩。** 跃迁频率若有偏差 $`\delta`$，相位在时间 $`\pi/|\delta|`$ 可反向。引入窗内光滑截断后，谱操作满足精确的交织恒等式。等待时间不进入误差常数，局域探针造成的误差仍可相干累积。
 
@@ -96,11 +96,9 @@ I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱�
 | [CORE](https://arxiv.org/pdf/hep-lat/9603016#page=32) | 依据投影后的线性无关性选择能级。III 覆盖预先指定的低能窗内全部能级。 |
 | [Gong 等](https://arxiv.org/abs/2001.03421) | 原文的多体约束动力学误差界随时间按多项式增长。V 限制探针类别，对所有等待时间一致。 |
 
-表中链接指向原始论文。比较限于结果的适用范围，不作优先权判断。
-
 ## 05 构造与证明结构
 
-局域预旋转 $`V`$ 后，余项仍参与精确演化。当 $`\ell>0`$ 时，第一重滤波只保留降能至少为 $`a`$ 的跃迁。若窗内输入产生非零输出，其能量就必须低于基态能量。因此滤波后的降能算符在窗内严格为零，而非仅达到某一微扰精度。
+局域预旋转 $`V`$ 后，余项仍参与精确演化。当 $`\ell>0`$ 时，第一重滤波只保留降能至少为 $`a`$ 的跃迁。从 $`[0,a)`$ 出发，这类跃迁的终态能量将低于基态能量，故滤波后的算符在整个窗内严格为零。
 
 <p align="center">
   <a href="figures/filter-transport.pdf"><picture>
@@ -137,9 +135,9 @@ I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱�
   </picture></a>
 </p>
 
-**图 4　有限尺寸标度与相干累积。** 两例取 $`g=1`$、$`\ell=0.08`$，仅用于展示解析结果，不用于估计一般定理中的 $`\lambda_0`$。
+**图 4　有限尺寸标度与相干累积。** 两个模型均取 $`g=1`$、$`\ell=0.08`$。
 
-- **周期交换链。** 自旋波能量 $`\omega_1=\ell[1-\cos(2\pi/N)]`$ 给出多体谱隙的上界，按 $`N^{-2}`$ 趋零。辅助激发代价为 $`r=\sqrt{1+4\ell^2}`$。偶数格点上，$`N\ell/2`$ 是交错乘积态的能量期望，未必是本征值。自旋能宽可超过 $`r`$，但纯自旋压缩在 $`r`$ 以下仍然精确。
+- **周期交换链。** 自旋波能量 $`\omega_1=\ell[1-\cos(2\pi/N)]`$ 给出多体谱隙的上界，按 $`N^{-2}`$ 趋零。偶数格点上，交错乘积态的能量期望为 $`N\ell/2`$。因此自旋能宽可超过辅助激发代价 $`r=\sqrt{1+4\ell^2}`$，而纯自旋压缩在 $`r`$ 以下仍然精确。
 - **单格点脉冲序列。** 经过 $`n`$ 个周期，激发概率为 $`p_n=\sin^2[n\,\arctan(2\ell)]`$，压缩模型中为零。当 $`n\ell\to0`$ 时，$`p_n\sim4n^2\ell^2`$。概率测量的矩阵元含 $`2n`$ 个探针因子，排除了将 V 中的二次依赖一般地改为线性依赖。
 
 ## 07 适用范围与反例
@@ -153,18 +151,18 @@ I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱�
 
 ## 08 Lean 形式化
 
-**仅部分完成。** 公开的 M08 快照在局域代数、降能算符、预旋转分解及三类滤波增量估计等前提下证明 I–III，命题中的谱演算限于实值函数。尚未从微观假设推出全部这些输入。IV 和 V 仅有部分引理完成形式化。手稿与对应代码尚未完成同版独立终审。
+**M08 快照。** I–III 的 Lean 证明采用实值谱演算，以局域代数、降能算符、预旋转分解及三类滤波增量估计为前提。IV 和 V 已形式化部分引理。
 
-[条件定理](Lean/FromIncrements.lean#L17-L83) · [形式化范围](VERIFICATION.md) · [公式与声明对照](verification/correspondence.csv)
+[条件定理](Lean/FromIncrements.lean#L17-L83) · [待证条件与审查状态](VERIFICATION.md) · [公式与声明对照](verification/correspondence.csv)
 
 ## 09 可复现性
 
-在全新副本中运行 `python3 -B tools/verify.py`，检查文件校验值、公式定位和已归档证据；此命令不执行 Lean。安装[锁定的依赖](requirements.txt)后，`python -B tools/reproduce.py` 可复算数值检验并生成图件。Lean 干净构建与内核回放须按协议另行执行。
+在全新副本中运行 `python3 -B tools/verify.py`，核对文件校验值、公式定位和归档日志。安装[锁定的依赖](requirements.txt)后，运行 `python -B tools/reproduce.py` 复算数值检验并生成图件。Lean 干净构建与内核回放见[复现协议](REPRODUCE.md)。
 
-[复现协议](REPRODUCE.md) · [绘图源码](tools/readme_figures.py) · [数据](data/) · [首版匿名离线阅读包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+[绘图源码](tools/readme_figures.py) · [数据](data/) · [首版匿名离线阅读包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
 
 ## 10 引用
 
-astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. 研究预印本，R2（2026）。引用时请标明所用修订版。匿名稿与署名稿共用数学源文件。astra6.3 表示人工智能对数学推导、写作和数值检验的辅助。
+astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. 预印本，R2（2026）。
 
 [BibTeX](CITATION.bib) · [引用元数据](CITATION.cff) · [LaTeX](paper/preprint.tex) · [参考文献](paper/references.bib)

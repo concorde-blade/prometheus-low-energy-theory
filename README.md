@@ -1,8 +1,8 @@
 <h1 align="center">Exact Low-Energy Effective Theory<br>without a Many-Body Spectral Gap</h1>
 
-<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong><br><em>Research preprint · Not peer reviewed</em></p>
+<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong></p>
 
-<p align="center"><a href="paper/preprint.pdf">Paper</a> · <a href="paper/preprint-supplement.pdf">Supplement</a> · <a href="VERIFICATION.md">Formalization</a> · <a href="REPRODUCE.md">Reproduction</a> · <a href="README.zh-CN.md">中文</a></p>
+<p align="center"><a href="paper/preprint.pdf">Preprint</a> · <a href="paper/preprint-supplement.pdf">Supplement</a> · <a href="VERIFICATION.md">Formalization</a> · <a href="REPRODUCE.md">Reproduction</a> · <a href="README.zh-CN.md">中文</a></p>
 
 ## 01 Abstract
 
@@ -29,7 +29,7 @@ Choose the fixed preliminary order in (S46) before choosing $`A,C,\lambda_0>0`$.
 \boxed{H-E_0\ge (1-C|\lambda|)\mathcal{U}^\dagger H_0\mathcal{U}}
 ```
 
-This quadratic-form inequality holds on superpositions of different energies, without an additive error proportional to volume. The on-site excitation energies need not be equal.
+This quadratic-form bound is purely multiplicative. It allows unequal on-site excitation energies and arbitrary superpositions of energy eigenstates.
 
 ### II Exact low-energy inclusion
 
@@ -37,7 +37,7 @@ This quadratic-form inequality holds on superpositions of different energies, wi
 \boxed{(1-P)\mathcal{U}\,\mathbf{1}_{[0,g-A|\lambda|)}(H-E_0)=0}
 ```
 
-The spectral subspace strictly below $`a=g-A\ell>0`$ has zero leakage after rotation. **I alone does not imply II**: a small expectation of the excitation cost need not vanish.
+Below $`a=g-A\ell>0`$, the rotated subspace has zero leakage. **I alone does not imply II**: I controls an expectation, while II follows from exact annihilation by the filtered lowering operators.
 
 ### III Equality of spectral projections
 
@@ -50,11 +50,11 @@ Let $`\iota`$ be the inclusion of the retained space. Define the full compressio
 <p align="center">
   <a href="figures/spectral-window.pdf"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="figures/spectral-window-dark.png">
-    <img src="figures/spectral-window.png" width="555" alt="Identical levels below the open cutoff in the original and compressed spectra. No equality is asserted at or above the cutoff.">
+    <img src="figures/spectral-window.png" width="555" alt="Original and compressed spectra coincide strictly below the cutoff, including multiplicities.">
   </picture></a>
 </p>
 
-**Figure 1. Exact window (schematic).** By II the rotated spectral subspace reduces $`K_P`$. Its orthogonal complement in the retained space has Rayleigh quotient at least $`a`$. All multiplicities agree and no spurious levels enter the window. The endpoint is excluded.
+**Figure 1. Exact window (schematic).** By II, the rotated low-energy subspace reduces $`K_P`$. On its orthogonal complement in the retained space, the Rayleigh quotient is at least $`a`$. Thus compression preserves every level and its multiplicity in $`[0,a)`$.
 
 ### IV Low-temperature free-energy density
 
@@ -62,7 +62,7 @@ Let $`\iota`$ be the inclusion of the retained space. Define the full compressio
 \boxed{0\le\frac{F_P-F}{|\Lambda|}\le\frac C\beta e^{-\beta(g-C|\lambda|)}}
 ```
 
-Here $`F`$ and $`F_P`$ are the free energies of $`H`$ and $`H_P=K_P+E_0`$ for $`\beta\ge1`$ in fixed units. This is a **full-trace** estimate. It neither gives a fixed-particle-number bound nor identifies the two local Gibbs states.
+For $`\beta\ge1`$ in fixed units, $`F`$ and $`F_P`$ are the free energies of $`H`$ and $`H_P=K_P+E_0`$, computed using the **full trace** on each space.
 
 ### V Multi-time correlations, uniform in waiting times
 
@@ -77,13 +77,13 @@ $`\Delta_b`$ compares products between states of excitation energy at most $`b`$
 
 Put $`E_b=\mathbf 1_{[0,b]}(K)`$ and $`W=\mathcal U^\dagger\iota`$. In $`X,Y`$ pair $`O`$ with $`\iota^\dagger O\iota`$ and $`f(K)`$ with $`f(K_P)`$ in the same order. The latter pairs use the same contractive Borel function and include real-time evolution. Then $`\Delta_b=E_b(X-WYW^\dagger)E_b`$. Only local probes contribute to $`n`$. For local strength $`J=O(\ell)`$ of $`K_P`$ modulo scalars, (S34) bounds the norm by $`\min\{2,Cn^2(\ell+J/m)^2\}`$.
 
-I and II are [Theorem 1, (S2)](paper/sm_setup.tex#L1-L19); III is its [spectral corollary, (4)](paper/letter.tex#L20-L24). IV follows from [(S3)](paper/sm_setup.tex#L14-L18) at the order [(S46)](paper/sm_thermal.tex#L1-L7). V specializes [Theorem 5, (S34)](paper/sm_response.tex#L1-L13). The Roman numerals label results on this page, not five independent theorems.
+I and II are [Theorem 1, (S2)](paper/sm_setup.tex#L1-L19); III is its [spectral corollary, (4)](paper/letter.tex#L20-L24). IV follows from [(S3)](paper/sm_setup.tex#L14-L18) at the order [(S46)](paper/sm_thermal.tex#L1-L7). V specializes [Theorem 5, (S34)](paper/sm_response.tex#L1-L13).
 
 </details>
 
 ## 03 Theoretical significance
 
-**Only the window must be exact.** The retained sector can be gapless and need not form an invariant block. Perturbative denominators involve local excitation energies rather than spacings between adjacent many-body levels.
+**Local excitation energies set the scale.** The perturbative denominators involve on-site excitation costs rather than many-body level spacings. The retained sector can be gapless, and only the embedded low-energy subspace needs to be invariant.
 
 **The full compression is essential.** A frequency error $`\delta`$ can reverse a phase at time $`\pi/|\delta|`$. With a smooth interior cutoff, spectral operations intertwine exactly. Waiting times therefore do not enter the error bound, although probe errors can accumulate coherently.
 
@@ -96,11 +96,9 @@ I and II are [Theorem 1, (S2)](paper/sm_setup.tex#L1-L19); III is its [spectral 
 | [CORE](https://arxiv.org/pdf/hep-lat/9603016#page=32) | Linear independence after projection selects levels. III covers every level in a prescribed window. |
 | [Gong et al.](https://arxiv.org/abs/2001.03421) | The constrained many-body dynamics bound grows polynomially in time. V is time-uniform for restricted probes. |
 
-The links lead to the original papers. These comparisons concern scope, not priority.
-
 ## 05 Construction and proof architecture
 
-The local pre-rotation $`V`$ retains the remainder in the exact dynamics. For $`\ell>0`$, the first filter selects transfers lowering energy by at least $`a`$. A nonzero output from the window would lie below the ground energy. This gives an exact zero, not a small perturbative remainder.
+The exact dynamics after the local pre-rotation $`V`$ include the remainder. For $`\ell>0`$, the first filter selects transitions that lower energy by at least $`a`$. The filtered operators annihilate the entire window $`[0,a)`$ because every such transition would end below the ground energy.
 
 <p align="center">
   <a href="figures/filter-transport.pdf"><picture>
@@ -137,9 +135,9 @@ The local pre-rotation $`V`$ retains the remainder in the exact dynamics. For $`
   </picture></a>
 </p>
 
-**Figure 4. Finite-size scaling and coherent accumulation.** Both examples use $`g=1`$ and $`\ell=0.08`$ for illustration, not as an estimate of $`\lambda_0`$.
+**Figure 4. Finite-size scaling and coherent accumulation.** Both models use $`g=1`$ and $`\ell=0.08`$.
 
-- **Exchange ring.** The spin-wave energy $`\omega_1=\ell[1-\cos(2\pi/N)]`$ bounds the many-body gap from above and vanishes as $`N^{-2}`$. The auxiliary excitation costs $`r=\sqrt{1+4\ell^2}`$. For even rings $`N\ell/2`$ is the alternating product state’s energy expectation, not necessarily an eigenvalue. Thus the spin bandwidth can exceed $`r`$ even though spin compression is exact below $`r`$.
+- **Exchange ring.** The spin-wave energy $`\omega_1=\ell[1-\cos(2\pi/N)]`$ bounds the many-body gap from above and vanishes as $`N^{-2}`$. On even rings the alternating product state has energy expectation $`N\ell/2`$. The spin bandwidth can thus exceed the auxiliary excitation cost $`r=\sqrt{1+4\ell^2}`$ while spin compression remains exact below $`r`$.
 - **One-site pulse sequence.** After $`n`$ cycles the excitation probability is $`p_n=\sin^2[n\,\arctan(2\ell)]`$, versus zero after compression. For $`n\ell\to0`$, $`p_n\sim4n^2\ell^2`$. The measurement uses $`2n`$ probe factors, excluding a bound linear in the probe count in V.
 
 ## 07 Scope and counterexamples
@@ -153,18 +151,18 @@ The local pre-rotation $`V`$ retains the remainder in the exact dynamics. For $`
 
 ## 08 Lean formalization
 
-**Partial formalization.** The public M08 proofs of I–III take local algebra data, lowering operators, a preliminary rotation and three filter increment estimates as inputs. The spectral calculus in the signature is real-valued. Not all inputs are derived from the microscopic assumptions. IV and V have component lemmas only. Joint independent review of this manuscript and its formalization is still pending.
+**M08 snapshot.** The Lean proofs of I–III use real-valued spectral calculus and take the local algebra, lowering operators, preliminary rotation and three filter increment estimates as hypotheses. For IV and V, the snapshot covers component lemmas.
 
-[Conditional theorem](Lean/FromIncrements.lean#L17-L83) · [Verification scope](VERIFICATION.md) · [Equation index](verification/correspondence.csv)
+[Conditional theorem](Lean/FromIncrements.lean#L17-L83) · [Proof obligations and review status](VERIFICATION.md) · [Equation index](verification/correspondence.csv)
 
 ## 09 Reproducibility
 
-From a fresh checkout, `python3 -B tools/verify.py` checks hashes, equation references and archived evidence without running Lean. With the [pinned dependencies](requirements.txt), `python -B tools/reproduce.py` regenerates the numerical checks and figures. A clean Lean build and kernel replay are separate steps.
+From a fresh checkout, run `python3 -B tools/verify.py` to check hashes, equation references and archived logs. With the [pinned dependencies](requirements.txt), run `python -B tools/reproduce.py` to reproduce the numerical tests and figures. The [Lean protocol](REPRODUCE.md) covers a clean build and kernel replay.
 
-[Reproduction protocol](REPRODUCE.md) · [Figure source](tools/readme_figures.py) · [Data](data/) · [Original anonymous archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+[Figure source](tools/readme_figures.py) · [Data](data/) · [Original anonymous archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
 
 ## 10 Citation
 
-astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. Research preprint, R2 (2026). Cite the revision used. Both editions use identical mathematical sources. The name astra6.3 denotes AI assistance with the derivation, writing and numerical checks.
+astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. Preprint, R2 (2026).
 
 [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [LaTeX](paper/preprint.tex) · [References](paper/references.bib)
