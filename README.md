@@ -6,20 +6,24 @@
 
 ## 01 Abstract
 
-The bandwidth of a retained many-body sector can exceed the cost of a single local excitation. For weakly coupled spins or fermions, we construct **one quasi-local unitary** that embeds an entire low-energy spectral subspace into this sector and bounds the dressed energy on **all states**. The full compression preserves the low-energy spectrum exactly. We obtain an exponentially small low-temperature free-energy density error and a multi-time error bound uniform in waiting times.
+**We establish an exact low-energy effective theory for weakly coupled spin or fermion systems with a uniform on-site excitation gap. The window of exact spectral agreement has a volume-independent positive width even when the many-body gap tends to zero.**
+
+The bandwidth of the retained states can exceed the on-site gap $`g`$. Even when the energy ranges overlap, we construct a quasi-local unitary that maps the entire spectral subspace below excitation energy $`g-A|\lambda|`$ into the product of the on-site ground spaces. The full compression preserves **every level, multiplicity and spectral projection** in this window, without requiring spectral isolation at the cutoff.
+
+The same unitary preserves the common on-site unitary symmetries of the Hamiltonian terms and gives a relative energy bound on arbitrary states. The resulting effective Hamiltonian reproduces the free-energy density with exponentially small error at low temperatures. Under the conditions in V, its multi-time correlation error is uniform in all waiting times.
 
 ## 02 Main results
 
 Take $`H=H_0+\lambda T`$ with $`H_0=\sum_i h_i`$, uniform on-site gap $`g>0`$ and finite-range interaction $`T`$. Let $`P`$ project onto the product of the possibly degenerate on-site ground spaces. Let $`K=H-E_0`$ denote the Hamiltonian shifted by its ground energy, and write $`\ell=|\lambda|`$.
 
-For sufficiently small $`\ell`$, the same $`\mathcal U`$ gives I–V with volume-independent constants. We assume **no uniform many-body gap**, either above the ground space or at the cutoff.
+For sufficiently small $`\ell`$, **one choice of $`\mathcal U`$ yields all five results** with volume-independent constants. The construction is independent of the state and temperature.
 
 <details>
 <summary>Uniform hypotheses and choice of the unitary</summary>
 
 The finite graphs have uniform polynomial ball growth and uniformly bounded on-site dimensions. For $`P_i`$ the nonzero kernel projection of $`h_i`$, put $`Q_i=1-P_i`$. Assume $`gQ_i\le h_i\le g_*Q_i`$ with fixed $`0<g\le g_*<\infty`$. The self-adjoint terms of $`T=\sum_X T_X`$ satisfy a uniform bound on $`\sup_i\sum_{X\ni i}\|T_X\|`$. Fermionic Hamiltonian terms and generators are even.
 
-Choose the fixed preliminary order in (S46) before choosing $`A,C,\lambda_0>0`$. These constants are independent of many-body level spacings and multiplicities. For each finite system and real coupling with $`|\lambda|<\lambda_0`$, the construction gives a state- and temperature-independent $`\mathcal U`$. Its generator has integrated local strength $`O(\ell)`$ in the weighted norm (S4). It preserves common on-site unitary symmetries of the individual terms, restricted to grading-preserving symmetries for fermions. The response estimate uses the gauge specified in V.
+Choose the fixed preliminary order in (S46) before choosing $`A,C,\lambda_0>0`$. These constants are independent of many-body level spacings and multiplicities. For each finite system and real coupling with $`|\lambda|<\lambda_0`$, the generator of $`\mathcal U`$ has integrated local strength $`O(\ell)`$ in the weighted norm (S4). The unitary preserves common on-site unitary symmetries of the individual terms, restricted to grading-preserving symmetries for fermions. The response estimate uses the gauge specified in V.
 
 </details>
 
@@ -83,16 +87,24 @@ I and II are [Theorem 1, (S2)](paper/sm_setup.tex#L1-L19); III is its [spectral 
 
 ## 03 Theoretical significance
 
-**Local excitation energies set the scale.** The perturbative denominators involve on-site excitation costs rather than many-body level spacings. The retained sector can be gapless, and only the embedded low-energy subspace needs to be invariant.
+**Two distinct energy scales.** The many-body gap measures the cost of the first excitation. The threshold for eliminating local excited states is set by the on-site gap and the interaction strength.
 
-**The full compression is essential.** A frequency error $`\delta`$ can reverse a phase at time $`\pi/|\delta|`$. With a smooth interior cutoff, spectral operations intertwine exactly. Waiting times therefore do not enter the error bound, although probe errors can accumulate coherently.
+| Energy scale | As volume grows at fixed weak coupling |
+|:--|:--|
+| Gap above the interacting ground space | May tend to zero. On the exchange ring in Fig. 4, it is bounded above by a spin-wave energy of order $`N^{-2}`$. |
+| Guaranteed width of exact spectral agreement | $`a=g-A\ell>0`$ at every volume, independently of the level spacings inside the window. |
+
+**A microscopic criterion for exact reduction.** The construction uses on-site excitation energies in the perturbative denominators. Only the embedded low-energy subspace must be invariant, rather than the entire retained sector. If $`Q_i`$ projects onto excited states at site $`i`$, every state in the window satisfies the dressed constraint $`\mathcal U^\dagger Q_i\mathcal U\,\psi=0`$ exactly.
+
+**Why long waiting times are admissible.** A frequency error $`\delta`$ can reverse a relative phase at time $`\pi/|\delta|`$. The full compression preserves the transition frequencies within the window. With a fixed spectral margin, the error in V scales as $`O(n^2|\lambda|^2)`$ with the number of local probes, independently of the time between them.
 
 ## 04 Comparison with existing frameworks
 
 | Source | Scope of the comparison |
 |:--|:--|
-| [Local SW](https://arxiv.org/pdf/1105.0675#page=36) | Theorem 3 bounds a finite-order ground-energy error. Here the Schrieffer–Wolff remainder is retained. |
-| [Spectral flow](https://arxiv.org/pdf/1810.02428#page=66) | Theorem 6.3 transports an isolated sector along a path. II needs no isolation at the cutoff. |
+| [Local SW](https://arxiv.org/pdf/1105.0675#page=36) | Bravyi, DiVincenzo and Loss bound the ground-energy error of a finite-order truncation (Theorem 3). We retain the remainder and obtain exact spectral agreement throughout the window. |
+| [Spectral flow](https://arxiv.org/pdf/1810.02428#page=66) | Nachtergaele, Sims and Young transport a spectrally isolated subspace along a path (Theorem 6.3). Our embedding requires no gap at the cutoff. |
+| [Pace and Wen](https://arxiv.org/pdf/2301.05261v5#page=4) | Their analysis of emergent symmetries assumes a local unitary with prescribed spectral transport properties. For the on-site constraints studied here, we construct a quasi-local unitary giving exact inclusion of a prescribed low-energy window. |
 | [CORE](https://arxiv.org/pdf/hep-lat/9603016#page=32) | Linear independence after projection selects levels. III covers every level in a prescribed window. |
 | [Gong et al.](https://arxiv.org/abs/2001.03421) | The constrained many-body dynamics bound grows polynomially in time. V is time-uniform for restricted probes. |
 
