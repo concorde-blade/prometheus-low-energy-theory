@@ -163,15 +163,17 @@ The exact dynamics after the local pre-rotation $`V`$ include the remainder. For
 
 ## 08 Lean formalization
 
-**M08 snapshot.** The Lean proofs of I–III use real-valued spectral calculus and take the local algebra, lowering operators, preliminary rotation and three filter increment estimates as hypotheses. For IV and V, the snapshot covers component lemmas.
+**One unitary for all five results.** The [spin theorem](Lean/UniformGraph.lean#L17-L58) and the [graded theorem](Lean/CARUniform.lean#L17-L61) choose the constants before the finite system and the unitary before the state, temperature and probes. The [fixed-order theorem](Lean/CAROrderUniform.lean#L17-L61) gives I–III and V for each $`k\ge 2`$; IV uses the higher order selected in the joint theorem.
 
-[Conditional theorem](Lean/FromIncrements.lean#L17-L83) · [Proof obligations and review status](VERIFICATION.md) · [Equation index](verification/correspondence.csv)
+**M33 · research preview.** Kernel replay covers 482 project modules. The [axiom audit](verification/declarations.csv) covers 2,459 named theorems and lemmas. The [verification guide](VERIFICATION.md) distinguishes the formal statements from the individual derivations in the paper.
+
+[Equation index](verification/correspondence.csv) · [Probe condition](Lean/FlagProbe.lean#L25-L32) · [Gauge obstruction](Lean/TriadObstruction.lean#L44-L70) · [Truncation error](Lean/TriadContrast.lean#L25-L42)
 
 ## 09 Reproducibility
 
 From a fresh checkout, run `python3 -B tools/verify.py` to check hashes, equation references and archived logs. With the [pinned dependencies](requirements.txt), run `python -B tools/reproduce.py` to reproduce the numerical tests and figures. The [Lean protocol](REPRODUCE.md) covers a clean build and kernel replay.
 
-[Figure source](tools/readme_figures.py) · [Data](data/) · [Original anonymous archive](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+[Figure source](tools/readme_figures.py) · [Data](data/) · [Download M33 (ZIP)](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip.sha256)
 
 ## 10 Citation
 

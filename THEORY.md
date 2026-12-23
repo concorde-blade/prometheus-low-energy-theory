@@ -2,7 +2,7 @@
 
 [中文首页](README.zh-CN.md) · [English](THEORY.en.md) · [正文](paper/preprint.pdf) · [补充材料](paper/preprint-supplement.pdf) · [形式化范围](VERIFICATION.md)
 
-本文档陈述 R2–M08 研究稿的数学内容。以下命题的量词取自手稿；它们并非均已由 Lean 从微观假设导出。公式编号沿用正文与补充材料。
+本文档陈述 R2–M08 研究稿的数学内容。公式编号沿用正文与补充材料。M33 的对应命题与精确假设见 [Lean 形式化说明](VERIFICATION.md)。
 
 ## 1. 有限体积与一致性
 
@@ -22,7 +22,7 @@
 K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
 ```
 
-第二式是对任意向量成立的二次型不等式，包括不同能量的叠加态。它不能单独推出第一式。准局域性指生成相互作用在 [(S4)](paper/sm_setup.tex#L23-L28) 的加权范数下，时间积分为 $`O(\ell)`$。权重为 $`\exp(\mu\mathrm{diam}(X)^\xi)`$。酉变换保持各项共有的格点酉对称性；费米情形限于保分级的对称性。M08 并未从原始假设完整构造所有这些数据。
+第二式是对任意向量成立的二次型不等式，包括不同能量的叠加态。它不能单独推出第一式。准局域性指生成相互作用在 [(S4)](paper/sm_setup.tex#L23-L28) 的加权范数下，时间积分为 $`O(\ell)`$。权重为 $`\exp(\mu\mathrm{diam}(X)^\xi)`$。酉变换保持各项共有的格点酉对称性；费米情形限于保分级的对称性。[M33 构造](Lean/NetGeneration.lean#L14-L26)采用支撑在实际连通分量内的生成元，逐层代价可求和。
 
 记 $`\iota:P\mathcal{H}\hookrightarrow\mathcal{H}`$，$`K_P=\iota^{\ast}\mathcal{U} K\mathcal{U}^{\ast}\iota`$。对任意 Borel 集 $`I\subseteq[0,a)`$，
 
@@ -30,7 +30,7 @@ K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
 \mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\ast}=\iota\,\mathbf{1}_I(K_P)\iota^{\ast}.
 ```
 
-[正文（4）](paper/letter.tex#L20-L24) 由精确嵌入推出：旋转后的低能子空间约化 $`K_P`$，其在保留空间内的正交补上的 Rayleigh 商至少为 $`a`$。在变换所保持的对称性扇区内也可分别应用同一论证。不要求整个 $`P\mathcal{H}`$ 对旋转后哈密顿量不变，也不保证阈值 $`a`$ 处的本征空间对应。Lean 中将压缩算符在正交补上以 $`a`$ 而非 $`0`$ 延拓，以免引入零本征值。
+[正文（4）](paper/letter.tex#L20-L24) 由精确嵌入推出：旋转后的低能子空间约化 $`K_P`$，其在保留空间内的正交补上的 Rayleigh 商至少为 $`a`$。在变换所保持的对称性扇区内也可分别应用同一论证。不要求整个 $`P\mathcal{H}`$ 对旋转后哈密顿量不变，也不保证阈值 $`a`$ 处的本征空间对应。Lean 的[投影等式](Lean/CARUniform.lean#L54)在压缩谱投影两侧乘以 $`P`$；[谱演算](Lean/FullWindows.lean#L14-L22)也给出用阈值延拓至正交补的表述。
 
 ## 3. 证明中的独立估计
 

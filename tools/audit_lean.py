@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Replay the *conditional* R2-M08 project. No claim about the missing hypotheses."""
+"""Build and replay the R2-M33 Lean project, checking its explicit declarations."""
 import argparse, csv, hashlib, json, os, re, shutil, subprocess, sys, tomllib
 from pathlib import Path
 
@@ -20,7 +20,7 @@ def digest(path):
 
 def inventory():
     meta = json.loads((ARCHIVE / 'snapshot.json').read_text())
-    for name, expected in meta['unchanged_files'].items():
+    for name, expected in {**meta['unchanged_files'], **meta['audit_files']}.items():
         require(digest(ROOT / name) == expected, name)
     mods = tomllib.loads((SRC / 'lakefile.toml').read_text())['lean_lib'][0]['roots']
     files = sorted([*SRC.glob('*.lean'), *(SRC / n for n in ('lean-toolchain','lakefile.toml','lake-manifest.json'))])
@@ -38,7 +38,8 @@ def inventory():
                 stack.append(m[1])
             elif m := re.match(r'^end (\S+)', line):
                 require(stack.pop() == m[1], name)
-            elif m := re.match(r'^(private )?(?:theorem|lemma) ([^\s(\[{]+)', line):
+            # In this source set @[simp] can precede a theorem on the same line.
+            elif m := re.match(r'^\s*(?:@\[[^\]]+\]\s+)*(private )?(?:theorem|lemma)\s+([^\s(\[{]+)', line):
                 q = '.'.join([*stack, m[2]])
                 require(q not in rows, q)
                 rows[q] = (name, str(i), 'private' if m[1] else 'public')
@@ -49,7 +50,9 @@ def inventory():
     require(list(rows) == [r['declaration'] for r in catalog], 'index order')
     for r in catalog:
         require(rows[r['declaration']] == (r['module_file'],r['line'],r['visibility']), r['declaration'])
-    commands = re.findall(r'^#print axioms (\S+)$', (ARCHIVE / 'Audit.lean').read_text(), re.M)
+    audit = (ARCHIVE / 'Audit.lean').read_text()
+    require(re.findall(r'^import all (\S+)$', audit, re.M) == mods, 'audit module imports')
+    commands = re.findall(r'^#print axioms (\S+)$', audit, re.M)
     require(list(rows) == commands, 'audit inventory')
     return mods, files, catalog
 
@@ -57,6 +60,7 @@ def inventory():
 def check_logs(folder, mods, catalog, fresh=False):
     build = (folder / 'build.log').read_text()
     require('Build completed successfully' in build, 'build exit')
+    require(not re.search(r'(^|: )(error|warning)(\(|:)|\bsorryAx\b', build, re.M), 'build diagnostics')
     if fresh:
         for mod in mods:
             require(re.search(r'Built ' + re.escape(mod) + r'\b', build), 'fresh build of '+mod)

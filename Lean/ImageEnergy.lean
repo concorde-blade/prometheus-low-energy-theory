@@ -1,0 +1,87 @@
+module
+
+public import PhysicalOutput
+
+public section
+namespace RTwo
+namespace ImageUnits
+open Spin ROne
+variable {J H : Type*} [Fintype J] [DecidableEq J] {D : J → Type*}
+  [∀ j, Fintype (D j)] [∀ j, DecidableEq (D j)]
+  [NormedAddCommGroup H] [InnerProductSpace ℂ H] [CompleteSpace H] [FiniteDimensional ℂ H]
+  [Nontrivial H] {g top V₀ J₀ : ℝ} {d k r₀ N : ℕ}
+noncomputable local instance : InnerProductSpace ℝ H := InnerProductSpace.rclikeToReal ℂ H
+
+theorem energy_window (hg : 0 < g) (gt : g ≤ top) (hV : 0 ≤ V₀) (hj : 0 ≤ J₀) (hk : 1 ≤ k)
+    (t q : ℝ) (small : |t| < strictRadius d k r₀ hg hV (sq_nonneg (N:ℝ)) hj top)
+    (G : Geometry J (H →L[ℂ] H)) (gs : Growth G V₀ d)
+    (B : Finset J → Subring (H →L[ℂ] H)) (regions : Regions G B)
+    (restrict : ∀ j r, G.loc j r ≤ B (ball G j r))
+    (imag : ∀ {X z}, z ∈ B X → clock z ∈ B X)
+    (dist : ∀ i j, i ≠ j → 0 < G.d i j) (full : ∀ x, x ∈ B Finset.univ)
+    (φ : ∀ i, Matrix (D i) (D i) ℂ →⋆ₐ[ℂ] (H →L[ℂ] H)) (inside : ∀ i M, φ i M ∈ B {i})
+    (dim : ∀ j, Fintype.card (D j) ≤ N) (E : ∀ j, D j → ℝ) (good : ∀ j, ∃ a, E j a = 0)
+    (bands : ∀ j u, E j u = 0 ∨ g ≤ E j u ∧ E j u ≤ top)
+    (T : Finset J → (H →L[ℂ] H)) (empty : T ∅ = 0) (localT : ∀ X, T X ∈ B X)
+    (self : ∀ X, star (T X) = T X) (range : ∀ X, T X ≠ 0 → extent G X ≤ r₀)
+    (bound : ∀ i, (∑ X with i ∈ X, ‖T X‖) ≤ J₀) :
+    EnergyConclusion d k r₀ N hg hV hj top t q G B (fun i => diag (φ i) (E i))
+      (fun i => diag (φ i) (fun a => flag (E i a))) T := by
+  choose x₀ hx using good
+  have far := compatible_of_sites φ regions inside
+  have sp := lines_resolution φ far x₀
+  have he : (fun i => diag (φ i) (E i)) = siteH (lines φ) (levels E) := (funext (line_h φ far x₀ E)).symm
+  have qe : (fun i => diag (φ i) (fun a => flag (E i a))) = Resolution.flags (lines φ) (levels E) :=
+    (funext (line_q φ far x₀ E)).symm
+  rw [he,qe]
+  let u := strictScale d k r₀ hg hV (sq_nonneg (N:ℝ)) hj
+  let z := chooseSchedule V₀ d g top u.ht
+  have hz := comparison_nonneg u z hV (hg.le.trans gt)
+    (mul_nonneg (anchorFee_pos u.s 1).le
+      (mul_nonneg (by norm_num : (0:ℝ) ≤ 3) (normalPrice_nonneg g V₀ d r₀ k hj)))
+  have pos := levels_nonneg E hg bands
+  unfold EnergyConclusion; dsimp only
+  by_cases ht : t = 0
+  · subst t
+    have gap (x : Config D) (j : J) : levels E x j = 0 ∨ g ≤ levels E x j :=
+      (bands j (x j)).imp_right And.left
+    have nz := nonzero φ (offsite_of_sites φ regions inside) x₀
+    have m := zero_shifted sp pos ⟨x₀,nz,hx⟩ T q
+    have adj := bare_adj sp (levels E) T self 0 q
+    simp only [abs_zero,mul_zero,sub_zero,zero_pow (by omega : k ≠ 0),zero_mul]
+    refine ⟨hz,hg,zero_lt_one,[],1,q,fun _ => ⟨rfl,rfl⟩,fun f => (f rfl).elim,
+      ?_,?_,?_,?_,?_,flow_identity _ _,m.1,?_,?_,?_,?_⟩
+    · intro i S hi; simp at hi
+    · exact (unitary _).one_mem
+    · exact fun _ _ => Commute.one_right _
+    · simp
+    · simp
+    · simp [preUnit]
+    · simp [preUnit]
+    · intro ψ; unfold bareH at m; simp only [preUnit,mul_one,star_one,one_mul,m.2]; exact le_rfl
+    · intro js
+      have kill : (1-retain (lines φ) (levels E) js)*1*
+          calcReal (shifted (bareH (lines φ) (levels E) T 0 q) (-q)) (inWindow g) = 0 := by
+        rw [mul_one,m.2]; exact free_inclusion sp pos gap hg js
+      have rp := retain_proj sp (levels E) js
+      refine ⟨?_,?_⟩
+      · exact kill
+      · exact compression_rotated (shifted_self adj (-q))
+          (U:=1) (by simp) (by simp) rp.1 rp.2 kill
+  · have site (j : J) : siteH (lines φ) (levels E) j ∈ B {j} := by
+      rw [line_h φ far x₀]; exact inside _ _
+    have fh := frequency_bound E bands
+    obtain ⟨_,low,price,xs,W,len,first,paid,uni,sym,left,right,flow,hground,lu,ru,energy,window⟩ :=
+      ordinary_energy_window hg hV (sq_nonneg (N:ℝ)) hk t q (abs_pos.mpr ht) hj small G gs B regions
+        restrict imag dist sp (levels E) site T empty localT self range bound gt (fun x j => bands j (x j))
+        full (lower φ E) (center E) (row_bound E dim) (lower_inside φ E regions inside)
+        (lower_frame φ E far x₀ (fun j => ⟨x₀ j,hx j⟩)) (frequency E) (fun i => (fh i).1) (fun i => (fh i).2)
+        (lower_up φ E far x₀) (lower_down φ E far x₀)
+    rw [← physicalSW_eq sp _ pos] at first
+    rw [← retain_all sp _ pos Finset.univ.toList (by simp)] at paid
+    exact ⟨hz,low,price,xs,W,_,fun f => (ht f).elim,fun _ => ⟨len,first⟩,paid,uni,sym,left,right,
+      flow,hground,lu,ru,energy,window⟩
+
+#print axioms energy_window
+end ImageUnits
+end RTwo

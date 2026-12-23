@@ -2,9 +2,9 @@
 
 [中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [原始预印本归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
 
-**R2–M08。** 从当前仓库副本或首版归档的根目录运行，使用各自随附的校验清单。生成物默认置于 `work/`，不覆盖归档证据。当前分支增加了署名阅读版和网页版图形，原匿名稿及 Lean 快照不变。
+**Lean M33 · 论文 R2–M08。** 本次更新保留署名阅读版及其公式编号。请在同一版本的仓库或下载包根目录运行，使用随附清单。复算输出写入 `work/`，不覆盖归档记录。
 
-Run from the root of a checkout or the original archive, using the manifest supplied with that copy. Generated artifacts go to `work/`. The current branch adds a credited reading edition and web figures. The archived manuscript and Lean snapshot are unchanged.
+**Lean M33 · paper R2–M08.** Run from the root of one checkout or release archive, with its own manifest. This release updates the Lean project and the equation index, not the mathematical text of the public reading edition. Generated files go to `work/`.
 
 ## 1. 文件一致性 / Integrity and recorded evidence
 
@@ -47,7 +47,7 @@ The reference interpreter is CPython 3.13.7. Do not use optimized Python: assert
 
 Figures 1–3 are schematics, not numerical spectra. Figure 4a uses the exchange ring of (S43) with even sizes 4 through 256 in powers of two. Figure 4b checks all 21 archived pulse probabilities against (S45). Both use unit on-site gap and positive coupling 0.08. The script writes four vector PDFs, monochrome light/dark PNGs, narrow layouts for Figures 2–4 and a ring table under `work/results/`. The full reproduction command also checks the ring table against the archived values. The first anonymous archive predates these overview figures.
 
-离线图版：[下载首版资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
+离线图版：[下载 M33 资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
 
 For interactive plots, extract the archive and open `exhibit/index.html` locally. No server or network is required.
 
@@ -87,4 +87,8 @@ Preload the exact Git checkouts and dependency caches in `work/lean-replay/.lake
 
 该方式已在预载依赖副本上执行。脚本要求空项目构建目录，依次执行 `lake --no-cache build Checks`、`lake env lean -DwarningAsError=true Audit.lean` 和 `lake env leanchecker --verbose`（附全部模块列表）。输出位于 `work/lean-replay/`。复跑请另用新副本。
 
-The preloaded route was tested for this release. The script checks that every project module is newly built, compares printed axiom sets against the index and checks the complete project replay list. Upstream libraries are not replayed. See [verification scope](VERIFICATION.md) for the outstanding mathematical assumptions.
+The script checks that every project module is newly built, compares printed axiom sets against the index and checks the complete project replay list. Upstream libraries are not replayed. See [verification scope](VERIFICATION.md) for the precise model inputs and manuscript correspondence.
+
+The source digest covers the 482 modules and the three build inputs under `Lean/`. The audit driver is separate. Its index includes two same-line `@[simp]` theorem declarations omitted by the previous scanner; see [snapshot metadata](verification/snapshot.json). This correction changes neither the project modules nor the theorem statements.
+
+`Lean/` 的源集合摘要覆盖 482 个模块和 3 个构建输入。核验驱动单独计入清单。公开索引补录了两条与 `@[simp]` 同行的定理声明；这不改变任何项目模块或定理陈述。

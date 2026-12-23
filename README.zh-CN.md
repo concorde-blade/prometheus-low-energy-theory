@@ -163,15 +163,17 @@ I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱�
 
 ## 08 Lean 形式化
 
-**M08 快照。** I–III 的 Lean 证明采用实值谱演算，以局域代数、降能算符、预旋转分解及三类滤波增量估计为前提。IV 和 V 已形式化部分引理。
+**同一个酉变换同时给出五项结论。** [自旋定理](Lean/UniformGraph.lean#L17-L58)和[分级体系定理](Lean/CARUniform.lean#L17-L61)先选取与体积无关的常数，再指定有限系统；酉变换的选取先于态、温度和探针。[固定阶定理](Lean/CAROrderUniform.lean#L17-L61)对每个 $`k\ge 2`$ 给出 I–III 和 V；IV 使用联合定理选定的较高阶数。
 
-[条件定理](Lean/FromIncrements.lean#L17-L83) · [待证条件与审查状态](VERIFICATION.md) · [公式与声明对照](verification/correspondence.csv)
+**M33 · 研究预发布版。** 482 个项目模块已通过内核回放，[公理依赖核验](verification/declarations.csv)覆盖 2,459 条具名定理与引理。[形式化说明](VERIFICATION.md)区分 Lean 中的命题与论文中的具体推导。
+
+[公式与声明对照](verification/correspondence.csv) · [探针条件](Lean/FlagProbe.lean#L25-L32) · [规范反例](Lean/TriadObstruction.lean#L44-L70) · [截断误差](Lean/TriadContrast.lean#L25-L42)
 
 ## 09 可复现性
 
 在全新副本中运行 `python3 -B tools/verify.py`，核对文件校验值、公式定位和归档日志。安装[锁定的依赖](requirements.txt)后，运行 `python -B tools/reproduce.py` 复算数值检验并生成图件。Lean 干净构建与内核回放见[复现协议](REPRODUCE.md)。
 
-[绘图源码](tools/readme_figures.py) · [数据](data/) · [首版匿名离线阅读包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.1/prometheus-low-energy-theory-v0.1.0-preview.1.zip)
+[绘图源码](tools/readme_figures.py) · [数据](data/) · [下载 M33 完整资料包（ZIP）](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip.sha256)
 
 ## 10 引用
 

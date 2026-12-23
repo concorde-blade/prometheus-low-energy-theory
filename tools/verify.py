@@ -22,12 +22,18 @@ def main():
         require(path.is_file() and digest(path)==key, name)
         recorded.add(name)
     mods, _, catalog = inventory()
+    require({'Lean/' + m + '.lean' for m in mods} <= recorded, 'Lean modules missing from manifest')
+    require(all('verification/' + n in recorded for n in (
+        'Audit.lean', 'build.log', 'replay.log', 'signatures.log', 'declarations.csv',
+        'correspondence.csv', 'versions.txt', 'snapshot.json')), 'verification files missing from manifest')
     check_logs(ARCHIVE, mods, catalog, fresh=True)
     names = {row['declaration']:row for row in catalog}
     with (ARCHIVE/'correspondence.csv').open(newline='') as f:
         rows=list(csv.DictReader(f))
     require([r['equation'] for r in rows]==[str(i) for i in range(1,18)]+['S'+str(i) for i in range(1,51)], 'equation sequence')
     for row in rows:
+        require(row['status'] in {'model','result','component','alternative','example'}, row['equation'])
+        require(row['scope'].strip() and (row['related_declarations'] or row['status']=='example'), row['equation'])
         require(row['tex_file'] in recorded and row['pdf'] in recorded,row['equation'])
         location(ROOT/row['tex_file'], int(row['line']), '\\label{'+row['tex_label']+'}')
         points=[]

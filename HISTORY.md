@@ -1,6 +1,18 @@
 # 研究稿修订与形式化范围 / Revision history and scope
 
-[中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [归档版本](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
+[中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [首版归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
+
+## v0.1.0-preview.2 · Lean M33
+
+The [joint graded theorem](Lean/CARUniform.lean#L17-L61) now derives the all-state, spectral, full-trace and response conclusions for a single unitary from the stated finite-system inputs. [A second theorem](Lean/CAROrderUniform.lean#L17-L61) separates the order required for the nonthermal conclusions. The mathematical text and equation numbers of the public R2–M08 reading edition are retained. The [index](verification/correspondence.csv) identifies alternative formal arguments.
+
+[分级体系联合定理](Lean/CARUniform.lean#L17-L61)从明示的有限系统输入出发，对同一酉变换给出任意态能量、低能谱、全空间热迹和响应结论。[固定阶版本](Lean/CAROrderUniform.lean#L17-L61)单列非热结论所需的阶数。公开阅读版的数学正文与公式编号不变。
+
+The release audit adds [ROne.mem_ball](Lean/BallLayers.lean#L14) and [RTwo.mem_cell](Lean/FiberClusters.lean#L124), both already present in the source. Including these same-line `@[simp]` declarations raises the explicit axiom-print inventory from 2,457 to 2,459. The 482-module source digest is unchanged.
+
+公开核验补入两条已存在的 `@[simp]` 引理；逐条打印公理依赖的声明由 2,457 条改为 2,459 条，项目源文件集合摘要不变。
+
+## R2–M08 · Reading edition / 署名阅读版
 
 **R2–M08 · 署名阅读版。** [正文](paper/preprint.pdf)和[补充材料](paper/preprint-supplement.pdf)署名为 astra6.3 (AI) · XijiangMao。署名版与[原匿名稿](paper/main.pdf)共用定理、证明和参考文献源文件。英文首页与中文对照版使用相同的五个结论标签和四幅图。图 1–3 为示意，图 4 来自补充材料 S6 的解析式。更新不改变原始归档、公式编号和形式化范围。
 
@@ -26,6 +38,13 @@ The revised manuscript specifies the commuting contraction and first-order gauge
 | M05–M06 | 频带重叠、探测算符的全空间界、严格低能窗与同一酉算符下的相对界 / Band overlap, all-state detector bound and a common rotation |
 | M07 | 由有限维自伴算符构造最低能量与谱分解、证明低能压缩不引入伪本征值 / Spectral realization and absence of spectral pollution below the threshold |
 | M08 | 有限球截断、相邻球之差的分层表示与局域相互作用估计 / Finite-ball reduction and interaction estimates. Quantitative increments remain hypotheses. |
+| M09–M11 | 有限阶局域预旋转及一阶规范 / Local normal form and first-order gauge |
+| M12–M15 | 静态传播、网格滤波与相邻球增量 / Static propagation, mesh filters and adjacent-ball estimates |
+| M16–M18 | 单格点二次型、自旋表示及对称性 / One-site form bounds, spin representation and symmetries |
+| M19–M24 | 寄存器、混合算符乘积、测量记录与驱动 / Registers, mixed products, measurement records and drives |
+| M25–M28 | 全迹热估计、重置熵与双侧分区函数比 / Thermal estimates, reset entropy and two-sided partition-function comparison |
+| M29–M30 | 断开分量、扇区重数、两能级脉冲与单侧探针反例 / Disconnected components, sector multiplicities, two-level pulses and one-sided probes |
+| M31–M32 | 分级局域代数、物理空间约化与联合定理 / Graded local algebras, descent to the physical space and the joint theorem |
+| M33 | 任意固定阶的非热结论与两组三态反例 / Nonthermal conclusions at each fixed order and two three-level counterexamples |
 
-本版本只分发 M08 的源代码，并非上述各阶段的累加包。后续形式化结果必须以新的固定版本及相应证明范围说明另行发布。  
-Only M08 source files are distributed here. Earlier milestones describe the development of this snapshot, not additional independent verifications.
+[Preview 1](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1) preserves the original M08 project. This archive contains the M33 source set, not separate builds of all earlier milestones.

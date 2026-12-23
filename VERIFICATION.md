@@ -1,52 +1,57 @@
-# 形式化命题与证据范围 / Formal verification scope
+# Lean 4 verification · M33 / 形式化核验
 
-[中文首页](README.zh-CN.md) · [English overview](README.md) · [公式逐项索引](verification/correspondence.csv) · [Lean 声明索引](verification/declarations.csv) · [顶层声明](Lean/FromIncrements.lean#L17-L83) · [复核命令](REPRODUCE.md)
+[English overview](README.md) · [中文首页](README.zh-CN.md) · [Equation index](verification/correspondence.csv) · [Declaration catalogue](verification/declarations.csv) · [Reproduction](REPRODUCE.md)
 
-**核验单位为带类型及明示前提的 Lean 声明。** 通过内核回放并不证明手稿的所有物理假设足以实例化这些声明。该版本尚未完成对同版手稿与形式化工程的联合独立审查。
+## Joint theorem / 联合定理
 
-**The unit of verification is a Lean declaration with its explicit hypotheses.** Kernel replay does not establish that the microscopic hypotheses of the manuscript instantiate these declarations. Independent final review of the complete manuscript and formalization together remains outstanding.
+Start with [RTwo.CAR.uniform_graded](Lean/CARUniform.lean#L17-L61). Its eight constants are quantified **before** the finite system. Once the model and coupling are fixed, the theorem supplies a ground energy and **one unitary**. The vector, spectral set, sector, temperature and response experiment are quantified inside the conclusions. No gap of the interacting many-body Hamiltonian appears in the hypotheses.
 
-## 1. 归档对象 / Archived evidence
+[分级体系联合定理](Lean/CARUniform.lean#L17-L61)在有限系统之前选定八个常数。指定模型和耦合后，定理给出基态能量及**同一个酉变换**。向量、谱集、扇区、温度与响应实验均在结论中量化。前提不含相互作用多体哈密顿量的谱隙。
 
-[冻结清单](verification/snapshot.json)及[公式索引](verification/correspondence.csv)仍指向[原匿名稿](paper/main.pdf)和[原补充材料](paper/supplement.pdf)。[署名版正文](paper/preprint.tex)和[补充材料](paper/preprint-supplement.tex)共用相同的数学源文件，公式编号与页码一致。署名更新未引入新的形式化结论。
+| Result | Lean statement | Scope / 适用范围 |
+|---|---|---|
+| I · Energy / 能量 | [All vectors](Lean/CARUniform.lean#L52) | Quadratic forms, including energy superpositions / 含跨能量叠加态 |
+| II · Embedding / 嵌入 | [Zero leakage](Lean/CARUniform.lean#L53) | Strict upper endpoint, not inferred from I / 上端点严格开，不由 I 单独推出 |
+| III · Spectrum / 谱对应 | [Projectors](Lean/CARUniform.lean#L54-L56) · [Sectors](Lean/SectorExact.lean#L14-L22) | Subsets below the cutoff; sector projectors in the generated symmetry algebra / 阈值以下的谱集；扇区投影属于对称性生成的代数 |
+| IV · Thermodynamics / 热力学 | [Ratio](Lean/AbsorbRatio.lean#L15-L19) · [Density](Lean/SpinActivity.lean#L44-L49) | Full traces, $`\beta\ge 1`$; density for nonempty systems / 全空间热迹，密度要求系统非空 |
+| V · Response / 响应 | [Response predicate](Lean/FullWindows.lean#L38-L45) · [Word bound](Lean/UniformWords.lean#L34-L46) | Valid probes and a strict spectral margin; quantitative dependence on the margin / 探针须合规，误差显含正谱裕量 |
 
-The snapshot and equation index refer to the original anonymous documents. The credited edition uses the same mathematical inputs, equation numbering and page references. It adds no new verification claim.
+The two model interfaces and the order of construction are distinct:
 
-- **构建与回放 / Build and replay.** 92 个项目模块。[构建记录](verification/build.log) · [内核回放](verification/replay.log)
-- **声明 / Declarations.** 617 条具名 `theorem` 或 `lemma`，含辅助及私有引理；不计结构体、定义和自动生成声明。这不是独立物理命题数。
-- **公理依赖 / Axiom dependencies.** 每条声明的打印结果为 `propext`、`Classical.choice`、`Quot.sound` 的子集。[审计输入](verification/Audit.lean) · [审计输出](verification/signatures.log)
-- **固定依赖 / Pinned dependencies.** [Lean 4.37.1](Lean/lean-toolchain) · [Mathlib 58f6e1abecd1](verification/versions.txt) · [完整依赖锁](Lean/lake-manifest.json)
-- **源文件集合摘要 / Source digest.** SHA-256 前缀 `c18f298675d7`。[完整摘要及计算方法](verification/snapshot.json#L4-L5)
+- **Spins.** [RTwo.Spin.uniform_graph](Lean/UniformGraph.lean#L17-L58) uses product coordinates, one-site form bounds and self-adjoint finite-range blocks. The [geometry](Lean/IslandMetric.lean#L10-L28) permits disconnected finite systems with the prescribed ball growth.
+- **Graded systems.** [Inputs](Lean/CARUniform.lean#L19-L33) include the product dimension, local unital star-algebra maps, parity projections and [graded commutation](Lean/CARWords.lean#L13-L24). Perturbations are even and have bounded per-site interaction strength. This interface takes a representation as input; it does not construct a Fock representation from generators. The [generator estimate](Lean/NetGeneration.lean#L14-L26) controls a finite list of rotations and a summable sequence of local layers at each volume.
+- **Construction order.** [RTwo.CAR.uniform_order](Lean/CAROrderUniform.lean#L17-L61) takes an arbitrary fixed integer $`k\ge 2`$ before choosing the constants. [The factorization](Lean/CAROrderRaw.lean#L48-L61) specifies the physical first turn at nonzero coupling and bounds the final rotation at order $`|\lambda|^k`$. For the joint conclusion including IV, [the order is chosen as a function of the growth exponent](Lean/CARUniform.lean#L62-L63). The fixed-order theorem makes no thermal assertion. The two theorems do not require identical witnesses across different orders.
 
-本次归档从空的项目构建目录复编，使用预先取得的固定版本依赖；没有复用项目的 `.olean`。发布前另在隔离副本中复编，检查逐声明公理依赖并回放全部 92 个项目模块。未回放上游依赖，未采用另一种定理证明器交叉验证。所列公理是内核依赖，不是数学命题的全部前提。
+自旋版本采用乘积坐标、单站二次型界及有限程自伴相互作用。分级版本要求总维数为各站维数之积，并给定局域保幺星代数映射、奇偶投影及分级对易关系；它不从生成元另行构造 Fock 表示。两者均允许满足球增长条件的非连通有限系统。固定阶版本先给定 $`k\ge 2`$，再选择常数，给出 I–III 和 V；含 IV 的联合结论按增长指数另选较高阶数。不同阶数之间不要求选出相同的酉变换。扇区谱等式不蕴含固定电荷热迹界。
 
-The archival build and a separate prepublication rebuild used empty project build directories and previously obtained, revision-checked dependencies. Both covered the 92 project modules, not the transitive dependencies. The axiom lists are not lists of mathematical hypotheses. No second independent proof assistant is implied.
+## Response hypotheses and counterexamples / 响应条件与反例
 
-## 2. 顶层形式化命题 / Principal conditional result
+[Valid probes](Lean/ProbeWord.lean#L23-L29) are local contractions commuting with the retained projection. The graded algebra restricts them to even operators. [Mixed experiments](Lean/MixedExperiments.lean#L14-L25) use commuting embeddings of system and register, with finite-dimensional spaces in the indicated universes. The [word estimate](Lean/UniformWords.lean#L34-L46) depends on the support bound, the number of probes and the spectral margin, not on the waiting times. The same theorem also specifies [records](Lean/AllRecords.lean#L30-L35) and [drives](Lean/AllDrives.lean#L45-L50) through separate predicates.
 
-[RTwo.from_increments](Lean/FromIncrements.lean#L17-L83) 取有限维复 Hilbert 空间上自伴算符 `A`，给定的预旋转酉算符 `V` 及下列数据。代码中的 `A` 对应手稿的总哈密顿量，而非截断参数；`W` 是末级酉旋转，对应补充材料中的 $`\mathcal{W}`$，不同于多时比较中的等距嵌入 $`W`$。
+局域探针须为与保留投影对易的收缩算符，分级情形还须为偶算符。辅助寄存器与系统在联合空间的表示对易。误差依赖支撑大小、探针数和谱裕量，不依赖等待时间。下列反例分别检验不同的条件。
 
-- **[17–25](Lean/FromIncrements.lean#L17-L25)** — 正小耦合条件、统一参数、局域网、球增长、联合谱分解及格点能级范围。Positive small coupling, uniform data, local net, volume growth and joint site resolution.
-- **[26–34](Lean/FromIncrements.lean#L26-L34)** — 降能算符的局域性、重数、框架恒等式、能量关系及滤波支撑。Local lowering rows, multiplicities, frame identity, energy relations and filter support.
-- **[35–42](Lean/FromIncrements.lean#L35-L42)** — `D` 与 `L` 的局域性、局部核对易关系、`cost` 及 `rot`。Reference and rotated interactions, local kernel commutation, contact norm and rotated-Hamiltonian identity.
-- **[43–49](Lean/FromIncrements.lean#L43-L49)** — `refSize`、`diffSize`、`propSize`：参考滤波、双路径之差和固定频宽传播的相邻球增量界。Adjacent-ball differences for the reference, the difference of two paths and fixed-width propagation.
+| Test | Formal consequence / 形式化结论 |
+|---|---|
+| [One-sided invariance](Lean/FlagProbe.lean#L25-L32) · [limit](Lean/FlagProbe.lean#L61) | The low-block probe vanishes but the physical expectation has linear coefficient −1. / 单侧不变性不能替代双向对易。 |
+| [First-order gauge](Lean/FirstGauge.lean#L30-L37) · [phase rotation](Lean/TriadObstruction.lean#L20-L28) · [slope](Lean/TriadObstruction.lean#L70) | A change of gauge preserves the Hamiltonian, the embedding and the compressed partition function but gives a probe error with right slope 1. / 换规可把探针误差提高到一阶。 |
+| [Full compression vs. truncation](Lean/TriadContrast.lean#L25-L42) | An order-four Hamiltonian discrepancy can yield a correlation error tending to 2 at coupling-dependent times. / 四阶哈密顿量误差不保证长时间相关函数一致逼近。 |
+| [Coherent pulse train](Lean/FlagComparison.lean#L36-L47) | For positive pulse counts with $`n\ell\to0`$, the normalized error tends to 4 as $`\ell\downarrow0`$; another sequence reaches unit error. / 二次累积可达到饱和。 |
 
-[结论第 50–83 行](Lean/FromIncrements.lean#L50-L83) 对同一组输入构造两组左逆、约束列与末级旋转，令 $`U=WV`$。第 73–76 行给出实际基态能量及任意向量二次型下界；第 77–83 行给出低能子空间包含、本征空间对应、阈值下实值谱函数及闭区间谱投影恒等式。取包含所有格点的列表对应文稿的全保留投影。零耦合另见 [RTwo.zero_coupling](Lean/Unperturbed.lean#L49)，其前提包括共同零态的存在。
+## Manuscript correspondence / 论文对应
 
-The conclusion constructs two left inverses, the constraint column and a final rotation. The same $`U=WV`$ enters the all-vector form comparison and the exact low-window conclusions. The spectral calculus in this signature is real-valued. A list containing all sites gives the retained projection of the manuscript. The zero-coupling case is separate and assumes a common zero state.
+[The index](verification/correspondence.csv) uses equations (1)–(17) and (S1)–(S50) of the **public R2–M08 reading edition**. The [credited letter](paper/preprint.pdf) and [supplement](paper/preprint-supplement.pdf) retain the mathematics and numbering of the [anonymous letter](paper/main.pdf) and [supplement](paper/supplement.pdf). **M33 identifies the Lean project**, not a new edition of those PDFs.
 
-## 3. 证明依赖与尚待形式化的环节 / Dependencies and outstanding steps
+`model` identifies hypotheses. `result` points to a formal conclusion, sometimes through a predicate and an elimination lemma. `component` identifies related steps only. `alternative` marks a different argument, such as mesh filters in place of the continuous Fourier calculation or a divided-difference bound in place of the integral cutoff proof. `example` distinguishes models with explicit Lean links from the ring calculation, which is not formalized here.
 
-[加权输运 / Weighted transport](Lean/HilbertTransport.lean) · [有限球归约 / Ball reduction](Lean/ShellReduction.lean) · [谱投影 / Spectral projections](Lean/WindowProjection.lean)
+正文与附录仍为公开的 R2–M08 阅读版；M33 为形式化工程版本。索引中 `model`、`result`、`component`、`alternative`、`example` 分别标记模型前提、对应结论、组成引理、替代论证和算例。部分推导采用有限网格滤波或差商估计，不逐行复现连续积分论证。周期链的数值与解析检验不计作本版 Lean 证明。索引用于逐项复核，不构成自然语言与形式命题等价的认证。论文与形式化工程的同版独立终审尚未完成。
 
-- **微观实现 / Microscopic realization.** 局域矩阵单位、张量积或分级代数的构造、共同对称性及其体积一致性仍需从原始模型推出。The local input data, graded realization and symmetry conditions are not all derived from the microscopic assumptions.
-- **动力学 / Dynamics.** [有限球分解](Lean/ShellReduction.lean)将给定的相邻球之差组织为局域层；不证明连续时间传播估计或 Gevrey 滤波的定量衰减。The telescoping identities do not establish the quantitative increments.
-- **探测算符 / Detector.** [RTwo.detector_sharp](Lean/DetectorQuotient.lean#L70) 以平方估计和能量失配估计为条件，用正平移后的广义 Rayleigh 商处理严格违例。该实现与手稿中限制在正谱子空间的极值论证不同。The shifted quotient avoids assuming a maximizing vector of the singular unshifted problem.
-- **多时响应 / Multi-time response.** [Reduction.operational](Lean/Words.lean#L172) 给出受假设约束的乘积估计，不提供局域单因子误差、规范选择或全部辅助寄存器物理实现。The physical one-factor hypotheses remain to be established.
-- **热迹 / Thermal comparison.** [Reset](Lean/Reset.lean) 覆盖若干代数及标量不等式，包括插入论证所用的加权指数不等式；不含完整 CAR 表示、信道熵论证和 Gibbs 变分步骤。These lemmas are not the complete partition-function comparison.
+**Review boundary.** Kernel replay checks the formal declarations under their typed hypotheses. A source pointer is not a proof of equivalence to prose. A joint independent review of the complete manuscript and the matching formalization remains outstanding.
 
-## 4. 公式索引说明 / Equation index
+## Evidence / 核验记录
 
-[correspondence.csv](verification/correspondence.csv) 收录正文 (1)–(17) 和补充材料 (S1)–(S50)，位置由 LaTeX 标签与编译页码确定。`hypotheses` 为定义或前提；`conditional` 表示相应结果有带前提的形式化版本；`component` 表示仅有相关引理；`open` 表示本快照没有对应的完整推导；`example` 为解析示例及数值检验。`open` 指形式化尚缺，不是错误裁决。
+- **482 project modules.** [Clean build](verification/build.log) · [kernel replay](verification/replay.log) · [locked revisions](verification/versions.txt) · [Lake manifest](Lean/lake-manifest.json). The build started without project objects, using pinned dependencies. The replay covers the project, not upstream libraries.
+- **2,459 named theorem and lemma declarations.** [Driver](verification/Audit.lean) · [output](verification/signatures.log) · [source locations and axiom sets](verification/declarations.csv). Each printed dependency set is contained in `propext`, `Classical.choice`, `Quot.sound`. These are not counts of independent physical theorems.
+- **Inventory correction.** The previous scan missed [ROne.mem_ball](Lean/BallLayers.lean#L14) and [RTwo.mem_cell](Lean/FiberClusters.lean#L124) because `@[simp]` precedes `theorem` on the same line. Both were already in the replayed modules. The release driver includes both; the 482 project modules are unchanged.
+- **Provenance.** [Snapshot and source digest](verification/snapshot.json) · [archive checksums](SHA256SUMS.txt) · [fresh-build protocol](REPRODUCE.md). The source digest covers `Lean/`, not the separate audit driver.
 
-The mapping links equation labels and PDF pages to relevant declarations. Status values distinguish hypotheses, conditional results, component lemmas, outstanding formalizations and examples. A link is a correspondence for review, not a machine-checked equivalence between natural language and Lean.
+从空项目构建目录复编，依赖按锁定版本预载。内核回放覆盖 482 个项目模块，不含上游库。逐条打印公理依赖时补入原扫描遗漏的两条同一行带属性的引理，索引由 2,457 条修正为 2,459 条。三项标准公理的依赖集合不等同于物理前提清单；声明数不等同于独立物理定理数。

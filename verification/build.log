@@ -1,302 +1,1593 @@
-ℹ [4181/4198] Built Filters (1.3s)
+ℹ [4181/4198] Built Filters (728ms)
 info: Filters.lean:59:0: 'Filters.two_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4182/4288] Built SpectralWindow (1.4s)
+ℹ [4182/4212] Built SpectralWindow (885ms)
 info: SpectralWindow.lean:80:0: 'LowWindow.exact_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4184/4288] Built Transport (1.4s)
+ℹ [4196/4288] Built Transport (911ms)
 info: Transport.lean:86:0: 'Transport.metric_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Transport.lean:87:0: 'Transport.center' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Transport.lean:88:0: 'Transport.step' depends on axioms: [propext]
 info: Transport.lean:89:0: 'Transport.radius_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4224/4288] Built Energy (814ms)
+ℹ [4224/4288] Built Energy (943ms)
 info: Energy.lean:80:0: 'Energy.cost_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Energy.lean:81:0: 'Energy.row_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Energy.lean:82:0: 'Energy.sharp_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4226/4288] Built Limits (757ms)
+ℹ [4226/4288] Built Limits (872ms)
 info: Limits.lean:127:0: 'Scales.common_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Limits.lean:129:0: 'Scales.weighted_series' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Limits.lean:130:0: 'Scales.increments' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Limits.lean:131:0: 'Scales.fixed_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Limits.lean:132:0: 'Scales.right_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4238/4416] Built Words (929ms)
+ℹ [4238/4402] Built Words (1.0s)
 info: Words.lean:189:0: 'Reduction.operational' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Words.lean:190:0: 'Reduction.cutoff_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Words.lean:191:0: 'Reduction.spectral_free' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Words.lean:192:0: 'Reduction.single_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Words.lean:193:0: 'Reduction.delta2_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Words.lean:194:0: 'Reduction.all_words' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4749/5012] Built Reset (665ms)
+ℹ [4812/5084] Built Reset (752ms)
 info: Reset.lean:78:0: 'Reset.copied_eigenvector' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Reset.lean:79:0: 'Reset.combined_boltzmann' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Reset.lean:81:0: 'Reset.parity_sign' depends on axioms: [propext, Quot.sound]
 info: Reset.lean:82:0: 'Reset.extend_isometry' does not depend on any axioms
 info: Reset.lean:83:0: 'Reset.orthogonal_strings' does not depend on any axioms
 info: Reset.lean:84:0: 'Reset.split_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [4924/5156] Built LocalKernel (866ms)
+ℹ [5151/5270] Built LocalKernel (994ms)
 info: LocalKernel.lean:233:0: 'ROne.Packed.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LocalKernel.lean:234:0: 'ROne.Packed.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5064/5156] Built FiberClusters (751ms)
-info: FiberClusters.lean:173:0: 'RTwo.weight_local' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: FiberClusters.lean:174:0: 'RTwo.weight_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5065/5176] Built RootBudget (776ms)
+ℹ [5184/5282] Built RootBudget (936ms)
 info: RootBudget.lean:67:0: 'ROne.sum_price' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RootBudget.lean:68:0: 'ROne.root_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5067/5176] Built Schedule (807ms)
+ℹ [5186/5282] Built FiberClusters (903ms)
+info: FiberClusters.lean:173:0: 'RTwo.weight_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiberClusters.lean:174:0: 'RTwo.weight_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5197/5288] Built Schedule (972ms)
 info: Schedule.lean:97:0: 'ROne.Schedule.exists_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Schedule.lean:98:0: 'ROne.Schedule.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5085/5250] Built Neumann (863ms)
-info: Neumann.lean:153:0: 'ROne.remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: Neumann.lean:154:0: 'ROne.inverse_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5087/5250] Built FiberProjection (752ms)
+ℹ [5202/5412] Built FiberProjection (866ms)
 info: FiberProjection.lean:116:0: 'RTwo.fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FiberProjection.lean:117:0: 'RTwo.idempotent' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FiberProjection.lean:118:0: 'RTwo.full_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5273/5484] Built MovingTail (981ms)
+ℹ [5280/5510] Built Neumann (1.0s)
+info: Neumann.lean:153:0: 'ROne.remainder_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Neumann.lean:154:0: 'ROne.inverse_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5376/5610] Built MovingTail (1.1s)
 info: MovingTail.lean:106:0: 'ROne.Schedule.Valid.next' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MovingTail.lean:107:0: 'ROne.Schedule.all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5601/5757] Built BallLayers (775ms)
+ℹ [5633/6569] Built BallLayers (904ms)
 info: BallLayers.lean:182:0: 'ROne.growth_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BallLayers.lean:183:0: 'ROne.pack_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BallLayers.lean:184:0: 'ROne.Reference.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BallLayers.lean:185:0: 'ROne.Reference.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5603/5757] Built TailSum (662ms)
+ℹ [5635/6569] Built TailSum (757ms)
 info: TailSum.lean:72:0: 'ROne.Schedule.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TailSum.lean:73:0: 'ROne.Schedule.costs' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5605/5757] Built LocalColumns (748ms)
+ℹ [5637/6569] Built LocalColumns (892ms)
 info: LocalColumns.lean:162:0: 'ROne.Col.tails' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LocalColumns.lean:163:0: 'ROne.Col.of_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LocalColumns.lean:164:0: 'ROne.Packed.act' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LocalColumns.lean:165:0: 'ROne.InverseData.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5607/5757] Built CommonRotation (747ms)
+ℹ [5639/6569] Built CommonRotation (897ms)
 info: CommonRotation.lean:137:0: 'ROne.Steps.common' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5609/5757] Built Refilter (684ms)
+ℹ [5641/6569] Built Refilter (801ms)
 info: Refilter.lean:76:0: 'ROne.Shells.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Refilter.lean:77:0: 'ROne.BallPropagation.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5611/5757] Built EnergyBasis (822ms)
+ℹ [5643/6569] Built EnergyBasis (951ms)
 info: EnergyBasis.lean:152:0: 'ROne.BasisData.zero_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: EnergyBasis.lean:153:0: 'ROne.SiteFrame.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5613/5757] Built UniformScales (681ms)
+ℹ [5645/6569] Built UniformScales (769ms)
 info: UniformScales.lean:108:0: 'ROne.Uniform.small_price' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: UniformScales.lean:109:0: 'ROne.Uniform.error_column' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5615/5757] Built JointBalls (778ms)
+ℹ [5647/6569] Built JointBalls (868ms)
 info: JointBalls.lean:141:0: 'ROne.Joint.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: JointBalls.lean:142:0: 'ROne.Restricted.reference' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: JointBalls.lean:143:0: 'ROne.Restricted.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5617/5757] Built DoubleFilter (736ms)
+ℹ [5649/6569] Built DoubleFilter (826ms)
 info: DoubleFilter.lean:77:0: 'ROne.double_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: DoubleFilter.lean:78:0: 'ROne.row_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5619/5757] Built WeightedSchur (869ms)
+ℹ [5651/6569] Built WeightedSchur (970ms)
 info: WeightedSchur.lean:105:0: 'ROne.wide_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: WeightedSchur.lean:106:0: 'ROne.scalar_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: WeightedSchur.lean:107:0: 'ROne.InverseData.weighted_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [5621/5757] Built LayerState (654ms)
-ℹ [5623/5757] Built StepRule (747ms)
+✔ [5653/6569] Built LayerState (740ms)
+ℹ [5655/6569] Built StepRule (851ms)
 info: StepRule.lean:93:0: 'ROne.Rule.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5625/5757] Built FiberOperators (707ms)
+ℹ [5657/6569] Built FiberOperators (815ms)
 info: FiberOperators.lean:114:0: 'RTwo.W_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FiberOperators.lean:115:0: 'RTwo.W_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FiberOperators.lean:116:0: 'RTwo.raise_left' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5627/5757] Built WindowChain (768ms)
-info: WindowChain.lean:99:0: 'ROne.Uniform.cutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: WindowChain.lean:100:0: 'ROne.conditional_window' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5629/5757] Built ContactStep (716ms)
+ℹ [5659/6569] Built ContactStep (856ms)
 info: ContactStep.lean:113:0: 'RTwo.first_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ContactStep.lean:114:0: 'RTwo.first_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5631/5757] Built TruncateStep (638ms)
+ℹ [5661/6569] Built WindowChain (897ms)
+info: WindowChain.lean:99:0: 'ROne.Uniform.cutoff_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowChain.lean:100:0: 'ROne.conditional_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5663/6569] Built TruncateStep (769ms)
 info: TruncateStep.lean:108:0: 'RTwo.cutting_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TruncateStep.lean:109:0: 'RTwo.exact_step' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5633/5757] Built RotationCalculus (789ms)
+ℹ [5665/6569] Built RotationCalculus (785ms)
 info: RotationCalculus.lean:93:0: 'RTwo.actual_move' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RotationCalculus.lean:94:0: 'RTwo.second_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5635/5757] Built BlockBounds (650ms)
+ℹ [5667/6569] Built BlockBounds (725ms)
 info: BlockBounds.lean:115:0: 'RTwo.bound_B' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BlockBounds.lean:116:0: 'RTwo.bound_L' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5637/5757] Built LocalFlow (697ms)
+ℹ [5669/6569] Built LocalFlow (768ms)
 info: LocalFlow.lean:95:0: 'RTwo.change_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LocalFlow.lean:96:0: 'RTwo.change_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5639/5757] Built PathDecay (711ms)
+ℹ [5671/6569] Built PathDecay (797ms)
 info: PathDecay.lean:98:0: 'RTwo.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: PathDecay.lean:99:0: 'RTwo.annular_error' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5641/5757] Built BallNet (902ms)
+ℹ [5673/6569] Built BallNet (996ms)
 info: BallNet.lean:122:0: 'RTwo.diag_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BallNet.lean:123:0: 'RTwo.gen_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5643/5757] Built TwoContacts (727ms)
+ℹ [5675/6569] Built TwoContacts (826ms)
 info: TwoContacts.lean:103:0: 'RTwo.double_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TwoContacts.lean:104:0: 'RTwo.updated_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5645/5757] Built TruncatedSource (741ms)
+ℹ [5677/6569] Built TruncatedSource (812ms)
 info: TruncatedSource.lean:141:0: 'RTwo.cut_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TruncatedSource.lean:142:0: 'RTwo.source_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TruncatedSource.lean:143:0: 'RTwo.mixer_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5647/5757] Built AnnularMove (743ms)
+ℹ [5679/6569] Built AnnularMove (803ms)
 info: AnnularMove.lean:124:0: 'RTwo.approx_full' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: AnnularMove.lean:125:0: 'RTwo.approx_step' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5649/5757] Built ScalePrice (846ms)
+ℹ [5681/6569] Built ScalePrice (913ms)
 info: ScalePrice.lean:84:0: 'RTwo.spend_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ScalePrice.lean:85:0: 'RTwo.increments' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5651/5757] Built CommonLayers (675ms)
+ℹ [5683/6569] Built CommonLayers (719ms)
 info: CommonLayers.lean:82:0: 'RTwo.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: CommonLayers.lean:83:0: 'RTwo.far_inlet' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5653/5757] Built TailStep (885ms)
+ℹ [5685/6569] Built TailStep (978ms)
 info: TailStep.lean:116:0: 'RTwo.common_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TailStep.lean:117:0: 'RTwo.common_move' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5655/5757] Built MassColumn (722ms)
+ℹ [5687/6569] Built MassColumn (858ms)
 info: MassColumn.lean:100:0: 'RTwo.weighted_W' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MassColumn.lean:101:0: 'RTwo.weighted_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5657/5757] Built MassSchur (725ms)
+ℹ [5689/6569] Built MassSchur (790ms)
 info: MassSchur.lean:106:0: 'RTwo.weighted_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: MassSchur.lean:107:0: 'RTwo.weighted_B' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5659/5757] Built LiftCost (842ms)
+ℹ [5691/6569] Built LiftCost (940ms)
 info: LiftCost.lean:113:0: 'RTwo.root_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LiftCost.lean:114:0: 'RTwo.lift_square' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5661/5757] Built TransportRule (720ms)
+ℹ [5693/6569] Built TransportRule (787ms)
 info: TransportRule.lean:101:0: 'RTwo.transport_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: TransportRule.lean:102:0: 'RTwo.evaluated_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5663/5757] Built RecordedFlow (755ms)
+ℹ [5695/6569] Built RecordedFlow (870ms)
 info: RecordedFlow.lean:96:0: 'RTwo.recorded_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5665/5757] Built HilbertTransport (1.3s)
+ℹ [5697/6569] Built HilbertTransport (1.2s)
 info: HilbertTransport.lean:85:0: 'RTwo.atVector_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: HilbertTransport.lean:86:0: 'RTwo.probe_all' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: HilbertTransport.lean:87:0: 'RTwo.hilbert_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5667/5757] Built JointResolution (1.0s)
+ℹ [5699/6569] Built JointResolution (1.2s)
 info: JointResolution.lean:104:0: 'RTwo.Resolution.contract' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: JointResolution.lean:105:0: 'RTwo.Resolution.single_site' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5669/5757] Built StopProduct (1.1s)
+ℹ [5701/6569] Built StopProduct (1.3s)
 info: StopProduct.lean:100:0: 'RTwo.chain_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: StopProduct.lean:101:0: 'RTwo.entry_from_column' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5671/5757] Built StopTail (824ms)
+ℹ [5703/6569] Built StopTail (945ms)
 info: StopTail.lean:97:0: 'RTwo.constraint_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: StopTail.lean:98:0: 'RTwo.stop_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5673/5757] Built UniformTransport (1.0s)
+ℹ [5705/6569] Built UniformTransport (1.2s)
 info: UniformTransport.lean:64:0: 'RTwo.physical_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: UniformTransport.lean:65:0: 'RTwo.uniform_S7' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5675/5757] Built FrameBound (947ms)
+ℹ [5707/6569] Built FrameBound (1.1s)
 info: FrameBound.lean:90:0: 'RTwo.gather_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FrameBound.lean:91:0: 'RTwo.gather_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FrameBound.lean:92:0: 'RTwo.root_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5677/5757] Built Rayleigh (947ms)
+ℹ [5709/6569] Built Rayleigh (1.1s)
 info: Rayleigh.lean:99:0: 'RTwo.max_form' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Rayleigh.lean:100:0: 'RTwo.shifted_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5679/5757] Built StopWindow (1.1s)
+ℹ [5711/6569] Built StopWindow (1.3s)
 info: StopWindow.lean:88:0: 'RTwo.stop_error' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: StopWindow.lean:89:0: 'RTwo.stopping' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5681/5757] Built InteractionPath (849ms)
-info: InteractionPath.lean:100:0: 'RTwo.path_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5683/5757] Built DetectorQuotient (972ms)
+ℹ [5713/6569] Built DetectorQuotient (1.2s)
 info: DetectorQuotient.lean:96:0: 'RTwo.detector_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5685/5757] Built FromBallData (1.2s)
+ℹ [5715/6569] Built InteractionPath (1.0s)
+info: InteractionPath.lean:100:0: 'RTwo.path_integrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5717/6569] Built FromBallData (1.5s)
 info: FromBallData.lean:77:0: 'RTwo.transport_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5687/5757] Built SquareCharges (863ms)
+ℹ [5719/6569] Built SquareCharges (987ms)
 info: SquareCharges.lean:89:0: 'RTwo.bi_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: SquareCharges.lean:90:0: 'RTwo.main_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5689/5757] Built UniformPath (1.1s)
+ℹ [5721/6569] Built UniformPath (1.2s)
 info: UniformPath.lean:74:0: 'RTwo.FlowWitness.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: UniformPath.lean:75:0: 'RTwo.uniform_path' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5691/5757] Built DetectorSquare (939ms)
+ℹ [5723/6569] Built DetectorSquare (1.1s)
 info: DetectorSquare.lean:82:0: 'RTwo.rough_square' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: DetectorSquare.lean:83:0: 'RTwo.sharp_square' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5693/5757] Built DetectorBands (876ms)
+ℹ [5725/6569] Built DetectorBands (959ms)
 info: DetectorBands.lean:91:0: 'RTwo.proj_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: DetectorBands.lean:92:0: 'RTwo.down_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: DetectorBands.lean:93:0: 'RTwo.rough_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5695/5757] Built BandOverlap (770ms)
+ℹ [5727/6569] Built BandOverlap (860ms)
 info: BandOverlap.lean:84:0: 'RTwo.band_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5697/5757] Built RoughEnergy (778ms)
+ℹ [5729/6569] Built RoughEnergy (875ms)
 info: RoughEnergy.lean:75:0: 'RTwo.bin_down' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RoughEnergy.lean:76:0: 'RTwo.rough_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5699/5757] Built GradedLocality (751ms)
+ℹ [5731/6569] Built GradedLocality (865ms)
 info: GradedLocality.lean:116:0: 'RTwo.sector_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: GradedLocality.lean:117:0: 'RTwo.signed_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5701/5757] Built ContactSchur (701ms)
+ℹ [5733/6569] Built ContactSchur (784ms)
 info: ContactSchur.lean:79:0: 'RTwo.signed_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ContactSchur.lean:80:0: 'RTwo.changed_schur' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5703/5757] Built LocalDetector (1.0s)
+ℹ [5735/6569] Built LocalDetector (1.1s)
 info: LocalDetector.lean:86:0: 'RTwo.local_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LocalDetector.lean:87:0: 'RTwo.local_detector' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5705/5757] Built CoordinateFilter (1.1s)
+ℹ [5737/6569] Built CoordinateFilter (1.2s)
 info: CoordinateFilter.lean:85:0: 'RTwo.filter_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: CoordinateFilter.lean:86:0: 'RTwo.filter_mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: CoordinateFilter.lean:87:0: 'RTwo.cut_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5707/5757] Built DriveContact (728ms)
+ℹ [5739/6569] Built DriveContact (812ms)
 info: DriveContact.lean:114:0: 'RTwo.drive_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: DriveContact.lean:115:0: 'RTwo.drive_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5709/5757] Built WideDifference (679ms)
+ℹ [5741/6569] Built WideDifference (774ms)
 info: WideDifference.lean:81:0: 'RTwo.wide_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: WideDifference.lean:82:0: 'RTwo.label_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5711/5757] Built BareFrequency (931ms)
+ℹ [5743/6569] Built BareFrequency (1.0s)
 info: BareFrequency.lean:61:0: 'RTwo.error_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BareFrequency.lean:62:0: 'RTwo.site_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: BareFrequency.lean:63:0: 'RTwo.bare_frequency' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5713/5757] Built FilteredSource (836ms)
+ℹ [5745/6569] Built FilteredSource (922ms)
 info: FilteredSource.lean:73:0: 'RTwo.source_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FilteredSource.lean:74:0: 'RTwo.filtered_source' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5715/5757] Built LinearBudget (662ms)
+ℹ [5747/6569] Built LinearBudget (805ms)
 info: LinearBudget.lean:87:0: 'RTwo.small_band' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LinearBudget.lean:88:0: 'RTwo.three_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LinearBudget.lean:89:0: 'RTwo.flow_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5717/5757] Built DetectorFromBalls (1.0s)
+ℹ [5749/6569] Built DetectorFromBalls (1.1s)
 info: DetectorFromBalls.lean:72:0: 'RTwo.detector_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5719/5757] Built RoutedPath (1.1s)
+ℹ [5751/6569] Built RoutedPath (1.2s)
 info: RoutedPath.lean:92:0: 'RTwo.path_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5721/5757] Built PhysicalCompare (686ms)
+ℹ [5753/6569] Built PhysicalCompare (787ms)
 info: PhysicalCompare.lean:58:0: 'RTwo.dress_form' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: PhysicalCompare.lean:59:0: 'RTwo.both_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: PhysicalCompare.lean:60:0: 'RTwo.combine_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5723/5757] Built FullPath (926ms)
+ℹ [5755/6569] Built FullPath (1.0s)
 info: FullPath.lean:84:0: 'RTwo.comparison_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5725/5757] Built OrthoCoordinates (1.1s)
+ℹ [5757/6569] Built OrthoCoordinates (1.1s)
 info: OrthoCoordinates.lean:82:0: 'RTwo.coord_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: OrthoCoordinates.lean:83:0: 'RTwo.coord_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: OrthoCoordinates.lean:84:0: 'RTwo.line_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5727/5757] Built GroundEnergy (1.2s)
+ℹ [5759/6569] Built GroundEnergy (1.3s)
 info: GroundEnergy.lean:89:0: 'RTwo.finite_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: GroundEnergy.lean:90:0: 'RTwo.centered_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: GroundEnergy.lean:91:0: 'RTwo.Ground.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5729/5757] Built WindowProjection (888ms)
+ℹ [5761/6569] Built WindowProjection (1.0s)
 info: WindowProjection.lean:83:0: 'RTwo.outside_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: WindowProjection.lean:84:0: 'RTwo.no_pollution' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: WindowProjection.lean:85:0: 'RTwo.pull_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5731/5757] Built PaddedSpectrum (998ms)
+ℹ [5763/6569] Built PaddedSpectrum (1.2s)
 info: PaddedSpectrum.lean:82:0: 'RTwo.padded_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: PaddedSpectrum.lean:83:0: 'RTwo.window_function' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: PaddedSpectrum.lean:84:0: 'RTwo.compression_function' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5733/5757] Built FiniteFunctional (959ms)
+ℹ [5765/6569] Built FiniteFunctional (1.0s)
 info: FiniteFunctional.lean:82:0: 'RTwo.real_of_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FiniteFunctional.lean:83:0: 'RTwo.calc_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: FiniteFunctional.lean:84:0: 'RTwo.compression_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5735/5757] Built IntrinsicFilter (1.1s)
+ℹ [5767/6569] Built IntrinsicFilter (1.2s)
 info: IntrinsicFilter.lean:83:0: 'RTwo.mode_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: IntrinsicFilter.lean:84:0: 'RTwo.transfer_action' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: IntrinsicFilter.lean:85:0: 'RTwo.transition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: IntrinsicFilter.lean:86:0: 'RTwo.ground_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5737/5757] Built SiteCompression (859ms)
+ℹ [5769/6569] Built SiteCompression (982ms)
 info: SiteCompression.lean:93:0: 'RTwo.retain_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: SiteCompression.lean:94:0: 'RTwo.compression_rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: SiteCompression.lean:95:0: 'RTwo.spectral_return' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5739/5757] Built PhysicalWindow (1.1s)
+ℹ [5771/6569] Built PhysicalWindow (1.2s)
 info: PhysicalWindow.lean:97:0: 'RTwo.physical_from_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5741/5757] Built Unperturbed (839ms)
+ℹ [5773/6569] Built Unperturbed (941ms)
 info: Unperturbed.lean:64:0: 'RTwo.free_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: Unperturbed.lean:65:0: 'RTwo.zero_coupling' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5743/5757] Built InvariantMultiplier (865ms)
+ℹ [5775/6569] Built InvariantMultiplier (947ms)
 info: InvariantMultiplier.lean:79:0: 'RTwo.stable_multiplier' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: InvariantMultiplier.lean:80:0: 'RTwo.invariant_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5745/5757] Built RegionAlgebra (862ms)
+ℹ [5777/6569] Built RegionAlgebra (956ms)
 info: RegionAlgebra.lean:100:0: 'RTwo.preserve_region' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RegionAlgebra.lean:101:0: 'RTwo.local_part' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RegionAlgebra.lean:102:0: 'RTwo.referenceH_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5747/5757] Built RestrictedRows (1.0s)
+ℹ [5779/6569] Built RestrictedRows (1.1s)
 info: RestrictedRows.lean:104:0: 'RTwo.filter_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RestrictedRows.lean:105:0: 'RTwo.build_restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5749/5757] Built ContactColumn (699ms)
+ℹ [5781/6569] Built ContactColumn (794ms)
 info: ContactColumn.lean:93:0: 'RTwo.anchor_size' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ContactColumn.lean:94:0: 'RTwo.contact_column' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5751/5757] Built ShellReduction (918ms)
+ℹ [5783/6569] Built ShellReduction (1.1s)
 info: ShellReduction.lean:106:0: 'RTwo.filter_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ShellReduction.lean:107:0: 'RTwo.ball_propagation' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ShellReduction.lean:108:0: 'RTwo.pair_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5753/5757] Built RowsAtSites (846ms)
+ℹ [5785/6569] Built RowsAtSites (930ms)
 info: RowsAtSites.lean:73:0: 'RTwo.row_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RowsAtSites.lean:74:0: 'RTwo.frame_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: RowsAtSites.lean:75:0: 'RTwo.row_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [5755/5757] Built FromIncrements (1.1s)
+ℹ [5787/6569] Built FromIncrements (1.1s)
 info: FromIncrements.lean:113:0: 'RTwo.from_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (5757 jobs).
+ℹ [5789/6569] Built LocalInverse (997ms)
+info: LocalInverse.lean:84:0: 'RTwo.inverse_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalInverse.lean:85:0: 'RTwo.inverse_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalInverse.lean:86:0: 'RTwo.inverse_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5791/6569] Built RectangularSW (765ms)
+info: RectangularSW.lean:71:0: 'RTwo.sw_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RectangularSW.lean:72:0: 'RTwo.sw_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RectangularSW.lean:73:0: 'RTwo.eraseRect_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RectangularSW.lean:74:0: 'RTwo.sw_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5793/6569] Built SiteSW (1.1s)
+info: SiteSW.lean:85:0: 'RTwo.term_SW' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SiteSW.lean:86:0: 'RTwo.term_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SiteSW.lean:87:0: 'RTwo.term_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5795/6569] Built SWInvariance (1.2s)
+info: SWInvariance.lean:69:0: 'RTwo.commute_functions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SWInvariance.lean:70:0: 'RTwo.stage_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SWInvariance.lean:71:0: 'RTwo.stage_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SWInvariance.lean:72:0: 'RTwo.stage_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5797/6569] Built StagePrices (881ms)
+info: StagePrices.lean:90:0: 'RTwo.from_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StagePrices.lean:91:0: 'RTwo.sw_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StagePrices.lean:92:0: 'RTwo.first_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5799/6569] Built ConjugationSeries (1.0s)
+info: ConjugationSeries.lean:82:0: 'RTwo.ad_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConjugationSeries.lean:83:0: 'RTwo.conjugation_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConjugationSeries.lean:84:0: 'RTwo.derivative_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5801/6569] Built FirstGauge (1.2s)
+info: FirstGauge.lean:51:0: 'RTwo.gauge_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FirstGauge.lean:52:0: 'RTwo.first_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5803/6569] Built FiniteSupports (823ms)
+info: FiniteSupports.lean:96:0: 'RTwo.join_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteSupports.lean:97:0: 'RTwo.join_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteSupports.lean:98:0: 'RTwo.join_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5805/6569] Built ContactPairs (757ms)
+info: ContactPairs.lean:66:0: 'RTwo.touching_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ContactPairs.lean:67:0: 'RTwo.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5807/6569] Built InteractionRate (748ms)
+info: InteractionRate.lean:83:0: 'RTwo.rate_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InteractionRate.lean:84:0: 'RTwo.AtRate.toContact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InteractionRate.lean:85:0: 'RTwo.finite_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5809/6569] Built JoinPrice (750ms)
+info: JoinPrice.lean:63:0: 'RTwo.ungroup_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JoinPrice.lean:64:0: 'RTwo.join_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5811/6569] Built AdChains (801ms)
+info: AdChains.lean:88:0: 'RTwo.chains_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdChains.lean:89:0: 'RTwo.chains_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdChains.lean:90:0: 'RTwo.chains_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AdChains.lean:91:0: 'RTwo.chains_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5813/6569] Built TermLaws (806ms)
+info: TermLaws.lean:109:0: 'RTwo.chains_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TermLaws.lean:110:0: 'RTwo.AtRate.smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5815/6569] Built InteractionSum (773ms)
+info: InteractionSum.lean:86:0: 'RTwo.AtRate.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InteractionSum.lean:87:0: 'RTwo.FieldTerms.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InteractionSum.lean:88:0: 'RTwo.sum_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5817/6569] Built TaylorBounds (790ms)
+info: TaylorBounds.lean:85:0: 'RTwo.term_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TaylorBounds.lean:86:0: 'RTwo.poly_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TaylorBounds.lean:87:0: 'RTwo.tail_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5819/6569] Built LocalExpansion (783ms)
+info: LocalExpansion.lean:74:0: 'RTwo.base_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalExpansion.lean:75:0: 'RTwo.carry_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalExpansion.lean:76:0: 'RTwo.split_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5821/6569] Built RotatedError (780ms)
+info: RotatedError.lean:36:0: 'RTwo.rotated_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5823/6569] Built RegionSW (1.4s)
+info: RegionSW.lean:70:0: 'RTwo.region_calc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegionSW.lean:71:0: 'RTwo.region_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegionSW.lean:72:0: 'RTwo.stage_regions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegionSW.lean:73:0: 'RTwo.disjoint_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5825/6569] Built RegionElimination (1.1s)
+info: RegionElimination.lean:52:0: 'RTwo.stage_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegionElimination.lean:53:0: 'RTwo.stage_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegionElimination.lean:54:0: 'RTwo.eliminate_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5827/6569] Built RotationBudget (872ms)
+info: RotationBudget.lean:83:0: 'RTwo.valid_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RotationBudget.lean:84:0: 'RTwo.next_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RotationBudget.lean:85:0: 'RTwo.next_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RotationBudget.lean:86:0: 'RTwo.rotationRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5829/6569] Built NormalStep (1.1s)
+info: NormalStep.lean:64:0: 'RTwo.normal_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5831/6569] Built FiniteTurns (751ms)
+info: FiniteTurns.lean:73:0: 'RTwo.PaidTurns.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteTurns.lean:74:0: 'RTwo.PaidTurns.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteTurns.lean:75:0: 'RTwo.PaidTurns.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5833/6569] Built NormalIteration (944ms)
+info: NormalIteration.lean:45:0: 'RTwo.normal_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5835/6569] Built BareSplit (789ms)
+info: BareSplit.lean:65:0: 'RTwo.normalRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BareSplit.lean:66:0: 'RTwo.initial_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BareSplit.lean:67:0: 'RTwo.finish_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5837/6569] Built FiniteNormal (1.1s)
+info: FiniteNormal.lean:56:0: 'RTwo.finite_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5839/6569] Built ActiveRegions (975ms)
+info: ActiveRegions.lean:65:0: 'RTwo.active_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ActiveRegions.lean:66:0: 'RTwo.site_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ActiveRegions.lean:67:0: 'RTwo.bare_rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5841/6569] Built ModelComparison (1.2s)
+info: ModelComparison.lean:120:0: 'RTwo.modelRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ModelComparison.lean:121:0: 'RTwo.normal_to_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5843/6569] Built DampedFlow (769ms)
+info: DampedFlow.lean:57:0: 'RTwo.barrier_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DampedFlow.lean:58:0: 'RTwo.damped_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DampedFlow.lean:59:0: 'RTwo.moving_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5845/6569] Built MovingProbe (801ms)
+info: MovingProbe.lean:58:0: 'RTwo.two_path_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MovingProbe.lean:59:0: 'RTwo.moving_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5847/6569] Built ProbeRegions (816ms)
+info: ProbeRegions.lean:85:0: 'RTwo.split_unhit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProbeRegions.lean:86:0: 'RTwo.region_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProbeRegions.lean:87:0: 'RTwo.unhit_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5849/6569] Built ProbeWeights (802ms)
+info: ProbeWeights.lean:87:0: 'RTwo.touch_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProbeWeights.lean:88:0: 'RTwo.feedback_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProbeWeights.lean:89:0: 'RTwo.peaks_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5851/6569] Built ProbeMaxima (847ms)
+info: ProbeMaxima.lean:75:0: 'RTwo.max_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProbeMaxima.lean:76:0: 'RTwo.peak_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProbeMaxima.lean:77:0: 'RTwo.regional_peaks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5853/6569] Built RegionBoundary (823ms)
+info: RegionBoundary.lean:82:0: 'RTwo.boundary_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegionBoundary.lean:83:0: 'RTwo.evolved_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegionBoundary.lean:84:0: 'RTwo.nested_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5855/6569] Built AllTimeLR (781ms)
+info: AllTimeLR.lean:69:0: 'RTwo.all_time_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllTimeLR.lean:70:0: 'RTwo.ball_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5857/6569] Built HamiltonianLR (1.1s)
+info: HamiltonianLR.lean:73:0: 'RTwo.regional_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HamiltonianLR.lean:74:0: 'RTwo.hamiltonian_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5859/6569] Built TwoDuhamel (815ms)
+info: TwoDuhamel.lean:70:0: 'RTwo.segment_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoDuhamel.lean:71:0: 'RTwo.relay_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoDuhamel.lean:72:0: 'RTwo.double_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TwoDuhamel.lean:73:0: 'RTwo.single_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5861/6569] Built ExteriorSupport (750ms)
+info: ExteriorSupport.lean:60:0: 'RTwo.Exterior.evolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExteriorSupport.lean:61:0: 'RTwo.Exterior.inner_relay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExteriorSupport.lean:62:0: 'RTwo.region_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5863/6569] Built AttachmentPrice (785ms)
+info: AttachmentPrice.lean:80:0: 'RTwo.confined_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AttachmentPrice.lean:81:0: 'RTwo.crossed_extent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AttachmentPrice.lean:82:0: 'RTwo.attachment_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5865/6569] Built ShiftedCone (801ms)
+info: ShiftedCone.lean:56:0: 'RTwo.cone_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShiftedCone.lean:57:0: 'RTwo.cone_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShiftedCone.lean:58:0: 'RTwo.cone_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5867/6569] Built SourceChange (738ms)
+info: SourceChange.lean:56:0: 'RTwo.source_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SourceChange.lean:57:0: 'RTwo.source_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SourceChange.lean:58:0: 'RTwo.transfer_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5869/6569] Built CompositeCone (824ms)
+info: CompositeCone.lean:78:0: 'RTwo.relay_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompositeCone.lean:79:0: 'RTwo.double_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompositeCone.lean:80:0: 'RTwo.single_crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompositeCone.lean:81:0: 'RTwo.double_crude' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5871/6569] Built HamiltonianChange (1.2s)
+info: HamiltonianChange.lean:64:0: 'RTwo.pair_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HamiltonianChange.lean:65:0: 'RTwo.pair_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5873/6569] Built TimeLayers (941ms)
+info: TimeLayers.lean:75:0: 'RTwo.paired_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5875/6569] Built OneTimeLayers (1.1s)
+info: OneTimeLayers.lean:65:0: 'RTwo.propagated_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OneTimeLayers.lean:66:0: 'RTwo.reference_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5877/6569] Built ReferenceIdentity (1.1s)
+info: ReferenceIdentity.lean:58:0: 'RTwo.free_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReferenceIdentity.lean:59:0: 'RTwo.free_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReferenceIdentity.lean:60:0: 'RTwo.reference_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5879/6569] Built TimeSpectrum (1.1s)
+info: TimeSpectrum.lean:80:0: 'RTwo.exp_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TimeSpectrum.lean:81:0: 'RTwo.exp_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TimeSpectrum.lean:82:0: 'RTwo.phase_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5881/6569] Built TimeMesh (927ms)
+info: TimeMesh.lean:57:0: 'RTwo.TimeMesh.mesh_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TimeMesh.lean:58:0: 'RTwo.TimeMesh.mesh_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5883/6569] Built ConeLoss (952ms)
+info: ConeLoss.lean:60:0: 'RTwo.cone_to_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConeLoss.lean:61:0: 'RTwo.weighted_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5885/6569] Built MeshLayers (1.0s)
+info: MeshLayers.lean:48:0: 'RTwo.filtered_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MeshLayers.lean:49:0: 'RTwo.filtered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5887/6569] Built MeshEstimate (789ms)
+info: MeshEstimate.lean:52:0: 'RTwo.sample_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MeshEstimate.lean:53:0: 'RTwo.absorb_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5889/6569] Built BandLayers (1.1s)
+info: BandLayers.lean:71:0: 'RTwo.propagated_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BandLayers.lean:72:0: 'RTwo.pair_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BandLayers.lean:73:0: 'RTwo.reference_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5891/6569] Built MeshScales (784ms)
+info: MeshScales.lean:72:0: 'RTwo.meshRate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MeshScales.lean:73:0: 'RTwo.meshVelocity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MeshScales.lean:74:0: 'RTwo.meshScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MeshScales.lean:75:0: 'RTwo.within_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5893/6569] Built ThreeIncrements (1.1s)
+info: ThreeIncrements.lean:77:0: 'RTwo.three_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5895/6569] Built SampledModel (1.3s)
+info: SampledModel.lean:114:0: 'RTwo.modelOutcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SampledModel.lean:115:0: 'RTwo.sampled_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5897/6569] Built CosinePulse (806ms)
+info: CosinePulse.lean:85:0: 'RTwo.width_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CosinePulse.lean:86:0: 'RTwo.pulse_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5899/6569] Built PulseDecay (880ms)
+info: PulseDecay.lean:69:0: 'RTwo.pitch_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PulseDecay.lean:70:0: 'RTwo.pulse_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5901/6569] Built PulseGrid (791ms)
+info: PulseGrid.lean:73:0: 'RTwo.PulseGrid.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PulseGrid.lean:74:0: 'RTwo.PulseGrid.symbol_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PulseGrid.lean:75:0: 'RTwo.PulseGrid.symbol_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5903/6569] Built GridSymbol (732ms)
+info: GridSymbol.lean:52:0: 'RTwo.PulseGrid.symbol_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridSymbol.lean:53:0: 'RTwo.PulseGrid.symbol_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridSymbol.lean:54:0: 'RTwo.PulseGrid.raw_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5905/6569] Built GridCancellation (810ms)
+info: GridCancellation.lean:52:0: 'RTwo.PulseGrid.phase_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridCancellation.lean:53:0: 'RTwo.PulseGrid.fejer_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridCancellation.lean:54:0: 'RTwo.PulseGrid.fejer_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5907/6569] Built GridSupport (813ms)
+info: GridSupport.lean:51:0: 'RTwo.PulseGrid.raw_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridSupport.lean:52:0: 'RTwo.PulseGrid.off_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridSupport.lean:53:0: 'RTwo.PulseGrid.strict_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5909/6569] Built GridSummation (825ms)
+info: GridSummation.lean:74:0: 'RTwo.PulseGrid.radial_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridSummation.lean:75:0: 'RTwo.PulseGrid.envelope_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5911/6569] Built GridMoment (744ms)
+info: GridMoment.lean:48:0: 'RTwo.PulseGrid.raw_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GridMoment.lean:49:0: 'RTwo.PulseGrid.mesh_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5913/6569] Built CompactSymbol (727ms)
+info: CompactSymbol.lean:54:0: 'RTwo.PulseGrid.compact_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactSymbol.lean:55:0: 'RTwo.PulseGrid.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactSymbol.lean:56:0: 'RTwo.PulseGrid.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactSymbol.lean:57:0: 'RTwo.PulseGrid.supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompactSymbol.lean:58:0: 'RTwo.PulseGrid.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5915/6569] Built BallRegions (722ms)
+info: BallRegions.lean:40:0: 'RTwo.regions_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BallRegions.lean:41:0: 'RTwo.regions_exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5917/6569] Built StrictModel (907ms)
+info: StrictModel.lean:62:0: 'RTwo.strictRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StrictModel.lean:63:0: 'RTwo.strict_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5919/6569] Built OrdinaryEnergy (3.8s)
+info: OrdinaryEnergy.lean:78:0: 'RTwo.ordinary_energy_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5921/6569] Built SpinUnit (821ms)
+info: SpinUnit.lean:66:0: 'RTwo.Spin.unit_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinUnit.lean:67:0: 'RTwo.Spin.unit_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinUnit.lean:68:0: 'RTwo.Spin.unit_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5923/6569] Built SpinEntries (747ms)
+info: SpinEntries.lean:83:0: 'RTwo.Spin.LocalM.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinEntries.lean:84:0: 'RTwo.Spin.LocalM.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinEntries.lean:85:0: 'RTwo.Spin.LocalM.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5925/6569] Built SpinAlgebra (918ms)
+info: SpinAlgebra.lean:71:0: 'RTwo.Spin.unit_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinAlgebra.lean:72:0: 'RTwo.Spin.algebra_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinAlgebra.lean:73:0: 'RTwo.Spin.algebra_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5927/6569] Built SpinGeometry (905ms)
+info: SpinGeometry.lean:62:0: 'RTwo.Spin.region_laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinGeometry.lean:63:0: 'RTwo.Spin.metric_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5929/6569] Built SpinLevels (1.0s)
+info: SpinLevels.lean:61:0: 'RTwo.Spin.site_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinLevels.lean:62:0: 'RTwo.Spin.local_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinLevels.lean:63:0: 'RTwo.Spin.bare_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5931/6569] Built SpinRows (1.1s)
+info: SpinRows.lean:84:0: 'RTwo.Spin.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinRows.lean:85:0: 'RTwo.Spin.lower_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinRows.lean:86:0: 'RTwo.Spin.lower_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5933/6569] Built SpinTensor (954ms)
+info: SpinTensor.lean:87:0: 'RTwo.Spin.tensor_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinTensor.lean:88:0: 'RTwo.Spin.recover_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinTensor.lean:89:0: 'RTwo.Spin.tensor_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5935/6569] Built ZeroTurn (972ms)
+info: ZeroTurn.lean:61:0: 'RTwo.flow_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZeroTurn.lean:62:0: 'RTwo.free_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZeroTurn.lean:63:0: 'RTwo.zero_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5937/6569] Built SpinHamiltonian (911ms)
+info: SpinHamiltonian.lean:46:0: 'RTwo.Spin.hamiltonian_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinHamiltonian.lean:47:0: 'RTwo.Spin.kernel_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinHamiltonian.lean:48:0: 'RTwo.Spin.range_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5939/6569] Built SpinEnergy (1.3s)
+info: SpinEnergy.lean:106:0: 'RTwo.Spin.tensor_energy_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5941/6569] Built SiteBounds (1.0s)
+info: SiteBounds.lean:61:0: 'RTwo.projection_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SiteBounds.lean:62:0: 'RTwo.spectral_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SiteBounds.lean:63:0: 'RTwo.site_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5943/6569] Built SiteBasis (1.1s)
+info: SiteBasis.lean:70:0: 'RTwo.site_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SiteBasis.lean:71:0: 'RTwo.site_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SiteBasis.lean:72:0: 'RTwo.site_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5945/6569] Built ProductResolution (784ms)
+info: ProductResolution.lean:106:0: 'RTwo.Product.fold_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProductResolution.lean:107:0: 'RTwo.Product.cell_orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProductResolution.lean:108:0: 'RTwo.Product.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5947/6569] Built SpinPlacement (789ms)
+info: SpinPlacement.lean:63:0: 'RTwo.Spin.place_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinPlacement.lean:64:0: 'RTwo.Spin.place_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinPlacement.lean:65:0: 'RTwo.Spin.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5949/6569] Built SpinEmbedding (967ms)
+info: SpinEmbedding.lean:56:0: 'RTwo.Spin.atSite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinEmbedding.lean:57:0: 'RTwo.Spin.embed_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinEmbedding.lean:58:0: 'RTwo.Spin.rotatedSite_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5951/6569] Built ImageUnits (990ms)
+info: ImageUnits.lean:54:0: 'RTwo.ImageUnits.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageUnits.lean:55:0: 'RTwo.ImageUnits.diag_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageUnits.lean:56:0: 'RTwo.ImageUnits.diag_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5953/6569] Built ImageResolution (1.0s)
+info: ImageResolution.lean:54:0: 'RTwo.ImageUnits.lines_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageResolution.lean:55:0: 'RTwo.ImageUnits.diagonal_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageResolution.lean:56:0: 'RTwo.ImageUnits.line_h' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageResolution.lean:57:0: 'RTwo.ImageUnits.line_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5955/6569] Built ImageRows (1.0s)
+info: ImageRows.lean:47:0: 'RTwo.ImageUnits.lower_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageRows.lean:48:0: 'RTwo.ImageUnits.lower_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageRows.lean:49:0: 'RTwo.ImageUnits.lower_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5957/6569] Built ImageKernel (874ms)
+info: ImageKernel.lean:63:0: 'RTwo.ImageUnits.replace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageKernel.lean:64:0: 'RTwo.ImageUnits.nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5959/6569] Built PhysicalOutput (870ms)
+info: PhysicalOutput.lean:62:0: 'RTwo.physicalSW_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5961/6569] Built ImageEnergy (1.2s)
+info: ImageEnergy.lean:85:0: 'RTwo.ImageUnits.energy_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5963/6569] Built SpinForms (899ms)
+info: SpinForms.lean:47:0: 'RTwo.Spin.spin_from_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5965/6569] Built ConjMass (978ms)
+info: ConjMass.lean:65:0: 'RTwo.Symm.hs_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConjMass.lean:66:0: 'RTwo.Symm.hs_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConjMass.lean:67:0: 'RTwo.Symm.hs_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5967/6569] Built SuperMass (943ms)
+info: SuperMass.lean:59:0: 'RTwo.Symm.mass_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SuperMass.lean:60:0: 'RTwo.Symm.strict_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5969/6569] Built UniversalAverage (1.0s)
+info: UniversalAverage.lean:65:0: 'RTwo.Symm.hull_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniversalAverage.lean:66:0: 'RTwo.Symm.average_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5971/6569] Built AverageLaws (970ms)
+info: AverageLaws.lean:62:0: 'RTwo.Symm.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AverageLaws.lean:63:0: 'RTwo.Symm.keep_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AverageLaws.lean:64:0: 'RTwo.Symm.keep_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AverageLaws.lean:65:0: 'RTwo.Symm.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5973/6569] Built AverageMetric (898ms)
+info: AverageMetric.lean:56:0: 'RTwo.Symm.keep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AverageMetric.lean:57:0: 'RTwo.Symm.form_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5975/6569] Built FixedNet (1.0s)
+info: FixedNet.lean:67:0: 'RTwo.Symm.locked_net' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FixedNet.lean:68:0: 'RTwo.Symm.locked_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FixedNet.lean:69:0: 'RTwo.Symm.locked_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5977/6569] Built FixedLayer (967ms)
+info: FixedLayer.lean:41:0: 'RTwo.Symm.shrink_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FixedLayer.lean:42:0: 'RTwo.Symm.layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5979/6569] Built SourceGuard (805ms)
+info: SourceGuard.lean:30:0: 'RTwo.guard_row_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5981/6569] Built FixedPath (1.0s)
+info: FixedPath.lean:60:0: 'RTwo.Symm.fixed_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5983/6569] Built FixedBalls (1.4s)
+info: FixedBalls.lean:127:0: 'RTwo.fixed_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5985/6569] Built FixedPhysical (1.4s)
+info: FixedPhysical.lean:107:0: 'RTwo.fixed_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5987/6569] Built FixedIncrements (1.1s)
+info: FixedIncrements.lean:115:0: 'RTwo.fixed_increments' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5989/6569] Built FixedOutcome (971ms)
+ℹ [5991/6569] Built FixedModel (1.1s)
+info: FixedModel.lean:69:0: 'RTwo.fixed_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [5993/6569] Built SymmetricOutput (894ms)
+ℹ [5995/6569] Built SymmetricImage (7.4s)
+info: SymmetricImage.lean:87:0: 'RTwo.ImageUnits.symmetric_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5997/6569] Built SymmetricSpin (1.0s)
+info: SymmetricSpin.lean:47:0: 'RTwo.Spin.spin_with_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5999/6569] Built SpinAction (915ms)
+info: SpinAction.lean:56:0: 'RTwo.Spin.single_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinAction.lean:57:0: 'RTwo.Spin.siteProduct_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6001/6569] Built AverageCost (993ms)
+info: AverageCost.lean:31:0: 'RTwo.Symm.keep_right_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6003/6569] Built PowerBill (867ms)
+info: PowerBill.lean:46:0: 'RTwo.Ramp.one_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PowerBill.lean:47:0: 'RTwo.Ramp.two_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PowerBill.lean:48:0: 'RTwo.Ramp.price_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6005/6569] Built SchurMap (1.2s)
+info: SchurMap.lean:71:0: 'RTwo.Ramp.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SchurMap.lean:72:0: 'RTwo.Ramp.Costs.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SchurMap.lean:73:0: 'RTwo.Ramp.Costs.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6007/6569] Built SchurLimit (982ms)
+info: SchurLimit.lean:66:0: 'RTwo.Ramp.Costs.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SchurLimit.lean:67:0: 'RTwo.Ramp.series_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6009/6569] Built RampShape (965ms)
+info: RampShape.lean:88:0: 'RTwo.Ramp.rise_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RampShape.lean:89:0: 'RTwo.Ramp.scalar_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6011/6569] Built RampCross (992ms)
+info: RampCross.lean:94:0: 'RTwo.Ramp.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RampCross.lean:95:0: 'RTwo.Ramp.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6013/6569] Built RampMultiplier (1.2s)
+info: RampMultiplier.lean:67:0: 'RTwo.Ramp.divided_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RampMultiplier.lean:68:0: 'RTwo.Ramp.act_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RampMultiplier.lean:69:0: 'RTwo.Ramp.rise_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6015/6569] Built RampCut (997ms)
+info: RampCut.lean:61:0: 'RTwo.Ramp.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RampCut.lean:62:0: 'RTwo.Ramp.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RampCut.lean:63:0: 'RTwo.Ramp.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6017/6569] Built ExactBins (1.1s)
+info: ExactBins.lean:71:0: 'RTwo.Response.bin_times' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactBins.lean:72:0: 'RTwo.Response.bins_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6019/6569] Built SpectralGate (888ms)
+info: SpectralGate.lean:72:0: 'RTwo.Response.gate_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralGate.lean:73:0: 'RTwo.Response.gate_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6021/6569] Built CornerSwitch (961ms)
+info: CornerSwitch.lean:69:0: 'RTwo.Response.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CornerSwitch.lean:70:0: 'RTwo.Response.spectral_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6023/6569] Built SpectralBridge (927ms)
+info: SpectralBridge.lean:75:0: 'RTwo.Response.spectral_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6025/6569] Built LocalBridge (879ms)
+info: LocalBridge.lean:68:0: 'RTwo.Response.local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6027/6569] Built SandwichReturn (770ms)
+info: SandwichReturn.lean:43:0: 'RTwo.Response.bookends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SandwichReturn.lean:44:0: 'RTwo.Response.low_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6029/6569] Built PairedWords (857ms)
+info: PairedWords.lean:93:0: 'RTwo.Response.paired_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedWords.lean:94:0: 'RTwo.Response.spectral_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6031/6569] Built SpinSeeds (868ms)
+info: SpinSeeds.lean:59:0: 'RTwo.Spin.kernel_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinSeeds.lean:60:0: 'RTwo.Spin.raw_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6033/6569] Built SpinSpectra (1.2s)
+info: SpinSpectra.lean:115:0: 'RTwo.Spin.spin_with_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6035/6569] Built Amplify (1.2s)
+info: Amplify.lean:81:0: 'RTwo.Amp.contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Amplify.lean:82:0: 'RTwo.Amp.exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Amplify.lean:83:0: 'RTwo.Amp.calc_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Amplify.lean:84:0: 'RTwo.Amp.inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6037/6569] Built RegisterTensor (1.1s)
+info: RegisterTensor.lean:70:0: 'RTwo.Amp.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegisterTensor.lean:71:0: 'RTwo.Amp.register_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6039/6569] Built RegisterSpectra (996ms)
+info: RegisterSpectra.lean:61:0: 'RTwo.Amp.joint_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegisterSpectra.lean:62:0: 'RTwo.Amp.joint_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6041/6569] Built RegisterSites (1.0s)
+info: RegisterSites.lean:80:0: 'RTwo.Amp.confined.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegisterSites.lean:81:0: 'RTwo.Amp.local_confined' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6043/6569] Built TouchBill (800ms)
+info: TouchBill.lean:76:0: 'RTwo.Amp.second_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TouchBill.lean:77:0: 'RTwo.Amp.bill_of_interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6045/6569] Built LocalImpact (970ms)
+info: LocalImpact.lean:72:0: 'RTwo.Amp.first_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalImpact.lean:73:0: 'RTwo.Amp.second_touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6047/6569] Built TurnImpact (1.1s)
+info: TurnImpact.lean:59:0: 'RTwo.Amp.projected_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TurnImpact.lean:60:0: 'RTwo.Amp.second_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6049/6569] Built FlowImpact (1.2s)
+info: FlowImpact.lean:69:0: 'RTwo.Amp.impact_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlowImpact.lean:70:0: 'RTwo.Amp.flow_impact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6051/6569] Built GaugeImpact (8.0s)
+info: GaugeImpact.lean:62:0: 'RTwo.Amp.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GaugeImpact.lean:63:0: 'RTwo.Amp.controlled.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6053/6569] Built PaidImpact (1.2s)
+info: PaidImpact.lean:56:0: 'RTwo.Amp.paid_controlled' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PaidImpact.lean:57:0: 'RTwo.Amp.same_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6055/6569] Built ImpactRate (820ms)
+info: ImpactRate.lean:63:0: 'RTwo.Amp.block_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImpactRate.lean:64:0: 'RTwo.Amp.controlled.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6057/6569] Built RegisterDistance (911ms)
+info: RegisterDistance.lean:51:0: 'RTwo.Amp.residual_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegisterDistance.lean:52:0: 'RTwo.Amp.controlled.residuals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6059/6569] Built ResponseBlocks (1.1s)
+info: ResponseBlocks.lean:68:0: 'RTwo.Amp.blocks_of_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResponseBlocks.lean:69:0: 'RTwo.Amp.response_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6061/6569] Built ReducedCharge (980ms)
+info: ReducedCharge.lean:44:0: 'RTwo.Amp.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6063/6569] Built ProbeWord (996ms)
+info: ProbeWord.lean:83:0: 'RTwo.Amp.Pulse.weight_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProbeWord.lean:84:0: 'RTwo.Amp.Pulse.to_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6065/6569] Built ProbeComparison (946ms)
+info: ProbeComparison.lean:56:0: 'RTwo.Amp.compare_pulses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6067/6569] Built AllRegisters (1.1s)
+info: AllRegisters.lean:57:0: 'RTwo.Amp.registers_of_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6069/6569] Built SpinRegisters (1.3s)
+info: SpinRegisters.lean:104:0: 'RTwo.Spin.spin_with_registers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6071/6569] Built ConcretePulses (986ms)
+info: ConcretePulses.lean:46:0: 'RTwo.Amp.local_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConcretePulses.lean:47:0: 'RTwo.Amp.concrete_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ConcretePulses.lean:48:0: 'RTwo.Amp.concrete_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6073/6569] Built Pinning (1.1s)
+info: Pinning.lean:93:0: 'RTwo.Pin.inside_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pinning.lean:94:0: 'RTwo.Pin.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6075/6569] Built CompressedLocal (1.2s)
+info: CompressedLocal.lean:59:0: 'RTwo.Pin.corner_ident' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompressedLocal.lean:60:0: 'RTwo.Pin.pin_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CompressedLocal.lean:61:0: 'RTwo.Pin.pin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6077/6569] Built ReducedContacts (1.1s)
+info: ReducedContacts.lean:66:0: 'RTwo.Pin.charge_commuting' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReducedContacts.lean:67:0: 'RTwo.Pin.compressed_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6079/6569] Built TouchProfile (810ms)
+info: TouchProfile.lean:68:0: 'RTwo.Relay.stage_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TouchProfile.lean:69:0: 'RTwo.Relay.source_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6081/6569] Built RelayProbe (838ms)
+info: RelayProbe.lean:73:0: 'RTwo.Relay.probe_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RelayProbe.lean:74:0: 'RTwo.Relay.stage_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6083/6569] Built ProfileBoundary (810ms)
+info: ProfileBoundary.lean:63:0: 'RTwo.Relay.sum_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProfileBoundary.lean:64:0: 'RTwo.Relay.local_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6085/6569] Built ProfileTravel (867ms)
+info: ProfileTravel.lean:53:0: 'RTwo.Relay.start_travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ProfileTravel.lean:54:0: 'RTwo.Relay.traveling.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6087/6569] Built TravelWeight (832ms)
+info: TravelWeight.lean:87:0: 'RTwo.Relay.contact_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TravelWeight.lean:88:0: 'RTwo.Relay.balls_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6089/6569] Built GroupCharges (785ms)
+info: GroupCharges.lean:40:0: 'RTwo.Relay.bundle_lr' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6091/6569] Built TravelTurns (830ms)
+info: TravelTurns.lean:71:0: 'RTwo.Relay.traveling.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TravelTurns.lean:72:0: 'RTwo.Relay.traveling.ball_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6093/6569] Built TravelLimit (856ms)
+info: TravelLimit.lean:74:0: 'RTwo.Relay.spot_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TravelLimit.lean:75:0: 'RTwo.Relay.traveling.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6095/6569] Built LocalDrift (877ms)
+info: LocalDrift.lean:85:0: 'RTwo.Relay.spot.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalDrift.lean:86:0: 'RTwo.Relay.drift_spot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6097/6569] Built StretchBudget (872ms)
+info: StretchBudget.lean:30:61: Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+info: StretchBudget.lean:64:0: 'RTwo.Relay.summation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StretchBudget.lean:65:0: 'RTwo.Relay.quarter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6099/6569] Built ShellCost (828ms)
+info: ShellCost.lean:57:0: 'RTwo.Relay.shell_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6101/6569] Built ShellTelescope (796ms)
+info: ShellTelescope.lean:78:0: 'RTwo.Relay.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ShellTelescope.lean:79:0: 'RTwo.Relay.lift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6103/6569] Built AnchoredTerms (773ms)
+info: AnchoredTerms.lean:57:0: 'RTwo.Relay.anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6105/6569] Built HermitianLift (798ms)
+info: HermitianLift.lean:57:0: 'RTwo.Relay.herm_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6107/6569] Built PairedDrift (786ms)
+info: PairedDrift.lean:54:0: 'RTwo.Relay.paired_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PairedDrift.lean:55:0: 'RTwo.Relay.sum_paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6109/6569] Built InteractionDrift (873ms)
+info: InteractionDrift.lean:77:0: 'RTwo.Relay.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InteractionDrift.lean:78:0: 'RTwo.Relay.expand_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6111/6569] Built KernelExpansion (1.0s)
+info: KernelExpansion.lean:64:0: 'RTwo.Relay.annihilate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KernelExpansion.lean:65:0: 'RTwo.Relay.path_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6113/6569] Built EffectiveCharges (1.2s)
+info: EffectiveCharges.lean:51:0: 'RTwo.Relay.effective_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6115/6569] Built MixedExperiments (1.1s)
+info: MixedExperiments.lean:62:0: 'RTwo.Relay.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MixedExperiments.lean:63:0: 'RTwo.Relay.concrete_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6117/6569] Built SpinCharges (816ms)
+info: SpinCharges.lean:56:0: 'RTwo.Spin.experimentRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinCharges.lean:57:0: 'RTwo.Spin.experimentRadius_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinCharges.lean:58:0: 'RTwo.Spin.one_site_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6119/6569] Built SpinExperiments (1.4s)
+info: SpinExperiments.lean:129:0: 'RTwo.Spin.spin_experiments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6121/6569] Built UniformWords (945ms)
+info: UniformWords.lean:63:0: 'RTwo.Relay.rate_dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: UniformWords.lean:64:0: 'RTwo.Relay.word_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6123/6569] Built LineMass (828ms)
+info: LineMass.lean:61:0: 'RTwo.Lines.test_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LineMass.lean:62:0: 'RTwo.Lines.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LineMass.lean:63:0: 'RTwo.Lines.variation_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6125/6569] Built ScalarRead (1.1s)
+info: ScalarRead.lean:55:0: 'RTwo.Lines.silent_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ScalarRead.lean:56:0: 'RTwo.Lines.scalar_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6127/6569] Built TwoProbes (1.1s)
+info: TwoProbes.lean:68:0: 'RTwo.Lines.two_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6129/6569] Built LineVariation (1.1s)
+info: LineVariation.lean:71:0: 'RTwo.Lines.calc_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LineVariation.lean:72:0: 'RTwo.Lines.low_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LineVariation.lean:73:0: 'RTwo.Lines.ground_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6131/6569] Built ExactLines (891ms)
+info: ExactLines.lean:72:0: 'RTwo.Lines.ground_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactLines.lean:73:0: 'RTwo.Lines.actual_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactLines.lean:74:0: 'RTwo.Lines.filtered_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExactLines.lean:75:0: 'RTwo.Lines.exact_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6133/6569] Built StoppedZero (767ms)
+info: StoppedZero.lean:42:0: 'RTwo.half_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StoppedZero.lean:43:0: 'RTwo.Stops.right_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: StoppedZero.lean:44:0: 'RTwo.Stops.after_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6135/6569] Built SpareWindow (836ms)
+info: SpareWindow.lean:58:0: 'RTwo.spare_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpareWindow.lean:59:0: 'RTwo.spare_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6137/6569] Built ReservedPath (855ms)
+ℹ [6139/6569] Built ReservedImage (6.8s)
+info: ReservedImage.lean:89:0: 'RTwo.ImageUnits.reserved_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6141/6569] Built ReservedSpin (960ms)
+info: ReservedSpin.lean:47:0: 'RTwo.Spin.reserved_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6143/6569] Built MarginRates (1.0s)
+info: MarginRates.lean:66:0: 'RTwo.Relay.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MarginRates.lean:67:0: 'RTwo.Relay.shrinking_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MarginRates.lean:68:0: 'RTwo.Relay.ground_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6145/6569] Built FillChoice (1.1s)
+info: FillChoice.lean:55:0: 'RTwo.Response.gate_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FillChoice.lean:56:0: 'RTwo.Response.fill_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FillChoice.lean:57:0: 'RTwo.Response.cut_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6147/6569] Built FillPulses (929ms)
+info: FillPulses.lean:45:0: 'RTwo.Amp.same_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FillPulses.lean:46:0: 'RTwo.Amp.comparison.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FillPulses.lean:47:0: 'RTwo.Amp.comparison.refill' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6149/6569] Built WindowUses (922ms)
+info: WindowUses.lean:69:0: 'RTwo.Relay.endpoint_of_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowUses.lean:70:0: 'RTwo.Relay.test_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: WindowUses.lean:71:0: 'RTwo.Relay.test_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6151/6569] Built FullWindows (1.1s)
+info: FullWindows.lean:86:0: 'RTwo.Relay.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FullWindows.lean:87:0: 'RTwo.Relay.responses_of_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6153/6569] Built SpinEndpoints (1.3s)
+info: SpinEndpoints.lean:130:0: 'RTwo.Spin.spin_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6155/6569] Built FreeBoundary (1.0s)
+info: FreeBoundary.lean:32:0: 'RTwo.Relay.one_site_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6157/6569] Built FiniteTrace (1.0s)
+info: FiniteTrace.lean:66:0: 'RTwo.Stats.tr_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteTrace.lean:67:0: 'RTwo.Stats.trace_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FiniteTrace.lean:68:0: 'RTwo.Stats.pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6159/6569] Built TraceStates (938ms)
+info: TraceStates.lean:72:0: 'RTwo.Stats.positive.effect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TraceStates.lean:73:0: 'RTwo.Stats.from_effects' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TraceStates.lean:74:0: 'RTwo.Stats.density.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TraceStates.lean:75:0: 'RTwo.Stats.density.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6161/6569] Built DualTraceNorm (1.1s)
+info: DualTraceNorm.lean:76:0: 'RTwo.Stats.testing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DualTraceNorm.lean:77:0: 'RTwo.Stats.norm_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DualTraceNorm.lean:78:0: 'RTwo.Stats.density.support_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6163/6569] Built ActualMarginal (964ms)
+info: ActualMarginal.lean:51:0: 'RTwo.Stats.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ActualMarginal.lean:52:0: 'RTwo.Stats.read_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ActualMarginal.lean:53:0: 'RTwo.Stats.read_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6165/6569] Built RecordGates (918ms)
+info: RecordGates.lean:42:0: 'RTwo.Amp.joint_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RecordGates.lean:43:0: 'RTwo.Amp.joint_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RecordGates.lean:44:0: 'RTwo.Amp.joint_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6167/6569] Built EchoWords (1.0s)
+info: EchoWords.lean:81:0: 'RTwo.Amp.Pulse.valid_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EchoWords.lean:82:0: 'RTwo.Amp.Pulse.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EchoWords.lean:83:0: 'RTwo.Amp.Pulse.physical_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: EchoWords.lean:84:0: 'RTwo.Amp.Pulse.effective_echo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6169/6569] Built RegisterTests (1.1s)
+info: RegisterTests.lean:76:0: 'RTwo.Records.echo_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RegisterTests.lean:77:0: 'RTwo.Records.record_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6171/6569] Built RecordStates (970ms)
+info: RecordStates.lean:92:0: 'RTwo.Records.transport_isometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RecordStates.lean:93:0: 'RTwo.Records.unpin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RecordStates.lean:94:0: 'RTwo.Records.recorded_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6173/6569] Built PVMVariation (936ms)
+info: PVMVariation.lean:37:0: 'RTwo.Stats.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PVMVariation.lean:38:0: 'RTwo.Stats.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6175/6569] Built MemoryPermutation (889ms)
+info: MemoryPermutation.lean:60:0: 'RTwo.Memory.push_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MemoryPermutation.lean:61:0: 'RTwo.Memory.cell_push' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6177/6569] Built FreshSlots (920ms)
+info: FreshSlots.lean:48:0: 'RTwo.Memory.prev_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FreshSlots.lean:49:0: 'RTwo.Memory.prev_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FreshSlots.lean:50:0: 'RTwo.Memory.sharp_bins' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6179/6569] Built HistoryScript (1.0s)
+info: HistoryScript.lean:90:0: 'RTwo.Memory.unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HistoryScript.lean:91:0: 'RTwo.Memory.encoded_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HistoryScript.lean:92:0: 'RTwo.Memory.encoded_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6181/6569] Built HistoryTransfer (1.3s)
+info: HistoryTransfer.lean:75:0: 'RTwo.Memory.write_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HistoryTransfer.lean:76:0: 'RTwo.Memory.capture_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HistoryTransfer.lean:77:0: 'RTwo.Memory.captures' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6183/6569] Built BornRead (1.3s)
+info: BornRead.lean:57:0: 'RTwo.Memory.cutting' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornRead.lean:58:0: 'RTwo.Memory.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BornRead.lean:59:0: 'RTwo.Memory.outcome' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6185/6569] Built BlankRegister (1.0s)
+info: BlankRegister.lean:53:0: 'RTwo.Memory.prepare_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BlankRegister.lean:54:0: 'RTwo.Memory.tensor_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BlankRegister.lean:55:0: 'RTwo.Memory.blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6187/6569] Built CoherentRecords (949ms)
+info: CoherentRecords.lean:54:0: 'RTwo.Records.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CoherentRecords.lean:55:0: 'RTwo.Records.at_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6189/6569] Built MeasurementLaw (1.0s)
+info: MeasurementLaw.lean:68:0: 'RTwo.Memory.history_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: MeasurementLaw.lean:69:0: 'RTwo.Memory.joint_probabilities' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6191/6569] Built CornerHistory (855ms)
+info: CornerHistory.lean:58:0: 'RTwo.Memory.corner_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CornerHistory.lean:59:0: 'RTwo.Memory.corner_probability' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6193/6569] Built AllRecords (859ms)
+info: AllRecords.lean:48:0: 'RTwo.Records.reads_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllRecords.lean:49:0: 'RTwo.Records.records_of_responses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6195/6569] Built SpinRecords (1.6s)
+info: SpinRecords.lean:96:0: 'RTwo.Spin.spin_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6197/6569] Built DriveSteps (877ms)
+info: DriveSteps.lean:77:0: 'RTwo.Drive.residual_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveSteps.lean:78:0: 'RTwo.Drive.exp_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveSteps.lean:79:0: 'RTwo.Drive.split_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6199/6569] Built DriveTiles (799ms)
+info: DriveTiles.lean:66:0: 'RTwo.Drive.Tiles.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveTiles.lean:67:0: 'RTwo.Drive.Tiles.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6201/6569] Built DriveStability (842ms)
+info: DriveStability.lean:61:0: 'RTwo.Drive.Tiles.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6203/6569] Built DriveIntegral (802ms)
+info: DriveIntegral.lean:81:0: 'RTwo.Drive.converge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveIntegral.lean:82:0: 'RTwo.Drive.Integral.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveIntegral.lean:83:0: 'RTwo.Drive.Integral.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveIntegral.lean:84:0: 'RTwo.Drive.Integral.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6205/6569] Built DriveGates (1.4s)
+info: DriveGates.lean:71:0: 'RTwo.Drive.control_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveGates.lean:72:0: 'RTwo.Drive.weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveGates.lean:73:0: 'RTwo.Drive.wait_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6207/6569] Built DriveMatch (1.3s)
+info: DriveMatch.lean:68:0: 'RTwo.Drive.Match.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveMatch.lean:69:0: 'RTwo.Drive.Match.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveMatch.lean:70:0: 'RTwo.Drive.Coupled.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6209/6569] Built DriveSubdivision (785ms)
+info: DriveSubdivision.lean:54:0: 'RTwo.Drive.subdivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveSubdivision.lean:55:0: 'RTwo.Drive.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6211/6569] Built DriveApprox (1.0s)
+info: DriveApprox.lean:67:0: 'RTwo.Drive.continuous_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveApprox.lean:68:0: 'RTwo.Drive.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6213/6569] Built DriveLimit (968ms)
+info: DriveLimit.lean:45:0: 'RTwo.Drive.Match.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveLimit.lean:46:0: 'RTwo.Drive.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6215/6569] Built DriveCorners (806ms)
+info: DriveCorners.lean:71:0: 'RTwo.Drive.corner_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveCorners.lean:72:0: 'RTwo.Drive.pad_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveCorners.lean:73:0: 'RTwo.Drive.Tiles.retag' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6217/6569] Built DriveRestriction (1.1s)
+info: DriveRestriction.lean:65:0: 'RTwo.Drive.Integral.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveRestriction.lean:66:0: 'RTwo.Drive.physical_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveRestriction.lean:67:0: 'RTwo.Drive.right_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveRestriction.lean:68:0: 'RTwo.Drive.restrict_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6219/6569] Built DriveRate (968ms)
+info: DriveRate.lean:61:0: 'RTwo.Drive.pass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveRate.lean:62:0: 'RTwo.Drive.priced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveRate.lean:63:0: 'RTwo.Drive.comparison_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6221/6569] Built DrivePath (852ms)
+info: DrivePath.lean:78:0: 'RTwo.Drive.Tiles.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DrivePath.lean:79:0: 'RTwo.Drive.Integral.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DrivePath.lean:80:0: 'RTwo.Drive.Track.local_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6223/6569] Built DriveDerivative (840ms)
+info: DriveDerivative.lean:72:0: 'RTwo.Drive.Track.continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveDerivative.lean:73:0: 'RTwo.Drive.Track.differential' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6225/6569] Built DriveUniqueness (819ms)
+info: DriveUniqueness.lean:75:0: 'RTwo.Drive.Pieces.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveUniqueness.lean:76:0: 'RTwo.Drive.star_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveUniqueness.lean:77:0: 'RTwo.Drive.Evolution.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6227/6569] Built DriveEquations (1.0s)
+info: DriveEquations.lean:60:0: 'RTwo.Drive.Integral.resolve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveEquations.lean:61:0: 'RTwo.Drive.Resolved.at_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DriveEquations.lean:62:0: 'RTwo.Drive.resolve_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6229/6569] Built AllDrives (875ms)
+info: AllDrives.lean:62:0: 'RTwo.Drive.from_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllDrives.lean:63:0: 'RTwo.Drive.inside_of_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AllDrives.lean:64:0: 'RTwo.Drive.drives_of_responses' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6231/6569] Built SpinDrives (1.7s)
+info: SpinDrives.lean:96:0: 'RTwo.Spin.spin_drives' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6233/6569] Built TraceIdeal (1.2s)
+info: TraceIdeal.lean:94:0: 'RTwo.Stats.norm_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TraceIdeal.lean:95:0: 'RTwo.Stats.norm_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TraceIdeal.lean:96:0: 'RTwo.Stats.norm_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TraceIdeal.lean:97:0: 'RTwo.Stats.norm_unitaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6235/6569] Built GibbsMatrices (1.5s)
+info: GibbsMatrices.lean:85:0: 'RTwo.Thermal.heat_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GibbsMatrices.lean:86:0: 'RTwo.Thermal.gibbs_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: GibbsMatrices.lean:87:0: 'RTwo.Thermal.gibbs_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6237/6569] Built HeatRows (1.1s)
+info: HeatRows.lean:75:0: 'RTwo.Thermal.row_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatRows.lean:76:0: 'RTwo.Thermal.trace_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatRows.lean:77:0: 'RTwo.Thermal.activated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6239/6569] Built HeatFilter (1.2s)
+info: HeatFilter.lean:61:0: 'RTwo.Thermal.time_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatFilter.lean:62:0: 'RTwo.Thermal.filter_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatFilter.lean:63:0: 'RTwo.Thermal.filter_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6241/6569] Built HeatActivation (1.2s)
+info: HeatActivation.lean:56:0: 'RTwo.Thermal.filter_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatActivation.lean:57:0: 'RTwo.Thermal.filter_activated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatActivation.lean:58:0: 'RTwo.Thermal.narrow_activated' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6243/6569] Built HeatColumns (887ms)
+info: HeatColumns.lean:70:0: 'RTwo.Thermal.matrix_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatColumns.lean:71:0: 'RTwo.Thermal.bill_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatColumns.lean:72:0: 'RTwo.Thermal.bill_gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatColumns.lean:73:0: 'RTwo.Thermal.bill_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatColumns.lean:74:0: 'RTwo.Thermal.bill_narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6245/6569] Built HeatChain (821ms)
+info: HeatChain.lean:49:0: 'RTwo.Thermal.two_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatChain.lean:50:0: 'RTwo.Thermal.averaged_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6247/6569] Built HeatDegree (817ms)
+info: HeatDegree.lean:60:0: 'RTwo.Thermal.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatDegree.lean:61:0: 'RTwo.Thermal.stopping_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatDegree.lean:62:0: 'RTwo.Thermal.radius_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6249/6569] Built HeatStop (877ms)
+info: HeatStop.lean:72:0: 'RTwo.Thermal.stop_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatStop.lean:73:0: 'RTwo.Thermal.paid_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatStop.lean:74:0: 'RTwo.Thermal.stopped_bill' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6251/6569] Built HeatTransport (873ms)
+info: HeatTransport.lean:73:0: 'RTwo.Thermal.fiber_payment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatTransport.lean:74:0: 'RTwo.Thermal.enlarge_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatTransport.lean:75:0: 'RTwo.Thermal.transported' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6253/6569] Built HeatActivity (883ms)
+info: HeatActivity.lean:64:0: 'RTwo.Thermal.count_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatActivity.lean:65:0: 'RTwo.Thermal.good_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatActivity.lean:66:0: 'RTwo.Thermal.activity_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6255/6569] Built HeatForms (927ms)
+info: HeatForms.lean:72:0: 'RTwo.Thermal.expect_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatForms.lean:73:0: 'RTwo.Thermal.count_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatForms.lean:74:0: 'RTwo.Thermal.metric_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatForms.lean:75:0: 'RTwo.Thermal.bill_of_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6257/6569] Built HeatCharge (941ms)
+info: HeatCharge.lean:53:0: 'RTwo.Thermal.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6259/6569] Built HeatEstimates (913ms)
+info: HeatEstimates.lean:65:0: 'RTwo.Thermal.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6261/6569] Built HeatNormal (914ms)
+info: HeatNormal.lean:60:0: 'RTwo.Thermal.corner_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HeatNormal.lean:61:0: 'RTwo.Thermal.keep_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [6263/6569] Built HeatPaths (942ms)
+ℹ [6265/6569] Built HeatImage (6.8s)
+info: HeatImage.lean:100:0: 'RTwo.ImageUnits.heated_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6267/6569] Built HeatSpin (1.1s)
+info: HeatSpin.lean:59:0: 'RTwo.Spin.heated_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6269/6569] Built ThermalDrives (1.7s)
+info: ThermalDrives.lean:90:0: 'RTwo.Spin.spin_thermal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6271/6569] Built ResetWeights (769ms)
+info: ResetWeights.lean:69:0: 'RTwo.Mixing.mean_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetWeights.lean:70:0: 'RTwo.Mixing.mean_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetWeights.lean:71:0: 'RTwo.Mixing.event_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6273/6569] Built ResetLogs (779ms)
+info: ResetLogs.lean:61:0: 'RTwo.Mixing.tangent_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetLogs.lean:62:0: 'RTwo.Mixing.cross_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetLogs.lean:63:0: 'RTwo.Mixing.entropy_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6275/6569] Built ResetMaps (1.1s)
+info: ResetMaps.lean:69:0: 'RTwo.Mixing.branch_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetMaps.lean:70:0: 'RTwo.Mixing.sum_tr' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetMaps.lean:71:0: 'RTwo.Mixing.reset_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6277/6569] Built ResetAtoms (1.1s)
+info: ResetAtoms.lean:66:0: 'RTwo.Mixing.atom_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetAtoms.lean:67:0: 'RTwo.Mixing.atom_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetAtoms.lean:68:0: 'RTwo.Mixing.table_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6279/6569] Built ResetEntropy (926ms)
+info: ResetEntropy.lean:59:0: 'RTwo.Mixing.entropy_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetEntropy.lean:60:0: 'RTwo.Mixing.table_events' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetEntropy.lean:61:0: 'RTwo.Mixing.table_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetEntropy.lean:62:0: 'RTwo.Mixing.reset_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6281/6569] Built ResetPrices (818ms)
+info: ResetPrices.lean:70:0: 'RTwo.Mixing.log_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetPrices.lean:71:0: 'RTwo.Mixing.log_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6283/6569] Built ResetUpper (855ms)
+info: ResetUpper.lean:67:0: 'RTwo.Mixing.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetUpper.lean:68:0: 'RTwo.Mixing.corner_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetUpper.lean:69:0: 'RTwo.Mixing.reset_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6285/6569] Built ResetJensen (789ms)
+info: ResetJensen.lean:51:0: 'RTwo.Mixing.jensen_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetJensen.lean:52:0: 'RTwo.Mixing.inserted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6287/6569] Built ResetSupport (868ms)
+info: ResetSupport.lean:56:0: 'RTwo.Mixing.kraus_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetSupport.lean:57:0: 'RTwo.Mixing.reset_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetSupport.lean:58:0: 'RTwo.Mixing.atom_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6289/6569] Built ResetLower (942ms)
+info: ResetLower.lean:64:0: 'RTwo.Mixing.corner_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetLower.lean:65:0: 'RTwo.Mixing.reset_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetLower.lean:66:0: 'RTwo.Mixing.reset_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6291/6569] Built ResetStrings (801ms)
+info: ResetStrings.lean:60:0: 'RTwo.Mixing.reaverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetStrings.lean:61:0: 'RTwo.Mixing.partial_strings' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetStrings.lean:62:0: 'RTwo.Mixing.ordered_strings' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6293/6569] Built ResetSquare (764ms)
+info: ResetSquare.lean:43:0: 'RTwo.Mixing.square_initial' depends on axioms: [propext, Quot.sound]
+info: ResetSquare.lean:44:0: 'RTwo.Mixing.square_final' depends on axioms: [propext, Quot.sound]
+ℹ [6295/6569] Built ResetLabels (735ms)
+info: ResetLabels.lean:52:0: 'RTwo.SiteReset.count_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetLabels.lean:53:0: 'RTwo.SiteReset.count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6297/6569] Built ResetSite (984ms)
+info: ResetSite.lean:65:0: 'RTwo.SiteReset.sector_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetSite.lean:66:0: 'RTwo.SiteReset.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetSite.lean:67:0: 'RTwo.SiteReset.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6299/6569] Built ResetOutside (884ms)
+info: ResetOutside.lean:72:0: 'RTwo.SiteReset.sector_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetOutside.lean:73:0: 'RTwo.SiteReset.string_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetOutside.lean:74:0: 'RTwo.SiteReset.string_finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6301/6569] Built ResetEvents (944ms)
+info: ResetEvents.lean:69:0: 'RTwo.SiteReset.event_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetEvents.lean:70:0: 'RTwo.SiteReset.kernel_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetEvents.lean:71:0: 'RTwo.SiteReset.reset_kraus' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6303/6569] Built ResetMarginal (1.1s)
+info: ResetMarginal.lean:77:0: 'RTwo.SiteReset.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetMarginal.lean:78:0: 'RTwo.SiteReset.log_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetMarginal.lean:79:0: 'RTwo.SiteReset.entropy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6305/6569] Built ResetTariff (875ms)
+info: ResetTariff.lean:59:0: 'RTwo.SiteReset.product_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetTariff.lean:60:0: 'RTwo.SiteReset.amount_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6307/6569] Built ResetBare (1.1s)
+info: ResetBare.lean:65:0: 'RTwo.SiteReset.bare_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetBare.lean:66:0: 'RTwo.SiteReset.bare_insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetBare.lean:67:0: 'RTwo.SiteReset.bare_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6309/6569] Built ResetRatio (1.1s)
+info: ResetRatio.lean:84:0: 'RTwo.SiteReset.mean_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetRatio.lean:85:0: 'RTwo.SiteReset.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ResetRatio.lean:86:0: 'RTwo.SiteReset.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6311/6569] Built ResetFree (901ms)
+info: ResetFree.lean:41:0: 'RTwo.SiteReset.free_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6313/6569] Built SpinReset (1.0s)
+info: SpinReset.lean:59:0: 'RTwo.Spin.reset_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinReset.lean:60:0: 'RTwo.Spin.spin_free_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6315/6569] Built LocalVacuum (906ms)
+info: LocalVacuum.lean:79:0: 'RTwo.SiteReset.vacuum_proj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalVacuum.lean:80:0: 'RTwo.SiteReset.branch_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalVacuum.lean:81:0: 'RTwo.SiteReset.branch_touched' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6317/6569] Built LocalIntertwine (841ms)
+info: LocalIntertwine.lean:72:0: 'RTwo.SiteReset.outside_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalIntertwine.lean:73:0: 'RTwo.SiteReset.local_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalIntertwine.lean:74:0: 'RTwo.SiteReset.intertwine_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6319/6569] Built LocalBranch (935ms)
+info: LocalBranch.lean:68:0: 'RTwo.SiteReset.pull_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalBranch.lean:69:0: 'RTwo.SiteReset.insert_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalBranch.lean:70:0: 'RTwo.SiteReset.branch_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6321/6569] Built LocalPull (1.0s)
+info: LocalPull.lean:60:0: 'RTwo.SiteReset.pull_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalPull.lean:61:0: 'RTwo.SiteReset.pull_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalPull.lean:62:0: 'RTwo.SiteReset.change_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6323/6569] Built LocalLoss (919ms)
+info: LocalLoss.lean:63:0: 'RTwo.Mixing.corner_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalLoss.lean:64:0: 'RTwo.Mixing.cross_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalLoss.lean:65:0: 'RTwo.Mixing.cross_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6325/6569] Built LocalUnion (998ms)
+info: LocalUnion.lean:71:0: 'RTwo.SiteReset.local_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalUnion.lean:72:0: 'RTwo.SiteReset.trace_le_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6327/6569] Built LocalTerms (846ms)
+info: LocalTerms.lean:39:0: 'RTwo.SiteReset.block_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalTerms.lean:40:0: 'RTwo.SiteReset.strong_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6329/6569] Built LocalInsert (901ms)
+info: LocalInsert.lean:71:0: 'RTwo.SiteReset.insert_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalInsert.lean:72:0: 'RTwo.SiteReset.insert_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6331/6569] Built LocalTotals (934ms)
+info: LocalTotals.lean:75:0: 'RTwo.SiteReset.total_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalTotals.lean:76:0: 'RTwo.SiteReset.total_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalTotals.lean:77:0: 'RTwo.SiteReset.total_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6333/6569] Built LocalRatio (993ms)
+info: LocalRatio.lean:61:0: 'RTwo.SiteReset.insert_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LocalRatio.lean:62:0: 'RTwo.SiteReset.local_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6335/6569] Built LastSpot (805ms)
+info: LastSpot.lean:69:0: 'RTwo.Relay.cruise_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastSpot.lean:70:0: 'RTwo.Relay.spot.zero_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastSpot.lean:71:0: 'RTwo.Relay.last_spot' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6337/6569] Built LastAnchor (885ms)
+info: LastAnchor.lean:49:0: 'RTwo.Relay.last_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastAnchor.lean:50:0: 'RTwo.Relay.last_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6339/6569] Built LastDrift (813ms)
+info: LastDrift.lean:59:0: 'RTwo.Relay.last_drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastDrift.lean:60:0: 'RTwo.Relay.tail_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6341/6569] Built LastNormal (1.1s)
+info: LastNormal.lean:67:0: 'RTwo.Thermal.last_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastNormal.lean:68:0: 'RTwo.Thermal.last_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6343/6569] Built LastRatio (907ms)
+info: LastRatio.lean:74:0: 'RTwo.Thermal.remote_sites' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastRatio.lean:75:0: 'RTwo.Thermal.split_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastRatio.lean:76:0: 'RTwo.Thermal.before_absorption' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6345/6569] Built LastFees (779ms)
+info: LastFees.lean:42:0: 'RTwo.Thermal.before_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LastFees.lean:43:0: 'RTwo.Thermal.remainder_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6347/6569] Built LastEndpoint (1.5s)
+info: LastEndpoint.lean:76:0: 'RTwo.Spin.spin_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6349/6569] Built AbsorbScalar (762ms)
+info: AbsorbScalar.lean:49:0: 'RTwo.Thermal.temp_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbsorbScalar.lean:50:0: 'RTwo.Thermal.exp_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbsorbScalar.lean:51:0: 'RTwo.Thermal.log_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6351/6569] Built AbsorbSite (812ms)
+info: AbsorbSite.lean:55:0: 'RTwo.Thermal.allowance_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbsorbSite.lean:56:0: 'RTwo.Thermal.small_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbsorbSite.lean:57:0: 'RTwo.Thermal.absorb_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6353/6569] Built AbsorbProduct (805ms)
+info: AbsorbProduct.lean:52:0: 'RTwo.Thermal.activity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbsorbProduct.lean:53:0: 'RTwo.Thermal.price_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AbsorbProduct.lean:54:0: 'RTwo.Thermal.absorb_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6355/6569] Built AbsorbRatio (844ms)
+info: AbsorbRatio.lean:44:0: 'RTwo.Thermal.Before.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6357/6569] Built FreeEnergy (802ms)
+info: FreeEnergy.lean:53:0: 'RTwo.Thermal.Ratio.log_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FreeEnergy.lean:54:0: 'RTwo.Thermal.Ratio.density_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6359/6569] Built SharedPrice (761ms)
+info: SharedPrice.lean:55:0: 'RTwo.Thermal.shared_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharedPrice.lean:56:0: 'RTwo.Thermal.jointRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharedPrice.lean:57:0: 'RTwo.Thermal.jointRadius_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6361/6569] Built SpinActivity (867ms)
+info: SpinActivity.lean:36:0: 'RTwo.Spin.spin_activity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpinActivity.lean:57:0: 'RTwo.Thermal.Ratio.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6363/6569] Built SpinRatio (1.3s)
+info: SpinRatio.lean:64:0: 'RTwo.Spin.spin_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6365/6569] Built JointWindow (813ms)
+info: JointWindow.lean:40:0: 'RTwo.Relay.completeCut.functional' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JointWindow.lean:41:0: 'RTwo.Relay.completeCut.borel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JointWindow.lean:42:0: 'RTwo.Relay.share_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6367/6569] Built SpinJoint (3.1s)
+info: SpinJoint.lean:102:0: 'RTwo.Spin.spin_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6369/6569] Built IntegratedPath (1.0s)
+info: IntegratedPath.lean:40:0: 'RTwo.Relay.generated_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6371/6569] Built UniformSpin (1.5s)
+info: UniformSpin.lean:68:0: 'RTwo.Spin.uniform_spin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6373/6569] Built SectorAlgebra (1.0s)
+info: SectorAlgebra.lean:53:0: 'RTwo.Sector.adjoin_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SectorAlgebra.lean:54:0: 'RTwo.Sector.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6375/6569] Built SectorLevels (825ms)
+info: SectorLevels.lean:53:0: 'RTwo.Sector.level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6377/6569] Built SectorRank (824ms)
+info: SectorRank.lean:42:0: 'RTwo.Sector.multiplicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SectorRank.lean:43:0: 'RTwo.Sector.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6379/6569] Built SectorProjector (809ms)
+info: SectorProjector.lean:62:0: 'RTwo.Sector.restrict_projector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SectorProjector.lean:63:0: 'RTwo.Sector.projector_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6381/6569] Built SectorExact (889ms)
+info: SectorExact.lean:44:0: 'RTwo.Sector.exact_of_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6383/6569] Built SpinSectors (1.5s)
+info: SpinSectors.lean:85:0: 'RTwo.Spin.spin_sectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6385/6569] Built IslandMetric (839ms)
+info: IslandMetric.lean:99:0: 'RTwo.Islands.fill_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandMetric.lean:100:0: 'RTwo.Islands.fill_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandMetric.lean:101:0: 'RTwo.Islands.limit_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6387/6569] Built IslandBalls (801ms)
+info: IslandBalls.lean:55:0: 'RTwo.Islands.common_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandBalls.lean:56:0: 'RTwo.Islands.exact_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6389/6569] Built IslandCompact (887ms)
+info: IslandCompact.lean:64:0: 'RTwo.Islands.op_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandCompact.lean:65:0: 'RTwo.Islands.terms_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6391/6569] Built IslandTurn (946ms)
+info: IslandTurn.lean:53:0: 'RTwo.Islands.one_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6393/6569] Built IslandList (923ms)
+info: IslandList.lean:50:0: 'RTwo.Islands.list_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandList.lean:51:0: 'RTwo.Islands.paid_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6395/6569] Built IslandTight (814ms)
+info: IslandTight.lean:68:0: 'RTwo.Islands.toll_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandTight.lean:69:0: 'RTwo.Islands.prefix_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6397/6569] Built IslandTail (823ms)
+info: IslandTail.lean:61:0: 'RTwo.Islands.tail_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandTail.lean:62:0: 'RTwo.Islands.limit_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6399/6569] Built IslandBill (818ms)
+info: IslandBill.lean:59:0: 'RTwo.Islands.bill_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6401/6569] Built IslandFlow (969ms)
+info: IslandFlow.lean:55:0: 'RTwo.Islands.flow_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6403/6569] Built IslandClosed (928ms)
+info: IslandClosed.lean:54:0: 'RTwo.Islands.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandClosed.lean:55:0: 'RTwo.Islands.energy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandClosed.lean:56:0: 'RTwo.Islands.window_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6405/6569] Built IslandPass (975ms)
+info: IslandPass.lean:58:0: 'RTwo.Islands.limit_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6407/6569] Built SpinIslands (2.6s)
+info: SpinIslands.lean:127:0: 'RTwo.Spin.spin_islands' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6409/6569] Built IslandCompare (1.8s)
+info: IslandCompare.lean:65:0: 'RTwo.Islands.restore_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6411/6569] Built IslandRestore (872ms)
+info: IslandRestore.lean:42:0: 'RTwo.Islands.intrinsic.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandRestore.lean:43:0: 'RTwo.Islands.half_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6413/6569] Built IslandPrice (876ms)
+info: IslandPrice.lean:53:0: 'RTwo.Islands.price_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6415/6569] Built IslandDecomposition (979ms)
+info: IslandDecomposition.lean:54:0: 'RTwo.Islands.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: IslandDecomposition.lean:55:0: 'RTwo.Islands.expansion_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6417/6569] Built IslandExperiments (1.2s)
+info: IslandExperiments.lean:59:0: 'RTwo.Islands.experiments' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6419/6569] Built SpinGraph (1.6s)
+info: SpinGraph.lean:111:0: 'RTwo.Spin.spin_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6421/6569] Built IslandGeneration (857ms)
+info: IslandGeneration.lean:41:0: 'RTwo.Islands.generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6423/6569] Built UniformGraph (1.6s)
+info: UniformGraph.lean:80:0: 'RTwo.Spin.uniform_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6425/6569] Built CARWords (1.2s)
+info: CARWords.lean:89:0: 'RTwo.CAR.Word.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARWords.lean:90:0: 'RTwo.CAR.interchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARWords.lean:91:0: 'RTwo.CAR.disjoint_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6427/6569] Built SharpSite (1.6s)
+info: SharpSite.lean:67:0: 'RTwo.Sharp.ground_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpSite.lean:68:0: 'RTwo.Sharp.price_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpSite.lean:69:0: 'RTwo.Sharp.open_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6429/6569] Built CARNet (1.5s)
+info: CARNet.lean:133:0: 'RTwo.CAR.supports' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARNet.lean:134:0: 'RTwo.CAR.Support.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARNet.lean:135:0: 'RTwo.CAR.Support.regions' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6431/6569] Built SharpThreshold (1.5s)
+info: SharpThreshold.lean:45:0: 'RTwo.Sharp.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SharpThreshold.lean:46:0: 'RTwo.Sharp.two_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6433/6569] Built CARPairs (1.1s)
+info: CARPairs.lean:99:0: 'RTwo.CAR.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARPairs.lean:100:0: 'RTwo.CAR.joint_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6435/6569] Built SharpAsymptotic (1.1s)
+info: SharpAsymptotic.lean:35:0: 'RTwo.Sharp.no_sublinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6437/6569] Built CARParity (957ms)
+info: CARParity.lean:87:0: 'RTwo.CAR.Aux.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARParity.lean:88:0: 'RTwo.CAR.Aux.X_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARParity.lean:89:0: 'RTwo.CAR.Aux.Z_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARParity.lean:90:0: 'RTwo.CAR.Aux.XZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6439/6569] Built FlagAngles (978ms)
+info: FlagAngles.lean:56:0: 'RTwo.Flag.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagAngles.lean:57:0: 'RTwo.Flag.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6441/6569] Built CARClifford (1.0s)
+info: CARClifford.lean:69:0: 'RTwo.CAR.Aux.gamma_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARClifford.lean:70:0: 'RTwo.CAR.Aux.clifford' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARClifford.lean:71:0: 'RTwo.CAR.Aux.graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARClifford.lean:72:0: 'RTwo.CAR.Aux.odd_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6443/6569] Built FlagLimits (1.0s)
+info: FlagLimits.lean:49:0: 'RTwo.Flag.small_train' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6445/6569] Built CARLetters (1.1s)
+info: CARLetters.lean:69:0: 'RTwo.CAR.physical_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLetters.lean:70:0: 'RTwo.CAR.Relations.offsite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLetters.lean:71:0: 'RTwo.CAR.Relations.remote_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLetters.lean:72:0: 'RTwo.CAR.Relations.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6447/6569] Built FlagPeak (1.0s)
+info: FlagPeak.lean:54:0: 'RTwo.Flag.saturation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagPeak.lean:55:0: 'RTwo.Flag.pulse_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagPeak.lean:56:0: 'RTwo.Flag.no_linear_train' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6449/6569] Built FlagMatrix (1.3s)
+info: FlagMatrix.lean:58:0: 'RTwo.Flag.mat_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagMatrix.lean:59:0: 'RTwo.Flag.mat_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6451/6569] Built CARTwist (1.6s)
+info: CARTwist.lean:99:0: 'RTwo.CAR.marker_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARTwist.lean:100:0: 'RTwo.CAR.place_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARTwist.lean:101:0: 'RTwo.CAR.twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6453/6569] Built FlagRotations (1.1s)
+info: FlagRotations.lean:57:0: 'RTwo.Flag.turn_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagRotations.lean:58:0: 'RTwo.Flag.Z_pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6455/6569] Built CARLift (1.4s)
+info: CARLift.lean:84:0: 'RTwo.CAR.Relations.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLift.lean:85:0: 'RTwo.CAR.twist_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLift.lean:86:0: 'RTwo.CAR.twist_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLift.lean:87:0: 'RTwo.CAR.extended_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6457/6569] Built FlagSpectrum (1.3s)
+info: FlagSpectrum.lean:64:0: 'RTwo.Flag.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagSpectrum.lean:65:0: 'RTwo.Flag.ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagSpectrum.lean:66:0: 'RTwo.Flag.spectral_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6459/6569] Built CARBlocks (1.0s)
+info: CARBlocks.lean:74:0: 'RTwo.CAR.Aux.diagonal_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARBlocks.lean:75:0: 'RTwo.CAR.Aux.same_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARBlocks.lean:76:0: 'RTwo.CAR.Aux.invariant_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6461/6569] Built FlagTrain (1.5s)
+info: FlagTrain.lean:51:0: 'RTwo.Flag.waiting' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagTrain.lean:52:0: 'RTwo.Flag.train' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6463/6569] Built CARSlice (1.7s)
+info: CARSlice.lean:75:0: 'RTwo.CAR.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSlice.lean:76:0: 'RTwo.CAR.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSlice.lean:77:0: 'RTwo.CAR.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSlice.lean:78:0: 'RTwo.CAR.slice_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSlice.lean:79:0: 'RTwo.CAR.slice_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6465/6569] Built FlagReadout (1.1s)
+info: FlagReadout.lean:56:0: 'RTwo.Flag.start_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagReadout.lean:57:0: 'RTwo.Flag.observed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6467/6569] Built CARReflect (1.4s)
+info: CARReflect.lean:84:0: 'RTwo.CAR.reflect_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARReflect.lean:85:0: 'RTwo.CAR.reflect_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARReflect.lean:86:0: 'RTwo.CAR.reflect_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6469/6569] Built FlagProbe (1.1s)
+info: FlagProbe.lean:68:0: 'RTwo.Flag.one_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagProbe.lean:69:0: 'RTwo.Flag.wrong_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagProbe.lean:70:0: 'RTwo.Flag.linear_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6471/6569] Built CARActions (1.0s)
+info: CARActions.lean:75:0: 'RTwo.CAR.Word.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARActions.lean:76:0: 'RTwo.CAR.balanced_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARActions.lean:77:0: 'RTwo.CAR.X_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARActions.lean:78:0: 'RTwo.CAR.Z_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6473/6569] Built FlagComparison (1.3s)
+info: FlagComparison.lean:49:0: 'RTwo.Flag.exact_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagComparison.lean:50:0: 'RTwo.Flag.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FlagComparison.lean:51:0: 'RTwo.Flag.coherent_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6475/6569] Built CARLocks (1.2s)
+info: CARLocks.lean:68:0: 'RTwo.CAR.aux_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLocks.lean:69:0: 'RTwo.CAR.lift_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLocks.lean:70:0: 'RTwo.CAR.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLocks.lean:71:0: 'RTwo.CAR.rigid_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6477/6569] Built CARSequence (1.3s)
+info: CARSequence.lean:79:0: 'RTwo.CAR.lift_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSequence.lean:80:0: 'RTwo.CAR.lift_pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSequence.lean:81:0: 'RTwo.CAR.lift_rots' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSequence.lean:82:0: 'RTwo.CAR.list_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6479/6569] Built CARLower (1.2s)
+info: CARLower.lean:73:0: 'RTwo.CAR.lower_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARLower.lean:74:0: 'RTwo.CAR.lower_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6481/6569] Built CARHeat (1.3s)
+info: CARHeat.lean:85:0: 'RTwo.CAR.onsite_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARHeat.lean:86:0: 'RTwo.CAR.onsite_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARHeat.lean:87:0: 'RTwo.CAR.image_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6483/6569] Built CARTrace (856ms)
+info: CARTrace.lean:43:0: 'RTwo.CAR.trace_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARTrace.lean:44:0: 'RTwo.CAR.restricted_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARTrace.lean:45:0: 'RTwo.CAR.reflect_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6485/6569] Built CARExtended (1.1s)
+info: CARExtended.lean:45:0: 'RTwo.CAR.extended_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6487/6569] Built CARSpectral (1.1s)
+info: CARSpectral.lean:49:0: 'RTwo.CAR.lower_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6489/6569] Built CARPhysical (1.9s)
+info: CARPhysical.lean:91:0: 'RTwo.CAR.physical_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6491/6569] Built CARJoint (1.4s)
+info: CARJoint.lean:119:0: 'RTwo.CAR.joint_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6493/6569] Built CARSigns (1.2s)
+info: CARSigns.lean:85:0: 'RTwo.CAR.sign_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSigns.lean:86:0: 'RTwo.CAR.parity_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSigns.lean:87:0: 'RTwo.CAR.parity_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6495/6569] Built CARBridges (866ms)
+info: CARBridges.lean:61:0: 'RTwo.CAR.line_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARBridges.lean:62:0: 'RTwo.CAR.Bridge.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARBridges.lean:63:0: 'RTwo.CAR.bridge_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6497/6569] Built CARSpan (918ms)
+info: CARSpan.lean:46:0: 'RTwo.CAR.bridge_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSpan.lean:47:0: 'RTwo.CAR.bridge_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6499/6569] Built CARAverage (1.2s)
+info: CARAverage.lean:77:0: 'RTwo.CAR.average_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARAverage.lean:78:0: 'RTwo.CAR.average_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARAverage.lean:79:0: 'RTwo.CAR.uncap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6501/6569] Built CARStrict (1.3s)
+info: CARStrict.lean:58:0: 'RTwo.CAR.strict_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARStrict.lean:59:0: 'RTwo.CAR.strict_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARStrict.lean:60:0: 'RTwo.CAR.strict_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARStrict.lean:61:0: 'RTwo.CAR.strict_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6503/6569] Built CARGraded (1.9s)
+info: CARGraded.lean:106:0: 'RTwo.CAR.graded_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6505/6569] Built CARProducts (820ms)
+info: CARProducts.lean:50:0: 'RTwo.CAR.honors_letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARProducts.lean:51:0: 'RTwo.CAR.products_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6507/6569] Built CARSeparate (1.4s)
+info: CARSeparate.lean:73:0: 'RTwo.CAR.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARSeparate.lean:74:0: 'RTwo.CAR.homogeneous_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6509/6569] Built CARAlphabets (832ms)
+info: CARAlphabets.lean:59:0: 'RTwo.CAR.equal_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARAlphabets.lean:60:0: 'RTwo.CAR.sign_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARAlphabets.lean:61:0: 'RTwo.CAR.matrix_letters' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6511/6569] Built CARIntrinsic (1.3s)
+info: CARIntrinsic.lean:73:0: 'RTwo.CAR.local_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARIntrinsic.lean:74:0: 'RTwo.CAR.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARIntrinsic.lean:75:0: 'RTwo.CAR.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARIntrinsic.lean:76:0: 'RTwo.CAR.frame_relations' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6513/6569] Built CARInputs (1.1s)
+info: CARInputs.lean:55:0: 'RTwo.CAR.product_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CARInputs.lean:56:0: 'RTwo.CAR.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6515/6569] Built CARRaw (1.2s)
+info: CARRaw.lean:77:0: 'RTwo.CAR.raw_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6517/6569] Built NetTurn (917ms)
+info: NetTurn.lean:64:0: 'RTwo.Islands.net_one_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6519/6569] Built NetList (967ms)
+info: NetList.lean:51:0: 'RTwo.Islands.net_list_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NetList.lean:52:0: 'RTwo.Islands.net_paid_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6521/6569] Built NetBill (812ms)
+info: NetBill.lean:39:0: 'RTwo.Islands.net_bill_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6523/6569] Built NetFlow (953ms)
+info: NetFlow.lean:55:0: 'RTwo.Islands.net_flow_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6525/6569] Built NetCompare (1.8s)
+info: NetCompare.lean:65:0: 'RTwo.Islands.net_restore_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6527/6569] Built NetRestore (820ms)
+info: NetRestore.lean:25:0: 'RTwo.Islands.net_intrinsic.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6529/6569] Built NetPrice (865ms)
+info: NetPrice.lean:49:0: 'RTwo.Islands.net_price_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6531/6569] Built NetGeneration (870ms)
+info: NetGeneration.lean:41:0: 'RTwo.Islands.net_generate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6533/6569] Built NetExpansion (1.0s)
+info: NetExpansion.lean:61:0: 'RTwo.Islands.net_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NetExpansion.lean:62:0: 'RTwo.Islands.net_expansion_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NetExpansion.lean:63:0: 'RTwo.Islands.net_expansion.at_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6535/6569] Built NetPass (1000ms)
+info: NetPass.lean:61:0: 'RTwo.Islands.net_limit_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6537/6569] Built CAREmpty (901ms)
+info: CAREmpty.lean:51:0: 'RTwo.CAR.drift_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CAREmpty.lean:52:0: 'RTwo.CAR.blank_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CAREmpty.lean:53:0: 'RTwo.CAR.blank_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: CAREmpty.lean:54:0: 'RTwo.CAR.blank_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6539/6569] Built CARVacuum (1.2s)
+info: CARVacuum.lean:51:0: 'RTwo.CAR.blank_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6541/6569] Built CARGraph (1.8s)
+info: CARGraph.lean:143:0: 'RTwo.CAR.graded_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6543/6569] Built CARRawGraph (1.1s)
+info: CARRawGraph.lean:81:0: 'RTwo.CAR.raw_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6545/6569] Built CARUniform (1.5s)
+info: CARUniform.lean:82:0: 'RTwo.CAR.uniform_graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6547/6569] Built NetOrderPass (1.2s)
+info: NetOrderPass.lean:60:0: 'RTwo.Islands.net_order_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6549/6569] Built TriadGauge (1.7s)
+info: TriadGauge.lean:65:0: 'RTwo.Triad.diag_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadGauge.lean:66:0: 'RTwo.Triad.diag_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadGauge.lean:67:0: 'RTwo.Triad.gauge_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadGauge.lean:68:0: 'RTwo.Triad.gauge_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6551/6569] Built TriadObstruction (1.1s)
+info: TriadObstruction.lean:75:0: 'RTwo.Triad.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadObstruction.lean:76:0: 'RTwo.Triad.gauge_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadObstruction.lean:77:0: 'RTwo.Triad.gauge_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6553/6569] Built CAROrder (2.0s)
+info: CAROrder.lean:170:0: 'RTwo.CAR.graded_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6555/6569] Built TriadBlock (1.5s)
+info: TriadBlock.lean:62:0: 'RTwo.Triad.mixing_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadBlock.lean:63:0: 'RTwo.Triad.cost_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadBlock.lean:64:0: 'RTwo.Triad.cost_on_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6557/6569] Built CAROrderRaw (1.5s)
+info: CAROrderRaw.lean:80:0: 'RTwo.CAR.raw_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6559/6569] Built TriadLines (1.6s)
+info: TriadLines.lean:76:0: 'RTwo.Triad.bare_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadLines.lean:77:0: 'RTwo.Triad.ground_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadLines.lean:78:0: 'RTwo.Triad.probe_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadLines.lean:79:0: 'RTwo.Triad.probe_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadLines.lean:80:0: 'RTwo.Triad.exact_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6561/6569] Built CAROrderUniform (1.9s)
+info: CAROrderUniform.lean:81:0: 'RTwo.CAR.uniform_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6563/6569] Built TriadCorrelation (1.4s)
+info: TriadCorrelation.lean:75:0: 'RTwo.Triad.spectral_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadCorrelation.lean:76:0: 'RTwo.Triad.full_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadCorrelation.lean:77:0: 'RTwo.Triad.clipped_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadCorrelation.lean:78:0: 'RTwo.Triad.compressed_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6565/6569] Built TriadPhase (959ms)
+info: TriadPhase.lean:76:0: 'RTwo.Triad.drift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadPhase.lean:77:0: 'RTwo.Triad.fourth_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadPhase.lean:78:0: 'RTwo.Triad.probe_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadPhase.lean:79:0: 'RTwo.Triad.phase_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadPhase.lean:80:0: 'RTwo.Triad.phase_loss_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6567/6569] Built TriadContrast (923ms)
+info: TriadContrast.lean:45:0: 'RTwo.Triad.retained_ground' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadContrast.lean:46:0: 'RTwo.Triad.compressed_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadContrast.lean:47:0: 'RTwo.Triad.truncation_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: TriadContrast.lean:48:0: 'RTwo.Triad.truncation_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6569 jobs).

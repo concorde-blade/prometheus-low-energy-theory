@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [中文](THEORY.md) · [Manuscript](paper/preprint.pdf) · [Supplement](paper/preprint-supplement.pdf) · [Formalization scope](VERIFICATION.md)
 
-This document describes the mathematical claims of the R2–M08 manuscript. It does not identify them with the conditional propositions verified in Lean.
+This document describes the mathematical claims of the R2–M08 manuscript. For the corresponding M33 statements and their exact hypotheses, see the [Lean verification guide](VERIFICATION.md).
 
 ## 1. Uniform finite-volume hypotheses
 
@@ -22,7 +22,7 @@ For real $`\lambda`$, set $`H_0=\sum_i h_i`$, $`H=H_0+\lambda\sum_X T_X`$, $`K=H
 K\ge (1-C\ell)\mathcal{U}^{\ast}H_0\mathcal{U}.
 ```
 
-The second statement is a quadratic-form inequality for arbitrary vectors, including superpositions of different energies. It does not imply the first. Quasi-locality means an integrated generator norm of order $`O(\ell)`$ with the stretched-exponential weight in [(S4)](paper/sm_setup.tex#L23-L28). The manuscript also requires covariance under common on-site symmetries of the individual terms (grading-preserving in the fermionic case). Not all these properties have been constructed from the microscopic data in M08.
+The second statement is a quadratic-form inequality for arbitrary vectors, including superpositions of different energies. It does not imply the first. Quasi-locality means an integrated generator norm of order $`O(\ell)`$ with the stretched-exponential weight in [(S4)](paper/sm_setup.tex#L23-L28). The manuscript also requires covariance under common on-site symmetries of the individual terms (grading-preserving in the fermionic case). The [M33 construction](Lean/NetGeneration.lean#L14-L26) uses component-supported generators with a summable cost.
 
 Let $`\iota:P\mathcal{H}\hookrightarrow\mathcal{H}`$ be the inclusion and $`K_P=\iota^{\ast}\mathcal{U} K\mathcal{U}^{\ast}\iota`$. For any Borel set $`I\subseteq[0,a)`$, [Eq. (4)](paper/letter.tex#L20-L24) gives
 
@@ -30,7 +30,7 @@ Let $`\iota:P\mathcal{H}\hookrightarrow\mathcal{H}`$ be the inclusion and $`K_P=
 \mathcal{U}\,\mathbf{1}_I(K)\mathcal{U}^{\ast}=\iota\,\mathbf{1}_I(K_P)\iota^{\ast}.
 ```
 
-The included spectral subspace reduces the compression; every vector in its orthogonal complement within the retained space has Rayleigh quotient at least $`a`$. The same argument applies within each preserved symmetry sector. Neither invariance of the entire retained space nor equality at the threshold follows. In Lean the complement is assigned the value $`a`$, not zero, to avoid artificial zero eigenvalues.
+The included spectral subspace reduces the compression; every vector in its orthogonal complement within the retained space has Rayleigh quotient at least $`a`$. The same argument applies within each preserved symmetry sector. Neither invariance of the entire retained space nor equality at the threshold follows. The [projector identity](Lean/CARUniform.lean#L54) sandwiches the compressed projector between two copies of $`P`$. The [functional calculus](Lean/FullWindows.lean#L14-L22) also admits an extension by the threshold on the complement.
 
 ## 3. Analytic dependencies
 
