@@ -1,6 +1,8 @@
 <h1 align="center">Exact Low-Energy Effective Theory<br>without a Many-Body Spectral Gap</h1>
 
-<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong></p>
+<p align="center"><strong>Chatgpt-6.3astra · Xi-Jiang Mao · Xing-Yi Chen · Tian-Yi Zheng<br>
+Cheng-Kai Wu · Chun-Lai Bao · Cheng-Xuan Yang · Zhou-Sheng Wu<br>
+all members of Tian-Yi's Harem</strong></p>
 
 <p align="center"><a href="paper/m41/main.pdf">M41 preprint</a> · <a href="paper/m41/supplement.pdf">Supplement</a> · <a href="VERIFICATION.md">Formalization</a> · <a href="REPRODUCE.md">Reproduction</a> · <a href="README.zh-CN.md">中文</a></p>
 
@@ -173,10 +175,10 @@ The exact dynamics after the local pre-rotation $`V`$ include the remainder. For
 
 From a fresh checkout, run `python3 -B tools/verify.py` to check hashes, equation references and archived logs. With the [pinned dependencies](requirements.txt), run `python -B tools/reproduce.py` to reproduce the numerical tests and figures. The [Lean protocol](REPRODUCE.md) covers a clean build and kernel replay.
 
-[Figure source](tools/readme_figures.py) · [Data](data/) · [Download M41 (ZIP)](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip.sha256)
+[Figure source](tools/readme_figures.py) · [Data](data/) · [Download M41 (ZIP)](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.4/prometheus-low-energy-theory-v0.1.0-preview.4.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.4/prometheus-low-energy-theory-v0.1.0-preview.4.zip.sha256)
 
 ## 10 Citation
 
-astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. Preprint, R2 (2026). The [credited R2 edition](paper/preprint.pdf) is preserved. For the anonymous reading revision and formalization, specify `v0.1.0-preview.3`.
+Chatgpt-6.3astra, Xi-Jiang Mao, Xing-Yi Chen, Tian-Yi Zheng, Cheng-Kai Wu, Chun-Lai Bao, Cheng-Xuan Yang, Zhou-Sheng Wu, and all members of Tian-Yi's Harem. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. M41 research preprint (2026), `v0.1.0-preview.4`.
 
 [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [LaTeX](paper/m41/main.tex) · [References](paper/m41/references.bib)

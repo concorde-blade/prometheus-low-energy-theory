@@ -1,5 +1,5 @@
 {
-  "edition": "R2 M41 | preview 3",
+  "edition": "R2 M41 | preview 4",
   "project_modules": 551,
   "named_theorems_and_lemmas": 2752,
   "lean_source_digest": "2527a9a1b16d85cd84b6e3191f9c58cc336beac53fe9a6571cd8c3a429408c98",
@@ -568,5 +568,5 @@
   "range_named_proofs": 107,
   "logical_entries": 6957,
   "range_dependency": "The add-on imports the core, not conversely.",
-  "paper": "paper/m41: anonymous reading revision with a comparison in SM S4. This post-replay explanatory addition is not part of the checked Lean sources."
+  "paper": "paper/m41: credited reading revision with a comparison in SM S4. This post-replay explanatory addition is not part of the checked Lean sources."
 }

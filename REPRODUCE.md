@@ -1,6 +1,6 @@
 # 复现协议 / Reproduction protocol
 
-[中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [原始预印本归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
+[中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [M41](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.4)
 
 **M41 · research preview.** Run from the root of a fresh checkout or extracted release. The numerical and formal scripts write to `work/`; leave archived evidence intact. 以同一预发布版的源码、依赖锁和清单为准。请勿混用不同版本的构建产物。
 
@@ -43,9 +43,9 @@ The reference interpreter is CPython 3.13.7. Do not use optimized Python: assert
 
 图 1–3 为谱对应、滤波构造和证明依赖关系的示意图，不是数值谱。图 4a 按式（S43）的解析色散关系计算，[表中](figures/ring-scales.csv)列出首个非零动量的自旋波能量、辅助激发代价和交错乘积态能量期望。图 4b 读取[脉冲概率](data/figure_cycles.csv)，逐点核对式（S45）。两例均取单位局域隙和 0.08 的正耦合。所有输出写到 `work/results/`。
 
-Figures 1–3 are schematics, not numerical spectra. Figure 4a uses the exchange ring of (S43) with even sizes 4 through 256 in powers of two. Figure 4b checks all 21 archived pulse probabilities against (S45). Both use unit on-site gap and positive coupling 0.08. The script writes four vector PDFs, monochrome light/dark PNGs, narrow layouts for Figures 2–4 and a ring table under `work/results/`. The full reproduction command also checks the ring table against the archived values. The first anonymous archive predates these overview figures.
+Figures 1–3 are schematics, not numerical spectra. Figure 4a uses the exchange ring of (S43) with even sizes 4 through 256 in powers of two. Figure 4b checks all 21 archived pulse probabilities against (S45). Both use unit on-site gap and positive coupling 0.08. The script writes four vector PDFs, monochrome light/dark PNGs, narrow layouts for Figures 2–4 and a ring table under `work/results/`. The full reproduction command also checks the ring table against the archived values.
 
-离线图版：[下载 M41 资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
+离线图版：[下载 M41 资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.4/prometheus-low-energy-theory-v0.1.0-preview.4.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
 
 For interactive plots, extract the archive and open `exhibit/index.html` locally. No server or network is required.
 
@@ -53,9 +53,9 @@ For interactive plots, extract the archive and open `exhibit/index.html` locally
 
 `bash tools/build_paper.sh`
 
-需要 Bash、pdfLaTeX、BibTeX、REVTeX 4.2、AMS 宏包及 `standalone`。本次匿名阅读版为[正文](paper/m41/main.pdf) 4 页及[补充材料](paper/m41/supplement.pdf) 18 页。排印入口为 [main.tex](paper/m41/main.tex) 和 [supplement.tex](paper/m41/supplement.tex)，输出在 `work/paper/m41/`。
+需要 Bash、pdfLaTeX、BibTeX、REVTeX 4.2、AMS 宏包及 `standalone`。当前署名版为[正文](paper/m41/main.pdf) 4 页及[补充材料](paper/m41/supplement.pdf) 18 页。排印入口为 [main.tex](paper/m41/main.tex) 和 [supplement.tex](paper/m41/supplement.tex)，输出在 `work/paper/m41/`。
 
-The script builds the current M41 reading revision (4 + 18 pages) under `work/paper/m41/`. It also rebuilds the older [credited R2 paper](paper/preprint.pdf), its [supplement](paper/preprint-supplement.pdf), the earlier anonymous edition, and the [stand-alone energy inequality](figures/dressed-energy.tex) under `work/paper/`. The two editions have different supplemental pagination. Fonts and toolchain versions can change PDF bytes.
+The script builds the M41 paper and supplement (4 + 18 pages) under `work/paper/m41/` and the [stand-alone energy inequality](figures/dressed-energy.tex) under `work/paper/`. The letter, supplement and citation files share one byline. Fonts and toolchain versions can change PDF bytes.
 
 ## 4. 形式化复编与内核回放 / Lean rebuild and kernel replay
 

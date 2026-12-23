@@ -1,6 +1,8 @@
 <h1 align="center">无多体谱隙假设下的精确低能有效理论</h1>
 
-<p align="center"><strong>astra6.3 (AI) · XijiangMao</strong></p>
+<p align="center"><strong>Chatgpt-6.3astra · Xi-Jiang Mao · Xing-Yi Chen · Tian-Yi Zheng<br>
+Cheng-Kai Wu · Chun-Lai Bao · Cheng-Xuan Yang · Zhou-Sheng Wu<br>
+all members of Tian-Yi's Harem</strong></p>
 
 <p align="center"><a href="paper/m41/main.pdf">M41 预印本</a> · <a href="paper/m41/supplement.pdf">补充证明</a> · <a href="VERIFICATION.md">形式化</a> · <a href="REPRODUCE.md">复现协议</a> · <a href="README.md">English</a></p>
 
@@ -173,10 +175,10 @@ I、II 对应[定理 1 式（S2）](paper/m41/sm_setup.tex#L1-L19)，III 是其[
 
 在全新副本中运行 `python3 -B tools/verify.py`，核对文件校验值、公式定位和归档日志。安装[锁定的依赖](requirements.txt)后，运行 `python -B tools/reproduce.py` 复算数值检验并生成图件。Lean 干净构建与内核回放见[复现协议](REPRODUCE.md)。
 
-[绘图源码](tools/readme_figures.py) · [数据](data/) · [下载 M41 完整资料包（ZIP）](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip.sha256)
+[绘图源码](tools/readme_figures.py) · [数据](data/) · [下载 M41 完整资料包（ZIP）](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.4/prometheus-low-energy-theory-v0.1.0-preview.4.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.4/prometheus-low-energy-theory-v0.1.0-preview.4.zip.sha256)
 
 ## 10 引用
 
-astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. 预印本，R2（2026）。 [原署名版](paper/preprint.pdf)保留不变。本次匿名阅读修订及形式化请注明版本 `v0.1.0-preview.3`。
+Chatgpt-6.3astra, Xi-Jiang Mao, Xing-Yi Chen, Tian-Yi Zheng, Cheng-Kai Wu, Chun-Lai Bao, Cheng-Xuan Yang, Zhou-Sheng Wu, and all members of Tian-Yi's Harem. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. M41 研究预印本（2026），版本 `v0.1.0-preview.4`。
 
 [BibTeX](CITATION.bib) · [引用元数据](CITATION.cff) · [LaTeX](paper/m41/main.tex) · [参考文献](paper/m41/references.bib)
