@@ -1,0 +1,139 @@
+\section{Uniformity of the two frequency scales}\label{sec:filters}
+\subsection{A finite preliminary rotation}
+Fix an integer $k\ge2$. This suffices for the spectral and response claims. We choose a larger fixed $k$ for the thermal comparison, as specified in Sec.~\ref{sec:thermal}. Successive local Schrieffer--Wolff steps \cite{DFF,BDL} give a finite product $V$ of symmetry-preserving unitaries, with integrated contact strength $O(l)$, such that
+\begin{equation}\label{eq:normal}
+ H'=VHV^*=H^d+E,\quad H^d=H_0+D,\quad [D_X,P_X]=0,\quad
+ \|D\|_{\mu r}\le Cl,\quad \|E\|_{\mu r}\le Cl^{k+1}.
+\end{equation}
+Here $D$ is finite range. The superscript $d$ refers only to the local kernel versus its complement. In particular, $D$ need not commute with $H_0$.
+
+We give a construction in which the later generators may depend on $\lambda$ beyond their leading powers. Work temporarily with the stronger per-site cost
+\[
+ |A|_\alpha=\sup_i\sum_{X\ni i}e^{\alpha(|X|+\diam X)}\|A_X\|.
+\]
+Initially $|T|_{k+2}$ is uniformly bounded by finite range and ball growth. For $0\le\beta<\alpha$, group every commutator under its union support. Disjoint terms commute. If $X$ and $Y$ intersect, both cardinality and diameter of $X\cup Y$ are subadditive. Anchor the specified site first on $X$, then on $Y$. In the first sum, a partner meeting $X$ is charged to a point of $X$; $|X|e^{-(\alpha-\beta)|X|}\le(\alpha-\beta)^{-1}$ pays for this choice. Including the commutator factor two gives
+\[
+ |[S,A]|_\beta\le\frac{4|S|_\alpha|A|_\alpha}{\alpha-\beta},\qquad
+ \frac{|\ad_S^n A|_\beta}{n!}\le v^n |A|_\alpha,
+ \qquad v=\frac{4e |S|_\alpha}{\alpha-\beta}.
+\]
+The second bound divides the rate loss equally among $n$ brackets and uses $n^n/n!\le e^n$. Thus for $v\le1/2$ each conjugation series converges absolutely in the weaker cost, with the same estimate for a denominator $(n+1)!$. The sum is the actual conjugation: in finite volume sum over the union labels and use the exponential series of $\ad_S$.
+
+Before step $m=1,\ldots,k$, write the Hamiltonian as $H_0+D+F+E$ with $D,F$ finite range, $[D_X,P_X]=0$, and costs of orders $l,l^m,l^{k+1}$ at rate $\alpha=k+3-m$. Start with $D=E=0$, $F=\lambda T$. Set $h_X=\sum_{i\in X}h_i$, taking the inverse to be zero on the kernel, and use
+\begin{equation}\label{eq:sw}
+ S_{m,X}=h_X^+ F_X P_X-\hc,\qquad S_m=\sum_X S_{m,X},\qquad V=e^{S_k}\cdots e^{S_1}.
+\end{equation}
+In particular $S_1=\lambda J_1$ with $J_1$ obtained by replacing $F$ by $T$. Each generator has zero kernel block, inherits the termwise symmetries and has local norm at most $2\|F_X\|/g$. For $S=S_m$, let $M_X=[S_{m,X},H_0]=[S_{m,X},h_X]$. Since $h_X^+h_X=1-P_X$, $N_X=F_X+M_X$ deletes exactly the two rectangular blocks and $\|N_X\|\le5\|F_X\|$. No two positive energies are subtracted in a denominator.
+
+Take $\beta=\alpha-1$ and $v=O(l^m)\le1/2$. Update $D$ to $D+N$ and $F$ to
+\[
+ \sum_{n=1}^k\left(\frac{\ad_S^n(D+F)}{n!}+\frac{\ad_S^n M}{(n+1)!}\right).
+\]
+The second summand is the series for conjugating $H_0$ starting at its first commutator, so no extensive norm enters. The new $F$ costs $O(vl)=O(l^{m+1})$ and has range at most $(k+1)$ times the old common range. Add the two tails starting at $n=k+1$ to $e^{\ad_S}E$: the total costs at most $2v^{k+1}(|D+F|_\alpha+|M|_\alpha)+2|E|_\alpha$. All estimates hold at the new rate; sums, brackets and limits preserve the assigned supports and symmetries. After $k$ steps absorb the last $F$ into $E$. The remaining rate $2$ pays for the cardinality in \eqref{eq:localnorm} with $w(r)=r$. This proves \eqref{eq:normal} for any fixed $k$, with one volume-independent smallness threshold for the finitely many rotations. No convergence of an infinite Schrieffer--Wolff iteration is invoked.
+
+\subsection{Strictly descending rows}
+Let $u$ range over a positive-energy eigenbasis of $h_i$, $h_i u=\nu_{iu}u$, and $a'$ over a kernel basis. Use definite parities and, where required, charges. Set $d_i=\rank P_i$, $\alpha=(i,u,a')$, $\nu_\alpha=\nu_{iu}$ and
+\begin{equation}\label{eq:C}
+ C_\alpha=d_i^{-1/2}\ket{a'}\bra u,\qquad \sum_{\alpha:i} C_\alpha^*C_\alpha=Q_i,\qquad [H_0,C_\alpha]=-\nu_\alpha C_\alpha .
+\end{equation}
+There are at most $D_*^2$ rows at a site. We need a real, even $\chi$ with $\chi(0)=1$, supported in $[-3/4,3/4]$, and a representation as a pointwise limit of finite sums $\sum_j c_{nj}e^{\ii s_{nj}x}$ with
+\[
+ \sup_n\sum_j |c_{nj}|(1+|s_{nj}|)e^{\delta\sqrt{|s_{nj}|}}<\infty
+\]
+for some $\delta>0$. One fixed limiting filter $\mathfrak u$ on the positive integers suffices. No plateau around zero is necessary. Define $\alpha^G_t(O)=e^{\ii tG}Oe^{-\ii tG}$ and
+\begin{align}
+ {\cal F}_{b,\alpha}^G(O)&=\chi((\ad_G+\nu_\alpha)/b)O
+ =\lim_{n\to\mathfrak u}\sum_j c_{nj}e^{\ii s_{nj}\nu_\alpha/b}\alpha^G_{s_{nj}/b}(O),\label{eq:filter}\\
+ N^b_\alpha&={\cal F}_{b,\alpha}^{H'}(C_\alpha),\qquad N^{d,b}_\alpha={\cal F}_{b,\alpha}^{H^d}(C_\alpha).\notag
+\end{align}
+The limit exists in norm at fixed volume by the finite spectral decomposition. On a matrix unit of $G$ it multiplies by $\chi((E_{\rm out}-E_{\rm in}+\nu_\alpha)/b)$. Here an energy transfer is output minus input. The exact row $N^b_\alpha$ only transfers energies in $-\nu_\alpha+[-b,b]$. Spatially truncated rows are not claimed to have this property. Use $b=Al$ or $b=\eta$, where $A\ge1$, $Al<\eta<g/4$, and $\eta$ is fixed.
+
+\paragraph{A finite-sum construction of the filter.}
+For $n\ge1$ use times $s_{jk}=(j-k)/n$ with $0\le j,k<2n^2$. Let
+\[
+ b_i=\frac{1}{8(i+1)(i+2)},\quad
+ p_r(s)=\prod_{i=0}^{r-1}\frac{1+\cos(b_i s)}{2},\quad
+ Z_n=\sum_{j,k}p_{4n}(s_{jk}),\qquad c_{n,jk}=p_{4n}(s_{jk})/Z_n .
+\]
+The half-cosine factors lie in $[0,1]$. For $|s|\le1$, the loss from one in each factor is at most $b_i$, hence $p_r(s)\ge1/2$ as $\sum_i b_i=1/8$. Taking $0\le j<n^2$ and $j\le k<j+n$ gives $Z_n\ge n^3/2$.
+
+For $1\le |s|\le 2n$, put $m=\lceil\sqrt{|s|}\rceil$. The $m$ indices $m\le i<2m$ occur in the product and satisfy $1/160\le b_i|s|\le1/8$. Thus with $\delta=(1-\cos(1/160))/4>0$ each of these factors is at most $e^{-2\delta}$. On the entire grid,
+\[
+ p_{4n}(s)\le e^{2\delta}e^{-2\delta\sqrt{|s|}}.
+\]
+For fixed $j$ there are at most $2n$ choices of $k$ with $h\le |s_{jk}|<h+1$ at each nonnegative integer $h$. Summing $(2+h)e^{-\delta\sqrt h}$ proves the required absolute moment after division by $Z_n$.
+
+Write $R_r(x)=\sum_{j,k}p_r(s_{jk})e^{\ii s_{jk}x}$. At $r=0$ this is the squared modulus of a geometric sum of length $2n^2$ at phase $x/n$. For $1/4\le |x|\le n/2$ its modulus is at most $256n^2$, since $|e^{\ii y}-1|\ge |y|/2$ for $|y|\le1/2$. One step averages $R_r$ at $x,x+b_r,x-b_r$ with weights $1/2,1/4,1/4$. The total displacement is below $1/8$. Consequently for $3/8\le |x|$ and $2|x|+1\le n$,
+\[
+ |R_{4n}(x)/Z_n|\le 512/n .
+\]
+These normalized sums are real and even by exchange of $j,k$, have modulus at most one, and are one at zero. Fix any ultrafilter extending the cofinite filter. Compactness of $[-1,1]$ gives their limit $\chi(x)$ at every real $x$, with the same ultrafilter for every argument. Thus $\chi$ actually vanishes for $|x|\ge3/8$. No finite grid is asserted to have exact spectral support. The spatial estimates below hold uniformly before taking the limit; no choice depends on a system spectrum.
+
+\begin{lemma}\label{lem:tails}
+With rates and constants independent of $b,l,A$ under these inequalities,
+\begin{equation}\label{eq:two}
+ N^{d,b}_\alpha-C_\alpha=\loc(l/b),\qquad N^b_\alpha-N^{d,b}_\alpha=\loc(l^{k+1}/b).
+\end{equation}
+The first difference has ball layers $D^b_{\alpha,h}$ satisfying $D^b_{\alpha,h}P_{B_h(i)}=0$.
+\end{lemma}
+\begin{proof}
+For the reference filter use $R_h={\cal F}^{H^d|_{B_h(i)}}_{b,\alpha}(C_\alpha)$, keeping only terms entirely in the ball. Put $D^b_{\alpha,0}=R_0-C_\alpha$ and $D^b_{\alpha,h}=R_h-R_{h-1}$ for $h\ge1$. Both summands annihilate the larger ball kernel on the right: the reference dynamics preserves the product kernel on its ball and $P_{B_{h-1}(i)}P_{B_h(i)}=P_{B_h(i)}$. There is no assertion that the full reference difference annihilates every smaller ball kernel. With $D$ set to zero the filter returns $C_\alpha$ on every ball, since it is a bare eigenoperator and $\chi(0)=1$. Thus both differences in \eqref{eq:two} can be treated by the same pair of restricted evolutions.
+
+\paragraph{A static propagation bound.}
+We give a direct variant of \eqref{eq:LR} sufficient here, including its dependence on the one-site terms. Denote by $\alpha^W$ the dynamics in $W$ of an on-site sum plus $F$ with $\|F\|_{r}\le L$ in \eqref{eq:localnorm} ($w(r)=r$). For $B_h(i)\subseteq B_R(i)\subseteq V$, $O$ supported on $B_h(i)$, and $v>0$, $v\ge4L$, we use
+\[
+ \|\alpha_t^{B_R(i)}(O)-\alpha_t^V(O)\|\le 4\|O\|\,|B_h(i)|L|t|e^{v|t|+h-R}.
+\]
+To prove it take $t\ge0$, $W=B_R(i)$, $X(s)=\alpha_s^W(O)$ and
+\[
+ b_Y=\max_{0\le s\le t}e^{-vs}\|[X(s),F_Y]\|,\qquad
+ p_Y=|Y|\exp\big(\max_{j\in Y} d(i,j)\big).
+\]
+Empty supports are dropped. At the maximizing time for $Y$, transport the endpoint test $F_Y$ backwards with the one-site terms in $Y\cap W$. It stays on $Y$ with the same norm. In the derivative of its commutator with $X$, the on-site terms and all interactions in $W$ missing $Y$ generate an isometric rotation of the commutator. The remaining source has norm at most $2\|F_Y\|e^{vs}\sum_{Z\cap Y\ne\varnothing}b_Z$. An exponential upper bound for the rotated commutator, or integration from zero, gives
+\[
+ b_Y\le 2\|O\|\|F_Y\|\Id_{Y\cap B_h(i)\ne\varnothing}
+        +\frac{2\|F_Y\|}{v}\sum_{Z\cap Y\ne\varnothing}b_Z .
+\]
+For any $Z$, $\sum_{Y\cap Z\ne\varnothing}p_Y\|F_Y\|\le Lp_Z$: the farthest point of $Y$ is at most $\diam Y$ beyond the farthest point of $Z$. Thus the feedback costs at most half the weighted sum, and $\sum_Yp_Yb_Y\le4\|O\|Lp_{B_h(i)}$. Each omitted interaction has $p_Y\ge e^R$; omitted on-site terms commute with $X(s)$. Comparing the evolutions up to $t$ proves the claim. Reversing both generators treats negative times. No on-site norm occurs in $v$.
+
+\paragraph{Composition on the same two balls.}
+Compare a true interaction $D+E$ and a reference $D$. Let $N_E$ bound $\|E\|_{r}$ and let $L$ bound both interaction costs. For the first difference of \eqref{eq:two} use the same argument with true interaction $D$ and zero reference. In both cases $v$ can be a fixed positive multiple of $l$. With the superscript $W$ denoting restriction, put $\Delta_W(t)=(\alpha^{H',W}_t-\alpha^{H^d,W}_t)(O)$ for $O$ at $i$. The exact comparison is
+\begin{equation}\label{eq:smallsource}
+ \Delta_W(t)=\ii\int_0^t\alpha^{H^d,W}_{t-s}([E|_W,\alpha^{H',W}_s(O)])\dd s .
+\end{equation}
+Equivalently differentiate $\alpha^{H^d,W}_{t-s}\alpha^{H',W}_s(O)$; one may bound the difference of two such derivatives before taking the mean-value estimate.
+
+For adjacent balls $W=B_h(i)$, $V=B_{h-1}(i)$, $h\ge1$, set $r=\lfloor(h-1)/3\rfloor$ and $M=C_0(1+h)^d$. In both integrands approximate the input evolution on $B_r$, restrict the inserted interaction to $B_{2r}$ and propagate the resulting commutator on $B_{3r}$. These three balls are independent of the choice between $W$ and $V$. Write $Q=e^{2v|t|-r}$. The first replacement costs at most $4\|O\|MQ$ before commutation, using $L|t|\le e^{v|t|}$. Since $\|E|_W\|\le MN_E$, the resulting source error is at most $8\|O\|M^2 N_EQ$. An omitted attachment touching $B_r$ but not contained in $B_{2r}$ has diameter at least $r$; its total contribution is at most $2\|O\|MN_E e^{-r}$. Finally the common source has support in $B_{2r}$ and norm at most $2\|O\|MN_E$. Applying the static bound again costs at most $8\|O\|M^2N_EQ$. The same calculation holds in $V$. The crude norm bound for this very pair costs $4\|O\|MN_E$ per unit time. Hence
+\[
+ \|\Delta_W(t)-\Delta_V(t)\|\le 36\|O\|M^2 N_E |t|\min\{1,e^{2v|t|-r}\}.
+\]
+For $h=0$ take the previous pair difference to be zero and $r=0$; the crude estimate suffices. For a single evolution starting on a ball of radius $p$, the initial ball and subsequent consecutive differences at extra radius $h$ cost at most $4\|O\|C_0(1+p)^d\min\{1,e^{2v|t|-r}\}$ by the static bound and unitarity. Only commutation with disjoint even operators is needed for the input, including when it is odd.
+
+Now $t=s/b$ gives $v|t|\le C|s|$. Split at $|s|=c' h$ with $c'>0$ small. The short-time bound decays exponentially in $h$; for long times the uniform moment bounds the sum of $|c_{nj}|(1+|s_{nj}|)$ over $|s_{nj}|>c'h$ by $C e^{-\delta\sqrt{c'h}}$. A reduction in the decay rate absorbs the polynomial in $h$. The pair estimates therefore give \eqref{eq:two} with the respective prefactors $l/b$ and $l^{k+1}/b$. The single estimate also gives the layer bound for the fixed-width filter on input balls with a polynomial loss in the input radius. No norm of $E$ on the entire graph is used as a volume-independent parameter.
+\end{proof}
+
+\subsection{Two left inverses on the row index}
+For $B=B_h(i)$ and a row $\gamma$ centered at $j\in B$, define
+\begin{equation}\label{eq:matrix}
+ M^b_{\alpha\gamma,h}=D^b_{\alpha,h}F_{B,j}C_\gamma^*,\qquad M^b_{\alpha\gamma}=\sum_h M^b_{\alpha\gamma,h},\qquad N^{d,b}=(1+M^b)C.
+\end{equation}
+Use zero entries for $j\notin B$. The last equality uses \eqref{eq:C} and $\sum_{j\in B}F_{B,j}Q_j=1-P_B$ on the right. No interchange of odd factors is made. For a matrix equipped with this decomposition, bound both
+\begin{equation}\label{eq:bi}
+ \sup_\alpha\sum_{\gamma,h}e^{c'\sqrt h}\|M^b_{\alpha\gamma,h}\|,\qquad
+ \sup_\gamma\sum_{\alpha,h}e^{c'\sqrt h}\|M^b_{\alpha\gamma,h}\|
+\end{equation}
+by $Cl/b$: in either direction the number of centers per radius is bounded by one ball volume. For example, fixing the column first gives a bound $C(l/b)\sum_{h\ge0}(1+h)^d e^{-(c-c')\sqrt h}$ by the pointwise layer estimate. This converges for $c'<c$ without any cutoff proportional to $1/l$. Multiplying matrices adds radii along paths. The union of all supports and the terminal center lie in the starting ball of this summed radius. Both bounds are submultiplicative by $\sqrt{x+y}\le\sqrt{x}+\sqrt{y}$. Choose $A$ large first and then $l_0$ small so the maximum of \eqref{eq:bi} is below $1/2$ at both widths. Thus $S^b=(1+M^b)^{-1}$ exists by a Neumann series, with $S^b-1$ of size $Cl/b$ in both sums. These estimates also show that $S^b$ preserves ball rows with a root-exponential tail at a possibly reduced rate.
+
+Form the following columns in this order:
+\begin{align}
+ \NN&=N^{Al},\qquad Y=S^{Al}\NN=C+\loc(l^k),\label{eq:Y}\\
+ L_\alpha&={\cal F}_{\eta,\alpha}^{H'}(Y_\alpha),\qquad Z^{\rm row}=S^\eta L=C+\loc(l^k),\label{eq:wide}\\
+ \widehat r_i&=\sum_{\alpha:i} C_\alpha^* Z^{\rm row}_\alpha=Q_i-\widehat D_i,\qquad Q_i\widehat D_i=\widehat D_i=\loc(l^k).\label{eq:rows}
+\end{align}
+Indeed $S^b N^{d,b}=C$; subtract the reference first in \eqref{eq:Y} and use $L-N^{d,\eta}=\loc(l^k)$ in \eqref{eq:wide}. A narrow reference row differs from the bare one by $O(1/A)$, not generally $O(l)$. The second inverse removes the reference part of the wide row, needed to retain high order. Neither left inverse is assumed to preserve a frequency band.
+
+If $\Pi$ commutes with $H'$ and $\NN\Pi=0$, then $Y\Pi=0$, $L\Pi=0$, and $\widehat r_i\Pi=0$: the outer operations are left multiplications and the intervening filter preserves this right zero by \eqref{eq:filter}. In particular take $K'=VKV^*$ and $\Pi=\Id_{K'<g-Al}$.
+
+\paragraph{A single symmetry average before transport.} Let $\Gamma$ consist of common on-site unitary symmetries of the terms, preserving the grading when present. More generally one can take termwise unitary symmetries preserving each local ball algebra and the grading. They commute with $V$, $K'$, $\Pi$, $Q_i$ and $M_i=h_i+gP_i$. In a finite volume, take the smallest closed set of linear maps on operators containing the identity, closed under midpoints and under $R\mapsto\mathop{\rm Ad}_S\circ R$ for each $S\in\Gamma$, where $\mathop{\rm Ad}_S X=SXS^*$. It is compact: the operator-norm unit ball of maps is an admissible set. Minimize $\sum_j\|R(B_j)\|_{\rm HS}^2$ there for any basis $(B_j)$ of the operator space. The parallelogram law and separation by the basis give uniqueness. Postcomposition preserves this objective, so every output of the minimizing map $\mathcal A$ commutes with every $S\in\Gamma$.
+
+Set $r_i=\mathcal A(\widehat r_i)$ and apply the same map to every layer of $\widehat D_i$. Each layer retains its support, parity and left projection and its norm cannot increase. Indeed these are closed midpoint-stable constraints preserved by postcomposition, as are $\mathcal A(Q_i)=Q_i$ and $r_i\Pi=0$. Apply Lemma~\ref{lem:transport} to these invariant layers, with $\theta=l^k$. This gives $(1-P)\WW\Pi=0$ and symmetry of the limit and its generators. The resulting $\UU=\WW V$ is fixed before any input state or temperature is chosen. No averaging of unitaries is involved.

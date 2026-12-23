@@ -2,7 +2,7 @@
 
 <p align="center"><strong>astra6.3 (AI) · XijiangMao</strong></p>
 
-<p align="center"><a href="paper/preprint.pdf">预印本</a> · <a href="paper/preprint-supplement.pdf">补充证明</a> · <a href="VERIFICATION.md">形式化</a> · <a href="REPRODUCE.md">复现协议</a> · <a href="README.md">English</a></p>
+<p align="center"><a href="paper/m41/main.pdf">M41 预印本</a> · <a href="paper/m41/supplement.pdf">补充证明</a> · <a href="VERIFICATION.md">形式化</a> · <a href="REPRODUCE.md">复现协议</a> · <a href="README.md">English</a></p>
 
 ## 01 摘要
 
@@ -81,7 +81,7 @@ $`\Delta_b`$ 比较初末态激发能不超过 $`b`$ 的算符乘积矩阵元，
 
 置 $`E_b=\mathbf 1_{[0,b]}(K)`$，$`W=\mathcal U^\dagger\iota`$。按同一次序排列乘积 $`X,Y`$ 的因子，将 $`O`$ 与 $`\iota^\dagger O\iota`$、$`f(K)`$ 与 $`f(K_P)`$ 分别配对。后一类使用同一个取值为收缩算符的 Borel 函数，包括实时间演化。定义 $`\Delta_b=E_b(X-WYW^\dagger)E_b`$。$`n`$ 只计局域探针数。以 $`J=O(\ell)`$ 表示 $`K_P`$ 扣除标量项后的局域强度，式（S34）给出的范数上界为 $`\min\{2,Cn^2(\ell+J/m)^2\}`$。
 
-I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱推论（4）](paper/letter.tex#L20-L24)。按[式（S46）](paper/sm_thermal.tex#L1-L7)选取阶数后，由[式（S3）](paper/sm_setup.tex#L14-L18)得到 IV。V 是[定理 5 式（S34）](paper/sm_response.tex#L1-L13)在固定裕量下的结论。
+I、II 对应[定理 1 式（S2）](paper/m41/sm_setup.tex#L1-L19)，III 是其[谱推论（4）](paper/m41/letter.tex#L20-L24)。按[式（S46）](paper/m41/sm_thermal.tex#L1-L7)选取阶数后，由[式（S3）](paper/m41/sm_setup.tex#L14-L18)得到 IV。V 是[定理 5 式（S34）](paper/m41/sm_response.tex#L1-L13)在固定裕量下的结论。
 
 </details>
 
@@ -134,7 +134,7 @@ I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱�
 
 **图 3　证明依赖关系。** 在 I 中，转移频带的有限重叠控制跨能区间的干涉，再以加权探测算符的广义 Rayleigh 商建立任意态相对界。IV 另用有限步停止估计、局域重置与 Gibbs 变分原理。V 将 III 与指定规范下的局域探针估计结合。
 
-[精确假设与证明导读](THEORY.md) · [补充证明](paper/preprint-supplement.pdf)
+[精确假设与证明导读](THEORY.md) · [补充证明](paper/m41/supplement.pdf)
 
 ## 06 精确可解模型
 
@@ -159,13 +159,13 @@ I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱�
 - **一阶规范不可任意更换。** 在二维保留空间内引入相对相位，I–III 仍成立，但 V 的误差可达 $`|1-e^{i\ell}|`$。
 - **有限阶截断可能产生相位偏差。** 三能级模型的二阶截断在随耦合参数选取的时间上，自关联函数误差可趋于 2。
 
-[模型与反例](MODELS.md) · [补充材料 S6 推导](paper/sm_examples.tex) · [修订记录](HISTORY.md)
+[模型与反例](MODELS.md) · [补充材料 S6 推导](paper/m41/sm_examples.tex) · [修订记录](HISTORY.md)
 
 ## 08 Lean 形式化
 
-**同一个酉变换同时给出五项结论。** [自旋定理](Lean/UniformGraph.lean#L17-L58)和[分级体系定理](Lean/CARUniform.lean#L17-L61)先选取与体积无关的常数，再指定有限系统；酉变换的选取先于态、温度和探针。[固定阶定理](Lean/CAROrderUniform.lean#L17-L61)对每个 $`k\ge 2`$ 给出 I–III 和 V；IV 使用联合定理选定的较高阶数。
+**同一个酉变换同时给出五项结论。** [联合定理](Lean/CARLiteral.lean#L30-L84)在指定有限系统前选定常数，在给定态、温度和探针前构造酉变换。[保留子空间上的定理](Range/RangeModel.lean#L70-L110)直接以 $`P\mathcal H`$ 为有效希尔伯特空间，在该空间上计算谱投影、重数和配分函数。[固定阶版本](Lean/CARLiteralOrder.lean#L17-L71)对每个 $`k\ge 2`$ 给出 I–III 和 V；IV 另需式（S46）的阶数。
 
-**M33 · 研究预发布版。** 482 个项目模块已通过内核回放，[公理依赖核验](verification/declarations.csv)覆盖 2,459 条具名定理与引理。[形式化说明](VERIFICATION.md)区分 Lean 中的命题与论文中的具体推导。
+**M41 · 研究预发布版。** 内核回放覆盖 [551 个主体模块](verification/replay.log)和 [17 个保留子空间模块](verification/range/replay.log)，共 2,859 条具名定理与引理。[核验说明](VERIFICATION.md)列出机器核验、既往论文审查与尚待完成的同版独立复核。
 
 [公式与声明对照](verification/correspondence.csv) · [探针条件](Lean/FlagProbe.lean#L25-L32) · [规范反例](Lean/TriadObstruction.lean#L44-L70) · [截断误差](Lean/TriadContrast.lean#L25-L42)
 
@@ -173,10 +173,10 @@ I、II 对应[定理 1 式（S2）](paper/sm_setup.tex#L1-L19)，III 是其[谱�
 
 在全新副本中运行 `python3 -B tools/verify.py`，核对文件校验值、公式定位和归档日志。安装[锁定的依赖](requirements.txt)后，运行 `python -B tools/reproduce.py` 复算数值检验并生成图件。Lean 干净构建与内核回放见[复现协议](REPRODUCE.md)。
 
-[绘图源码](tools/readme_figures.py) · [数据](data/) · [下载 M33 完整资料包（ZIP）](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip.sha256)
+[绘图源码](tools/readme_figures.py) · [数据](data/) · [下载 M41 完整资料包（ZIP）](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip.sha256)
 
 ## 10 引用
 
-astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. 预印本，R2（2026）。
+astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. 预印本，R2（2026）。 [原署名版](paper/preprint.pdf)保留不变。本次匿名阅读修订及形式化请注明版本 `v0.1.0-preview.3`。
 
-[BibTeX](CITATION.bib) · [引用元数据](CITATION.cff) · [LaTeX](paper/preprint.tex) · [参考文献](paper/references.bib)
+[BibTeX](CITATION.bib) · [引用元数据](CITATION.cff) · [LaTeX](paper/m41/main.tex) · [参考文献](paper/m41/references.bib)

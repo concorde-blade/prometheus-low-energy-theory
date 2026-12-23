@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and replay the R2-M33 Lean project, checking its explicit declarations."""
+"""Build and replay the M41 core and its range add-on, checking its explicit declarations."""
 import argparse, csv, hashlib, json, os, re, shutil, subprocess, sys, tomllib
 from pathlib import Path
 
@@ -66,7 +66,7 @@ def check_logs(folder, mods, catalog, fresh=False):
             require(re.search(r'Built ' + re.escape(mod) + r'\b', build), 'fresh build of '+mod)
     text = (folder / 'signatures.log').read_text()
     require(not re.search(r'\bsorryAx\b|(^|: )(error|warning)(\(|:)', text, re.M), 'Lean diagnostics')
-    ax = re.findall(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)$",text,re.M)
+    ax = re.findall(r"^'(.+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)$",text,re.M)
     require(len(ax) == len(catalog), 'printed axiom count')
     for (q, names), row in zip(ax, catalog):
         actual = set(names.split(', ')) if names else set()
@@ -74,11 +74,12 @@ def check_logs(folder, mods, catalog, fresh=False):
         prefix = '_private.' + Path(row['module_file']).stem + '.0.' if row['visibility']=='private' else ''
         require(q == prefix + row['declaration'] and actual == expected and actual <= ALLOWED, q)
     replay = (folder / 'replay.log').read_text()
-    require(sorted(re.findall(r'^replaying (\S+)', replay,re.M)) == sorted(mods), 'kernel replay inventory')
+    require(replay.splitlines() == [verb + m for m in mods for verb in ('replaying ', 'checked ')], 'kernel replay inventory')
     print('Checked',len(catalog),'named declarations and',len(mods),'project modules in',folder.name)
 
 
 def run():
+    require(__debug__, 'run with assertions enabled')
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--fetch',action='store_true',help='obtain the pinned public dependencies and Mathlib cache via Lake')
     args = cli.parse_args()
@@ -86,7 +87,7 @@ def run():
     stage = ROOT / 'work' / 'lean-replay'
     stage.mkdir(parents=True, exist_ok=True)
     require(not (stage / '.lake/build').exists(), 'use a fresh checkout (work/lean-replay/.lake/build exists)')
-    for p in [*files, ARCHIVE / 'Audit.lean']:
+    for p in [*files, ARCHIVE / 'Audit.lean', ARCHIVE / 'ReplayRoots.lean']:
         shutil.copyfile(p, stage / p.name)
     env = dict(os.environ, GIT_TERMINAL_PROMPT='0')
     env.setdefault('LEAN_NUM_THREADS','2')
@@ -105,12 +106,15 @@ def run():
         require(pkg.is_dir(), 'preload the pinned packages or pass --fetch')
         head = subprocess.check_output(['git','rev-parse','HEAD'], cwd=pkg, text=True).strip()
         require(head == dep['rev'], 'revision of '+dep['name'])
+    version = subprocess.check_output(['lean','--version'], cwd=stage, env=env, text=True)
+    require('version 4.37.1,' in version, 'Lean version')
     command('build.log','lake','--no-cache','build','Checks')
     command('signatures.log','lake','env','lean','-DwarningAsError=true','Audit.lean')
-    command('replay.log','lake','env','leanchecker','--verbose',*mods)
+    command('replay.log','lake','env','lean','-j2','-DwarningAsError=true','ReplayRoots.lean')
     for p in files:
         require(digest(stage/p.name)==digest(p),p.name)
     check_logs(stage, mods, catalog, fresh=True)
+    subprocess.run([sys.executable, '-B', str(ROOT/'tools/build_range.py')], cwd=ROOT, env=env, check=True)
     print('Project modules only; hypotheses, imported dependencies and manuscript correspondence require separate review.')
 
 

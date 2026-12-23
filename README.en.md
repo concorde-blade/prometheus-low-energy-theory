@@ -2,7 +2,7 @@
 
 <p align="center"><strong>astra6.3 (AI) · XijiangMao</strong></p>
 
-<p align="center"><a href="paper/preprint.pdf">Preprint</a> · <a href="paper/preprint-supplement.pdf">Supplement</a> · <a href="VERIFICATION.md">Formalization</a> · <a href="REPRODUCE.md">Reproduction</a> · <a href="README.zh-CN.md">中文</a></p>
+<p align="center"><a href="paper/m41/main.pdf">M41 preprint</a> · <a href="paper/m41/supplement.pdf">Supplement</a> · <a href="VERIFICATION.md">Formalization</a> · <a href="REPRODUCE.md">Reproduction</a> · <a href="README.zh-CN.md">中文</a></p>
 
 ## 01 Abstract
 
@@ -81,7 +81,7 @@ $`\Delta_b`$ compares products between states of excitation energy at most $`b`$
 
 Put $`E_b=\mathbf 1_{[0,b]}(K)`$ and $`W=\mathcal U^\dagger\iota`$. In $`X,Y`$ pair $`O`$ with $`\iota^\dagger O\iota`$ and $`f(K)`$ with $`f(K_P)`$ in the same order. The latter pairs use the same contractive Borel function and include real-time evolution. Then $`\Delta_b=E_b(X-WYW^\dagger)E_b`$. Only local probes contribute to $`n`$. For local strength $`J=O(\ell)`$ of $`K_P`$ modulo scalars, (S34) bounds the norm by $`\min\{2,Cn^2(\ell+J/m)^2\}`$.
 
-I and II are [Theorem 1, (S2)](paper/sm_setup.tex#L1-L19); III is its [spectral corollary, (4)](paper/letter.tex#L20-L24). IV follows from [(S3)](paper/sm_setup.tex#L14-L18) at the order [(S46)](paper/sm_thermal.tex#L1-L7). V specializes [Theorem 5, (S34)](paper/sm_response.tex#L1-L13).
+I and II are [Theorem 1, (S2)](paper/m41/sm_setup.tex#L1-L19); III is its [spectral corollary, (4)](paper/m41/letter.tex#L20-L24). IV follows from [(S3)](paper/m41/sm_setup.tex#L14-L18) at the order [(S46)](paper/m41/sm_thermal.tex#L1-L7). V specializes [Theorem 5, (S34)](paper/m41/sm_response.tex#L1-L13).
 
 </details>
 
@@ -134,7 +134,7 @@ The exact dynamics after the local pre-rotation $`V`$ include the remainder. For
 
 **Figure 3. Proof dependencies.** For I, finite overlap of transfer bands controls interference between energy intervals. A generalized Rayleigh quotient for the weighted detector gives the all-state bound. IV instead uses finite stopping, a local reset and the Gibbs variational principle. V combines III with local probe estimates in the specified gauge.
 
-[Proof guide and precise hypotheses](THEORY.en.md) · [Supplementary proofs](paper/preprint-supplement.pdf)
+[Proof guide and precise hypotheses](THEORY.en.md) · [Supplementary proofs](paper/m41/supplement.pdf)
 
 ## 06 Exactly solvable models
 
@@ -159,13 +159,13 @@ The exact dynamics after the local pre-rotation $`V`$ include the remainder. For
 - **The gauge matters.** A phase inside a two-dimensional retained space preserves I–III but can give an error $`|1-e^{i\ell}|`$ in V.
 - **Finite-order dynamics can dephase.** In a three-level model the autocorrelation error of a second-order truncation approaches two at a coupling-dependent time.
 
-[Models and counterexamples](MODELS.md) · [Derivations, SM S6](paper/sm_examples.tex) · [Revision history](HISTORY.md)
+[Models and counterexamples](MODELS.md) · [Derivations, SM S6](paper/m41/sm_examples.tex) · [Revision history](HISTORY.md)
 
 ## 08 Lean formalization
 
-**One unitary for all five results.** The [spin theorem](Lean/UniformGraph.lean#L17-L58) and the [graded theorem](Lean/CARUniform.lean#L17-L61) choose the constants before the finite system and the unitary before the state, temperature and probes. The [fixed-order theorem](Lean/CAROrderUniform.lean#L17-L61) gives I–III and V for each $`k\ge 2`$; IV uses the higher order selected in the joint theorem.
+**One unitary for all five results.** The [joint theorem](Lean/CARLiteral.lean#L30-L84) fixes the constants before the finite system and the unitary before the state, temperature and probes. The [retained-space theorem](Range/RangeModel.lean#L70-L110) computes spectral projections, multiplicities and the partition function directly on $`P\mathcal H`$. The [fixed-order theorem](Lean/CARLiteralOrder.lean#L17-L71) gives I–III and V for each $`k\ge 2`$; IV uses the higher order in (S46).
 
-**M33 · research preview.** Kernel replay covers 482 project modules. The [axiom audit](verification/declarations.csv) covers 2,459 named theorems and lemmas. The [verification guide](VERIFICATION.md) distinguishes the formal statements from the individual derivations in the paper.
+**M41 · research preview.** Kernel replay covers [551 core modules](verification/replay.log) and [17 retained-space modules](verification/range/replay.log), with 2,859 named theorems and lemmas. The [verification guide](VERIFICATION.md) separates machine checks, earlier manuscript review and the outstanding joint review.
 
 [Equation index](verification/correspondence.csv) · [Probe condition](Lean/FlagProbe.lean#L25-L32) · [Gauge obstruction](Lean/TriadObstruction.lean#L44-L70) · [Truncation error](Lean/TriadContrast.lean#L25-L42)
 
@@ -173,10 +173,10 @@ The exact dynamics after the local pre-rotation $`V`$ include the remainder. For
 
 From a fresh checkout, run `python3 -B tools/verify.py` to check hashes, equation references and archived logs. With the [pinned dependencies](requirements.txt), run `python -B tools/reproduce.py` to reproduce the numerical tests and figures. The [Lean protocol](REPRODUCE.md) covers a clean build and kernel replay.
 
-[Figure source](tools/readme_figures.py) · [Data](data/) · [Download M33 (ZIP)](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip.sha256)
+[Figure source](tools/readme_figures.py) · [Data](data/) · [Download M41 (ZIP)](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip) · [SHA-256](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip.sha256)
 
 ## 10 Citation
 
-astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. Preprint, R2 (2026).
+astra6.3 (AI) · XijiangMao. *Exact Low-Energy Effective Theory without a Many-Body Spectral Gap*. Preprint, R2 (2026). The [credited R2 edition](paper/preprint.pdf) is preserved. For the anonymous reading revision and formalization, specify `v0.1.0-preview.3`.
 
-[BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [LaTeX](paper/preprint.tex) · [References](paper/references.bib)
+[BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [LaTeX](paper/m41/main.tex) · [References](paper/m41/references.bib)

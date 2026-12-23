@@ -1,0 +1,15 @@
+{
+  "base_modules": 551,
+  "base_mode": "verified existing logs",
+  "modules": 17,
+  "source_lines": 1724,
+  "source_manifest_sha": "8cb17f84256f7cff639829a48820035dedf98ec9e4b552e119585e88285405ab",
+  "named": 129,
+  "proofs": 107,
+  "env_constants": 305,
+  "high_named": 116,
+  "low_named": 111,
+  "exit_records": 22,
+  "kernel_replay": 17,
+  "type_matches": 2
+}

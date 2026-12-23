@@ -24,3 +24,17 @@ pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode dressed-energy
 if command -v pdftocairo >/dev/null; then
   pdftocairo -png -singlefile -r 600 dressed-energy.pdf dressed-energy
 fi
+
+# Current reading revision. Keep the earlier R2 entry points above intact.
+mkdir -p "$build/m41"
+cp "$root"/paper/m41/*.tex "$root"/paper/m41/*.bib "$root"/paper/m41/chain.pdf "$build/m41/"
+cd "$build/m41"
+for doc in main supplement; do
+  pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode "$doc" > "$doc-pass1.log"
+  bibtex "$doc" > "$doc-bib.log"
+  for pass in 2 3; do
+    pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode "$doc" > "$doc-pass$pass.log"
+  done
+  if grep -Ei 'Overfull|Missing character|undefined|multiply defined' "$doc.log"; then exit 1; fi
+  printf 'Built work/paper/m41/%s.pdf\n' "$doc"
+done

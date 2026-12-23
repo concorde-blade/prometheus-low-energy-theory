@@ -1,0 +1,45 @@
+\section{An all-state estimate on the intermediate column}\label{sec:energy}
+We work directly in the $H'$ frame. This avoids comparing the dressed wide column to a separate variationally optimized detector. Only $L$ in \eqref{eq:wide} has to have both a fixed negative band and an $O(l)$ deviation from $C$.
+
+\begin{lemma}[A rough energy bound]\label{lem:rough}
+Let definite-parity rows $X_\alpha=\loc(z)$ have transfers in $[-b,-a_0]$ for a nonnegative Hamiltonian $K'$, with $0<a_0<b$ fixed. Then $\sum X_\alpha^*X_\alpha\le C z^2 K'$.
+\end{lemma}
+\begin{proof}
+The bound uses the energy-decreasing-operator argument of Refs.~\cite{Buchholz,BDN}, here in a finite inhomogeneous version. Write $B_X=\sum X_\alpha^*X_\alpha$ and $p_\alpha$ for the parity. The scalar matrix of norms of
+$X_\alpha X_\gamma^*-(-1)^{p_\alpha p_\gamma} X_\gamma^*X_\alpha$
+is symmetric with row sums at most $m=Cz^2$: truncate both rows at one third of their separation and sum the tails. At one site use bounded multiplicity. Expanding the square and interchanging the middle factors gives
+\begin{equation}\label{eq:rough}
+ \|B_Xv\|^2\le m\av{v,B_Xv}+\sum_\alpha\av{X_\alpha v,B_X X_\alpha v} .
+\end{equation}
+Indeed the main cross terms are signed inner products of $X_\gamma X_\alpha v$ and $X_\alpha X_\gamma v$, bounded by half the sum of the squared norms. With $A(t)=\|\Id_{K'\le t}B_X\Id_{K'\le t}\|$, apply \eqref{eq:rough} to unit vectors below the cutoff and use $\av{v,B_Xv}^2\le\|B_Xv\|^2$. Thus $A(t)\le m+A(t-a_0)$, with $A(t)=0$ for $t<a_0$. Finally split any vector into bands $[ja_0,(j+1)a_0)$. The first is killed. For $j\ge1$ the squared column norm on the $j$th piece is bounded by $m(j+1)$ times its squared norm. Outputs lie in $[ja_0-b,ja_0)$, of overlap at most $2+\lceil b/a_0\rceil$. Cauchy--Schwarz with this finite overlap yields the form bound. Simply applying the cutoff estimate to an arbitrary superposition would not suffice.
+\end{proof}
+
+Set $B=\sum_\alpha\nu_\alpha L_\alpha^*L_\alpha$, $w_\alpha=L_\alpha v$ and $d_2=\sum_\alpha\nu_\alpha^2\|w_\alpha\|^2$. We have $L-C=\loc(l)$ by \eqref{eq:two} and \eqref{eq:Y}. Furthermore,
+\begin{equation}\label{eq:error}
+ E_\alpha=[K',L_\alpha]+\nu_\alpha L_\alpha
+ ={\cal F}_{\eta,\alpha}^{H'}\big([H'-H_0,C_\alpha]+(\ad_{H'}+\nu_\alpha)(Y_\alpha-C_\alpha)\big)=\loc(l).
+\end{equation}
+Commutators of ball rows with $H_0$ here cost at most one ball volume per layer. The band is strictly negative, so Lemma~\ref{lem:rough} yields $\sum\|E_\alpha v\|^2\le Cl^2\av{v,K'v}$. For $B$ one needs a better constant. The same-site part of $\|Bv\|^2$ is bounded by $(1+Cl)d_2$ because the map $(z_\alpha)_{\alpha:i}\mapsto\sum C_\alpha^* z_\alpha$ has norm at most one. At distinct sites the graded commutators have row sum $O(l)$: subtract the bare ones, which vanish, and use the small tail in at least one factor. As in \eqref{eq:rough}, now weighting the terms by $\nu_\alpha\nu_\gamma$ and restoring nonnegative repeated-site terms to the last sum, we obtain
+\begin{equation}\label{eq:square}
+ \|Bv\|^2\le(1+Cl)d_2+\sum_\alpha\nu_\alpha\av{w_\alpha,Bw_\alpha} .
+\end{equation}
+If $B=0$ the required bound on $B$ holds with $t=0$, including if $K'=0$. Otherwise $B\ge0$ and $B$ kills $\ker K'$, since every row does. Thus $B$ has no off-diagonal block between this kernel and its complement. On the latter, nonzero finite-dimensional space $K'$ is positive definite. The least nonnegative $t$ with $B\le tK'$ is positive and attained: take a nonzero maximizing vector $v\perp\ker K'$, so $Bv=tK'v$ (diagonalize $K'^{-1/2}BK'^{-1/2}$ on this complement). Use $B\le tK'$ only on the right of \eqref{eq:square}. Substitution of $K'w_\alpha=L_\alpha K'v-\nu_\alpha w_\alpha+E_\alpha v$ gives
+\begin{equation}\label{eq:cancel}
+ \|Bv\|^2\le (1+Cl-t)d_2+t\Real\av{Bv,K'v}
+       +t\Real\sum_\alpha\nu_\alpha\av{w_\alpha,E_\alpha v} .
+\end{equation}
+The middle term equals the entire left side, not an approximation. Use $d_2\ge gt\av{v,K'v}>0$ and Cauchy--Schwarz to get $t\le1+Cl+Cl\sqrt{t}\le1+C'l$ after absorption. There is no uniform bound required on $K'^{-1/2}$. Finally $S^\eta-1$ costs $Cl$ in the $\nu$-weighted column norm by \eqref{eq:bi} and the scalar Schur test (pay $\sqrt{g_*/g}$ only on the difference). Here $M_i=h_i+gP_i\ge g$ as in Sec.~\ref{sec:transport}, unrelated to $M^b$. Since $M_i^{1/2} C_\alpha^*=\sqrt{\nu_\alpha}C_\alpha^*$,
+\begin{equation}\label{eq:finalcost}
+ \sum_i\|M_i^{1/2}\widehat r_i v\|^2\le\sum_\alpha\nu_\alpha\|Z^{\rm row}_\alpha v\|^2\le(1+Cl)\av{v,Bv} .
+\end{equation}
+The resulting bound by $(1+Cl)\av{v,K'v}$ holds also for $r_i$ in place of $\widehat r_i$. Impose it simultaneously for all $v$ on maps $R$ acting on the rows. This constraint is closed and midpoint-stable by convexity of squared norms. Postcomposition by $\mathop{\rm Ad}_S$ just tests the bound at $S^*v$, since $S$ commutes with $M_i$ and $K'$. No invariance of $B$ is needed. Equation~\eqref{eq:global} and conjugation back by $V$ prove the relative bound in \eqref{eq:theorem}. As a check on the logic, $K'=\mathrm{diag}(0,1,2)$ and $B=0\oplus\left(\begin{smallmatrix}1&1\\1&1\end{smallmatrix}\right)$ obey all cutoff estimates $A(t)\le t$ for $t\ge0$, but their best relative constant is $3/2$.
+
+\paragraph{Why the energy comparison is one-sided.}
+For a frustration-free $H_{\rm ref}$, Nachtergaele, Sims, and Young~\cite[Theorem~3.8, Eqs.~(3.31)--(3.33)]{NSYII} obtain $-c_{\rm rel} H_{\rm ref}\le V_\Lambda\le c_{\rm rel} H_{\rm ref}$ under their local gap and separating partition hypotheses when each anchored term of $V_\Lambda$ annihilates the ground space on its supporting ball. In their stability proof this condition is established for a component $V^{(2)}(s)$ of the transformed perturbation, not imposed on every bare term~\cite[Theorem~5.3(ii) and Eq.~(6.21)]{NSYII}.
+
+In the product setting of \eqref{eq:model}, if $T_XP_X=0$ for all $X$, self-adjointness gives
+\[
+ \pm T_X\le\|T_X\|(1-P_X)\le\|T_X\|\sum_{i\in X}Q_i,
+ \qquad \pm T\le (J_*/g)H_0 .
+\]
+Thus for $lJ_*<g$ the ground energy is zero and $(1-lJ_*/g)H_0\le K\le(1+lJ_*/g)H_0$. In contrast, $[D_X,P_X]=0$ in \eqref{eq:normal} allows $P_XD_XP_X$ to be nonscalar. On one site take $H_0=\operatorname{diag}(0,0,g)$ and $T=\operatorname{diag}(0,1,0)$. For sufficiently small $\lambda>0$, $K=H$ and $\UU=1$ satisfies both assertions in \eqref{eq:theorem}. No unitary $U$ and finite $c>0$ can satisfy $K\le c U^*H_0U$: positivity would imply $U^*\ker H_0\subseteq\ker K$, whereas $\dim\ker H_0=2$ and $\dim\ker K=1$.

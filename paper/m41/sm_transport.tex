@@ -1,0 +1,71 @@
+\section{One rotation for a column of local constraints}\label{sec:transport}
+This step uses no spectral information. In the direct sum of site copies of the many-body Hilbert space put $M_i=h_i+gP_i$ and $\|z\|_M^2=\sum_i\av{z_i,M_i z_i}$. Write $\widehat U$ for application of $U$ to every component.
+\begin{lemma}[Constraint transport]\label{lem:transport}
+Let $r_i=Q_i-D_i$, $D_i=Q_iD_i=\loc(\theta)$ be even, with common uniform tail constants. For sufficiently small $\theta$ there is a single unitary $\WW$ such that
+\begin{align}
+ \WW^*H_0\WW&\le(1+C\theta)\sum_i r_i^*M_i r_i,\label{eq:global}\\
+ Q_j\WW&=\sum_{d(i,j)\le C R_n}B_{ji}^{(n)}r_i+E_j^{(n)},\qquad
+ \|B_{ji}^{(n)}\|\le C,\quad \|E_j^{(n)}\|\le C\theta e^{-u_n/2}.\label{eq:stop}
+\end{align}
+Here $R_n=R_0 M_0^n$, $u_n=b_0(3/2)^n$, $M_0=2^{14}$. Its generators have integrated norm \eqref{eq:localnorm} at most $C\theta$ for some $\xi>0$. It preserves symmetries respected by the layers and the $h_i$.
+\end{lemma}
+\begin{proof}
+\emph{The fiberwise projection.} Left multiply each layer of $D_i$ by $Q_i$. At a step of the iteration set
+\[
+ T_D(s)=\sup_i\sum_{h\ge s}\|D_{i,h}\|,\quad \eps=T_D(0),\quad R\in4\mathbb N,\quad X_i=B_{2R}(i),\quad Z_i=\sum_{h\le R/4}D_{i,h} .
+\]
+On each joint energy fiber of all $h_i$, join positive-energy sites within distance $R$. Keep each component of diameter at most $R$ as a cluster; split each larger component into singletons. For $i,j$ in the same cluster $C$ set
+\begin{equation}\label{eq:weight}
+ W_{ji}=h_i\Big/\sum_{k\in C}h_k
+\end{equation}
+on that fiber, and set all other entries to zero. This is the orthogonal projection onto constant rows in each cluster for the $M$ metric, zero on good sites. In particular $WQ=Q$ as columns, $W^2=W$, $W^*M=MW$ and $\|W\|_M\le1$. Using ordinary averages could cost a fixed factor at every step. The cluster of $i$ is decidable in $X_i$: if a chain starting at $i$ exits $B_R(i)$, the first exit lies in $X_i$ and forces splitting. Otherwise its entire component and diameter are locally visible. Thus $W_{ji}$ is supported in $X_i$ and vanishes for $d(i,j)>R$.
+
+\emph{One exact step.} Define $A_i=W_{ii} Z_iP_{X_i}$, $J_i=A_i^*-A_i$, $J=\sum_iJ_i$. The output of $Z_iP_{X_i}$ has a bad site at $i$ and any other bad sites inside $X_i$ are within $R/4$ of $i$. They form one cluster isolated from the exterior. Consequently, for $j\in X_i$,
+\[
+ Q_jA_i=W_{ji}Z_iP_{X_i},\qquad Q_jA_i^*=A_iQ_j=0 .
+\]
+For $j\notin X_i$ the commutator vanishes. Let $F_{X,k}=Q_k(\sum_{v\in X}Q_v)^+$; the superscript $+$ denotes the inverse off the kernel and zero on it. Then $1-P_X=\sum_{k\in X}F_{X,k}Q_k$. Substituting $Q_k=r_k+D_k$ on the right, without commuting any $D_k$ through a projection, gives
+\begin{align}
+ Q_j+[Q_j,J]&=L_j+((W+B)r)_j,\label{eq:identity}\\
+ L_j&=\sum_{i:j\in X_i}\left(W_{ji}(D_i-Z_i)-A_i^*D_j+W_{ji}Z_i\sum_{k\in X_i} F_{X_i,k}D_k\right),\notag\\
+ (Bz)_j&=\sum_{i:j\in X_i}\left(-A_i^*z_j+W_{ji}Z_i\sum_{k\in X_i} F_{X_i,k}z_k\right).\notag
+\end{align}
+Indeed the two terms of $[Q_j,J_i]$ are $-A_i^*Q_j-W_{ji}Z_iP_{X_i}$. Expand $e^{-J}Q_je^J$ to first order, put $I_j=[[Q_j,J],J]$, and multiply on the left by $Q_je^J$. This yields
+\begin{align}
+ D'_j&=Q_j\left(e^J L_j e^{-J}+\int_0^1(1-t)e^{(1-t)J} I_j e^{-(1-t)J}\dd t\right),\label{eq:newD}\\
+ ((Q_j-D'_j)e^Jv)_j&=\mathcal M(r_i v)_i,\qquad
+ \mathcal M=\mathrm{diag}(Q_j)\widehat{e^J}(W+B).\label{eq:step}
+\end{align}
+All new layers can again be left multiplied by $Q_j$. Both row and column sums of the entry norms of $B$ are bounded by $CR^{2d}\eps$: for the second term choose $i$ and then $k$ from $j$, or $i$ and then $j$ from $k$. The first term is diagonal. Apply the scalar Schur test to $B$ alone, paying $\sqrt{g_*/g}$ there. The lift obeys $\|e^{-J}M_i e^J-M_i\|\le\|[M_i,J]\|\le CR^d\eps$, since only balls covering $i$ contribute. Thus, for $CR^a\eps\le1$, with a sufficiently large fixed $a$,
+\begin{equation}\label{eq:stepnorm}
+ \|\mathcal M\|_M\le1+CR^a\eps,\qquad \mathcal M_{ji}=0\quad(d(i,j)>4R).
+\end{equation}
+The second property concerns column indices, not the spatial support of the coefficient operator.
+
+\emph{Tail recursion.} For $u\ge1$ and $CR^a\eps e^{u/4}\le1$ the following bounds hold for a single common decomposition:
+\begin{align}
+ \eps'&\le CR^a[\eps^2+T_D(R/4)],\label{eq:small}\\
+ T_{D'}(r)&\le Cr^a[T_D(r/4)+\eps e^{-ur/(64R)}],\qquad r\ge120R.\label{eq:tail}
+\end{align}
+Here and below one can take $a=20(d+1)$. Indeed $I_j$ has radius at most $8R$ and norm at most $CR^{2d}\eps^2$ by two contacts. The terms in $L_j$ involve at most one untruncated factor, at distance at most $4R$ from $j$; their sizes sum to at most $CR^{2d}(T_D(R/4)+\eps^2)$. At pre-conjugation radius $h\ge r/3$ their total is at most $CR^{2d}T_D(r/4)$, since $r/3-4R\ge r/4$. At smaller radii it is at most $CR^{2d}\eps$. These statements use ball labels (assign radius $s+4R$ to a layer labeled $s$), not minimal supports.
+
+For a layer of radius $h$ truncate the conjugation first at thickness $s_0=\max(h,16R)$, and then take differences at doubled thicknesses. Equation~\eqref{eq:LR} with $w(s)=us/(16R)$ applies since $I\le CR^{2d}\eps e^{u/4}\le1$. The first contribution costs at most one times the layer norm. Each difference from $s$ to $2s$ costs at most $C(1+h)^d e^{-us/(16R)}$ times this norm and has radius at most $h+2s$. The total multiplier is at most $CR^d$, including $h\gg R$, by $s_0\ge h$. For $h<r/3$ the initial radius $h+s_0$ is less than $r$ and only $s>r/3$ can contribute. The dyadic tail then costs at most $Cr^d e^{-ur/(48R)}$. Combining the two ranges proves \eqref{eq:small} and \eqref{eq:tail}, including the integral in \eqref{eq:newD}.
+
+\emph{Closing the induction.} Put $q=3/2$, $M_0=16384$ and $\delta=C_*\theta\le1$. We claim
+\begin{equation}\label{eq:ind}
+ \eps_n\le\delta e^{-u_n},\qquad T_n(r)\le\delta e^{-12u_n\sqrt{r/R_n}}\quad(r\ge R_n/8).
+\end{equation}
+For $s=r/R_n\ge M_0/8=2048$ we have
+\[
+ \min(6\sqrt{s},s/64)-18\sqrt{s/M_0}\ge \tfrac12\sqrt{s}.
+\]
+The next tail in \eqref{eq:tail}, divided by its target, is thus bounded by $2C(R_ns)^a e^{-u_n\sqrt{s}/2}$. There is no tail claim here at fixed $r$ as $n\to\infty$: we only use this recursion at $r\ge R_{n+1}/8$. At the smaller radius in \eqref{eq:small}, \eqref{eq:ind} gives $T_n(R_n/4)\le\delta e^{-6u_n}$. The next size in \eqref{eq:small}, divided by its target, is at most $2CR_n^a e^{-u_n/2}$. The step smallness condition is implied by $CR_n^a e^{-3u_n/4}\le1$. These all hold with $b_0=B(1+\log R_0)$ for a sufficiently large fixed $B$: $\sup_n(n+1)/q^n<\infty$ and $\log s/\sqrt{s}$ is bounded on $[2048,\infty)$. Now enlarge $R_0\in4\mathbb N$ so $12b_0/\sqrt{R_0}$ is below the input tail rate, take $C_*$ larger than the initial size constant times $e^{b_0}$, then restrict $\theta$. In particular the scale ratio $M_0$ is independent of the input rate.
+
+\emph{Order of the limits.} Write $U_n=e^{J^{(n-1)}}\cdots e^{J^{(0)}}$. For $0<\xi<\log q/\log M_0$,
+\begin{equation}\label{eq:summable}
+ \sum_n R_n^b e^{c R_n^\xi}\eps_n\le C_b\theta
+\end{equation}
+for any fixed power $b$ and fixed $c>0$, since $R_n^\xi/u_n=(R_0^\xi/b_0)(M_0^\xi/q)^n\to0$. Thus the integrated weighted contact norm of the flow is $O(\theta)$, and \eqref{eq:LR} applies uniformly to both directions. For each fixed finite graph, $\sum_n\|J^{(n)}\|\le2N\sum_n\eps_n<\infty$, so the product converges in norm to a unitary $\WW$. We do not claim norm convergence uniform in $N$ of these global products. The product $\mathcal L_n=\mathcal M_{n-1}\cdots\mathcal M_0$ has $M$ norm at most $\exp(C\sum_n R_n^a\eps_n)\le1+C'\theta$. In \eqref{eq:step} iterated $n$ times, replacing the last constraint by $Q_j$ costs at most $\sqrt{Ng_*}\eps_n\|v\|$ in column norm, which tends to zero at fixed $N$. Since $\|(Q_i v)_i\|_M^2=\av{v,H_0v}$ we get \eqref{eq:global} with uniform constants.
+
+For \eqref{eq:stop}, $\mathcal L_n$ has bandwidth at most $4\sum_{m<n}R_m$ and entries of norm at most $\sqrt{g_*/g}\|\mathcal L_n\|_M$. Left multiply by $\WW U_n^*$ and commute the remaining rotations through $Q_j$. Telescoping the commutators costs at most $C\sum_{m\ge n}R_m^d\eps_m\le C\theta e^{-u_n/2}$, besides $\eps_n$. This proves the claim with $B_{ji}^{(n)}=(\WW U_n^*)(\mathcal L_n)_{ji}$. All constructions were equivariant.
+\end{proof}

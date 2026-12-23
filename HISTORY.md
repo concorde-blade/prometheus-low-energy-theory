@@ -2,6 +2,14 @@
 
 [中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [首版归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
 
+## v0.1.0-preview.3 · M41 and the retained Hilbert space
+
+The [M41 text](paper/m41/main.pdf) and [supplement](paper/m41/supplement.pdf) develop the local generator, finite-mesh filtering, detector estimate and reset argument. The [joint statement](Lean/CARLiteral.lean#L30-L84) fixes the order and the first-order gauge. The separate [range construction](Range/RangeModel.lean#L70-L110) formulates the results on the retained Hilbert space itself. It does not enter the core proof as an assumption.
+
+The reading revision adds a [comparison with relative form bounds](paper/m41/sm_energy.tex#L37-L45) and a single-site obstruction to a reverse inequality. This explanatory addition postdates the formal checks. It leaves the 17 main and 50 supplemental equation numbers unchanged. The [index](verification/correspondence.csv) uses the revised PDF pagination. The previously credited paper and the first two releases are unchanged.
+
+M41 以同一酉变换给出五项结论，另有 17 个模块将压缩写在保留子空间上。此次阅读修订在正文和 S4 增补相对形式界的比较与反向界反例，未改动 Lean 源。新增说明不属于此前机器核验范围。公式对照表按本次匿名 PDF 分页。早期署名版及两个预发布标签均保留。
+
 ## v0.1.0-preview.2 · Lean M33
 
 The [joint graded theorem](Lean/CARUniform.lean#L17-L61) now derives the all-state, spectral, full-trace and response conclusions for a single unitary from the stated finite-system inputs. [A second theorem](Lean/CAROrderUniform.lean#L17-L61) separates the order required for the nonthermal conclusions. The mathematical text and equation numbers of the public R2–M08 reading edition are retained. The [index](verification/correspondence.csv) identifies alternative formal arguments.
@@ -46,5 +54,8 @@ The revised manuscript specifies the commuting contraction and first-order gauge
 | M29–M30 | 断开分量、扇区重数、两能级脉冲与单侧探针反例 / Disconnected components, sector multiplicities, two-level pulses and one-sided probes |
 | M31–M32 | 分级局域代数、物理空间约化与联合定理 / Graded local algebras, descent to the physical space and the joint theorem |
 | M33 | 任意固定阶的非热结论与两组三态反例 / Nonthermal conclusions at each fixed order and two three-level counterexamples |
+| M34–M37 | 交换环、降能列、共同停止与局域层差 / Exchange ring, lowering rows, common stopping and local increments |
+| M38–M41 | 有序积分、开窗端点、半轴生成与任意次序重置 / Ordered integrals, strict upper endpoint, half-line generation and arbitrary reset order |
+| Range | 保留空间的谱投影、全迹与缩放计数 / Spectral projections, full traces and rescaled counting on the retained-space formulation |
 
-[Preview 1](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1) preserves the original M08 project. This archive contains the M33 source set, not separate builds of all earlier milestones.
+[Preview 1](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1) preserves the original M08 project. [Preview 2](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.2) preserves M33. The current tree provides M41 and the range add-on.

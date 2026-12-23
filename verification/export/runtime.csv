@@ -1,0 +1,9 @@
+generated_name,kind,source,logical_definition,export_line,self_edges,logical_incoming_edges,compiler,replay_rule
+ROne.rotations._unsafe_rec,partial,CommonRotation.lean:11,ROne.rotations,5204018,1,0,PreDefinition/Basic.lean:284–299,Replay.lean:177–186
+RTwo.Amp.Pulse.ctorIdx._impl,unsafe,ProbeWord.lean:11,RTwo.Amp.Pulse.ctorIdx,8481575,0,0,Constructions/CtorIdx.lean:29–69,Replay.lean:177–186
+RTwo.Chrono.cells._unsafe_rec,partial,UnitCells.lean:12,RTwo.Chrono.cells,7780467,1,0,PreDefinition/Basic.lean:284–299,Replay.lean:177–186
+RTwo.Memory.Action.ctorIdx._impl,unsafe,HistoryScript.lean:12,RTwo.Memory.Action.ctorIdx,9157131,0,0,Constructions/CtorIdx.lean:29–69,Replay.lean:177–186
+RTwo.Memory.free._unsafe_rec,partial,HistoryScript.lean:20,RTwo.Memory.free,3856851,1,0,PreDefinition/Basic.lean:284–299,Replay.lean:177–186
+RTwo.Memory.fresh._unsafe_rec,partial,HistoryScript.lean:25,RTwo.Memory.fresh,3856992,1,0,PreDefinition/Basic.lean:284–299,Replay.lean:177–186
+RTwo.chainMatrix._unsafe_rec,partial,StopProduct.lean:13,RTwo.chainMatrix,6398253,1,0,PreDefinition/Basic.lean:284–299,Replay.lean:177–186
+RTwo.nestedAd._unsafe_rec,partial,ConjugationSeries.lean:13,RTwo.nestedAd,5490546,1,0,PreDefinition/Basic.lean:284–299,Replay.lean:177–186

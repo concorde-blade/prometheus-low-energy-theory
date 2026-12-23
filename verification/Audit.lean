@@ -481,6 +481,75 @@ import all NetOrderPass
 import all CAROrder
 import all CAROrderRaw
 import all CAROrderUniform
+import all RingModes
+import all RingWaves
+import all RingBasis
+import all RingSwap
+import all RingTurn
+import all RingOperator
+import all RingGround
+import all RingLaplacian
+import all RingCompression
+import all RingProbe
+import all RingLines
+import all RingVariation
+import all RingGap
+import all RingComplex
+import all CARRoughSupport
+import all CARRoughSplit
+import all CARRoughTail
+import all CARRoughBand
+import all CARRoughRaw
+import all TransportSeries
+import all TransportSeed
+import all TransportIslands
+import all TransportAt
+import all TransportLimit
+import all TransportPhysical
+import all ShellTerminal
+import all ShellWord
+import all ShellFee
+import all ShellRates
+import all ShellLayer
+import all ShellBoth
+import all ShellMatrix
+import all PieceFlow
+import all PieceMotion
+import all PieceIntegral
+import all PieceDuhamel
+import all PieceBound
+import all PieceBudget
+import all PieceTouch
+import all PieceMass
+import all PieceLoss
+import all PieceDepth
+import all PieceLR
+import all PieceGraded
+import all PieceUses
+import all PriceEdge
+import all CutoffTrap
+import all CutoffSharp
+import all CARWholeOrder
+import all UnitCells
+import all CellProduct
+import all CellField
+import all CellRadius
+import all CellBundle
+import all CellTrain
+import all CellLimit
+import all LiteralNet
+import all InfiniteCells
+import all HalfLineFlow
+import all HalfLinePrice
+import all HalfLineEnd
+import all IntegratedNet
+import all CARLiteral
+import all CARLiteralOrder
+import all StepIntegral
+import all MixedColumn
+import all ColumnEnd
+import all ResetOrder
+import all ResetAny
 
 
 #print axioms LowWindow.backwards
@@ -2942,6 +3011,299 @@ import all CAROrderUniform
 #print axioms RTwo.CAR.graded_order
 #print axioms RTwo.CAR.raw_order
 #print axioms RTwo.CAR.uniform_order
+#print axioms RTwo.SpinRing.chi_zero
+#print axioms RTwo.SpinRing.chi_add
+#print axioms RTwo.SpinRing.chi_neg
+#print axioms RTwo.SpinRing.chi_pair
+#print axioms RTwo.SpinRing.momentum_range
+#print axioms RTwo.SpinRing.strict_cos
+#print axioms RTwo.SpinRing.orthogonal
+#print axioms RTwo.SpinRing.band
+#print axioms RTwo.SpinRing.first_pos
+#print axioms RTwo.SpinRing.soft_mode
+#print axioms RTwo.SpinRing.wave_shift
+#print axioms RTwo.SpinRing.reconstruct
+#print axioms RTwo.SpinRing.wave_hop
+#print axioms RTwo.SpinRing.diagonal_walk
+#print axioms RTwo.SpinRing.pick
+#print axioms RTwo.SpinRing.walk_measure
+#print axioms RTwo.SpinRing.defect_eq
+#print axioms RTwo.SpinRing.pair
+#print axioms RTwo.SpinRing.ket_ext
+#print axioms RTwo.SpinRing.unit_ket
+#print axioms RTwo.SpinRing.local_ket
+#print axioms RTwo.SpinRing.separate
+#print axioms RTwo.SpinRing.place_real
+#print axioms RTwo.SpinRing.relocate
+#print axioms RTwo.SpinRing.relabel
+#print axioms RTwo.SpinRing.permute_ket
+#print axioms RTwo.SpinRing.exchange_ket
+#print axioms RTwo.SpinRing.exchange_self
+#print axioms RTwo.SpinRing.exchange_square
+#print axioms RTwo.SpinRing.move_unit
+#print axioms RTwo.SpinRing.move_qubit
+#print axioms RTwo.SpinRing.rotor_comm
+#print axioms RTwo.SpinRing.turn_unit
+#print axioms RTwo.SpinRing.layer_perm
+#print axioms RTwo.SpinRing.exchange_turn
+#print axioms RTwo.SpinRing.away
+#print axioms RTwo.SpinRing.through
+#print axioms RTwo.SpinRing.lap_self
+#print axioms RTwo.SpinRing.lap_turn
+#print axioms RTwo.SpinRing.flag_proj
+#print axioms RTwo.SpinRing.exact_self
+#print axioms RTwo.SpinRing.paid_sum
+#print axioms RTwo.SpinRing.diagonal
+#print axioms RTwo.SpinRing.rotate
+#print axioms RTwo.SpinRing.paid_eq
+#print axioms RTwo.SpinRing.paid_self
+#print axioms RTwo.SpinRing.cost_ket
+#print axioms RTwo.SpinRing.exchange_positive
+#print axioms RTwo.SpinRing.normal_positive
+#print axioms RTwo.SpinRing.vacuum_zero
+#print axioms RTwo.SpinRing.normal_ground
+#print axioms RTwo.SpinRing.raw_ground
+#print axioms RTwo.SpinRing.polarized_state
+#print axioms RTwo.SpinRing.track_pair
+#print axioms RTwo.SpinRing.flag_low
+#print axioms RTwo.SpinRing.flag_high
+#print axioms RTwo.SpinRing.bond
+#print axioms RTwo.SpinRing.lap_action
+#print axioms RTwo.SpinRing.lower_walk
+#print axioms RTwo.SpinRing.upper_walk
+#print axioms RTwo.SpinRing.wave_ne
+#print axioms RTwo.SpinRing.actual_mode
+#print axioms RTwo.SpinRing.product_flags
+#print axioms RTwo.SpinRing.retain
+#print axioms RTwo.SpinRing.keep_track
+#print axioms RTwo.SpinRing.retained_spin
+#print axioms RTwo.SpinRing.reduced_self
+#print axioms RTwo.SpinRing.reduced_walk
+#print axioms RTwo.SpinRing.probe_unit
+#print axioms RTwo.SpinRing.probe_comm
+#print axioms RTwo.SpinRing.spin_flip
+#print axioms RTwo.SpinRing.column
+#print axioms RTwo.SpinRing.reduced_pulse
+#print axioms RTwo.SpinRing.first_column
+#print axioms RTwo.SpinRing.physical_pulse
+#print axioms RTwo.SpinRing.upper_mass
+#print axioms RTwo.SpinRing.test_column
+#print axioms RTwo.SpinRing.effective_lines
+#print axioms RTwo.SpinRing.resolve_pulse
+#print axioms RTwo.SpinRing.physical_lines
+#print axioms RTwo.SpinRing.split_bands
+#print axioms RTwo.SpinRing.average_bound
+#print axioms RTwo.SpinRing.normalize
+#print axioms RTwo.SpinRing.total_mass
+#print axioms RTwo.SpinRing.response_difference
+#print axioms RTwo.SpinRing.sharp_test
+#print axioms RTwo.SpinRing.variation
+#print axioms RTwo.SpinRing.first_excitation
+#print axioms RTwo.SpinRing.no_gap
+#print axioms RTwo.SpinRing.next_color
+#print axioms RTwo.SpinRing.orthogonal_swap
+#print axioms RTwo.SpinRing.broad
+#print axioms RTwo.SpinRing.band_complex
+#print axioms RTwo.SpinRing.line_complex
+#print axioms RTwo.SpinRing.bound_complex
+#print axioms RTwo.SpinRing.complex_variation
+#print axioms RTwo.CAR.exchange_unit
+#print axioms RTwo.CAR.disk_in_fill
+#print axioms RTwo.CAR.far_true_balls
+#print axioms RTwo.CAR.row_apart
+#print axioms RTwo.CAR.row_count
+#print axioms RTwo.CAR.mixed.widen
+#print axioms RTwo.CAR.mixed.sum
+#print axioms RTwo.CAR.parityPart_sub
+#print axioms RTwo.CAR.parityPart_bound
+#print axioms RTwo.CAR.parityPart_fixed
+#print axioms RTwo.CAR.parityPart_word
+#print axioms RTwo.CAR.series_prefix
+#print axioms RTwo.CAR.series_tail
+#print axioms RTwo.CAR.lowers.decreases
+#print axioms RTwo.CAR.rough_series
+#print axioms RTwo.CAR.localSign_unit
+#print axioms RTwo.CAR.localSign_same
+#print axioms RTwo.CAR.localSign_list
+#print axioms RTwo.CAR.totalSign_unit
+#print axioms RTwo.CAR.totalSign_word
+#print axioms RTwo.CAR.rough_physical
+#print axioms RTwo.Columns.fold_total
+#print axioms RTwo.Columns.fold_tail
+#print axioms RTwo.Columns.fold_bound
+#print axioms RTwo.Columns.fold_inside
+#print axioms RTwo.Columns.series_seed
+#print axioms RTwo.Columns.eventual_far
+#print axioms RTwo.Columns.stops_limit
+#print axioms RTwo.Columns.transfer_at
+#print axioms RTwo.Columns.generated_mem
+#print axioms RTwo.Columns.transfer
+#print axioms RTwo.Columns.transfer_physical
+#print axioms RTwo.ShellAudit.seq_next
+#print axioms RTwo.ShellAudit.last_jump
+#print axioms RTwo.ShellAudit.true_increment
+#print axioms RTwo.ShellAudit.sum_shell
+#print axioms RTwo.ShellAudit.tail_shell
+#print axioms RTwo.ShellAudit.minus
+#print axioms RTwo.ShellAudit.filter_word
+#print axioms RTwo.ShellAudit.atSet_full
+#print axioms RTwo.ShellAudit.atSet_word
+#print axioms RTwo.ShellAudit.atSet_zero
+#print axioms RTwo.ShellAudit.expense.fill
+#print axioms RTwo.ShellAudit.paired_price
+#print axioms RTwo.ShellAudit.outside
+#print axioms RTwo.ShellAudit.base_pos
+#print axioms RTwo.ShellAudit.graded_increments
+#print axioms RTwo.ShellAudit.home
+#print axioms RTwo.ShellAudit.nest
+#print axioms RTwo.ShellAudit.shell_word
+#print axioms RTwo.ShellAudit.shell_kill
+#print axioms RTwo.ShellAudit.reference_layers
+#print axioms RTwo.ShellAudit.error_layers
+#print axioms RTwo.ShellAudit.both
+#print axioms RTwo.ShellAudit.row_word
+#print axioms RTwo.ShellAudit.whole_star
+#print axioms RTwo.ShellAudit.matrix_rows
+#print axioms RTwo.Chrono.map_pieces
+#print axioms RTwo.Chrono.left_pieces
+#print axioms RTwo.Chrono.approx_skew
+#print axioms RTwo.Chrono.construct
+#print axioms RTwo.Chrono.Path.unit
+#print axioms RTwo.Chrono.act_deriv
+#print axioms RTwo.Chrono.pull_deriv
+#print axioms RTwo.Chrono.pull_cont
+#print axioms RTwo.Chrono.pull_left
+#print axioms RTwo.Chrono.pull_right
+#print axioms RTwo.Chrono.act_bound
+#print axioms RTwo.Chrono.pull_bound
+#print axioms RTwo.Chrono.paired
+#print axioms RTwo.Chrono.integrable
+#print axioms RTwo.Chrono.primitive_cont
+#print axioms RTwo.Chrono.primitive_deriv
+#print axioms RTwo.Chrono.fundamental
+#print axioms RTwo.Chrono.source_pieces
+#print axioms RTwo.Chrono.second_pieces
+#print axioms RTwo.Chrono.second_inner
+#print axioms RTwo.Chrono.duhamel
+#print axioms RTwo.Chrono.ordered_expansion
+#print axioms RTwo.Chrono.rises
+#print axioms RTwo.Chrono.variation
+#print axioms RTwo.Chrono.comparison
+#print axioms RTwo.Chrono.paid_zero
+#print axioms RTwo.Chrono.paid_pos
+#print axioms RTwo.Chrono.spend_pieces
+#print axioms RTwo.Chrono.paid_cont
+#print axioms RTwo.Chrono.paid_deriv
+#print axioms RTwo.Chrono.price_cont
+#print axioms RTwo.Chrono.price_valid
+#print axioms RTwo.Chrono.price_min
+#print axioms RTwo.Chrono.total_cont
+#print axioms RTwo.Chrono.touch_identity
+#print axioms RTwo.Chrono.source_bound
+#print axioms RTwo.Chrono.test_bound
+#print axioms RTwo.Chrono.instant
+#print axioms RTwo.Chrono.growth_bound
+#print axioms RTwo.Chrono.instant_mass
+#print axioms RTwo.Chrono.accumulated
+#print axioms RTwo.Chrono.omitted
+#print axioms RTwo.Chrono.truncation
+#print axioms RTwo.Chrono.radial
+#print axioms RTwo.Chrono.depth_left
+#print axioms RTwo.Chrono.depth_shift
+#print axioms RTwo.Chrono.depth_extent
+#print axioms RTwo.Chrono.depth_charge
+#print axioms RTwo.Chrono.depth_cover
+#print axioms RTwo.Chrono.depth_price
+#print axioms RTwo.Chrono.constant_orbit
+#print axioms RTwo.Chrono.neighborhood
+#print axioms RTwo.Chrono.piecewise_lr
+#print axioms RTwo.Chrono.actual_price
+#print axioms RTwo.Chrono.intrinsic
+#print axioms RTwo.Chrono.difference
+#print axioms RTwo.Chrono.small_source
+#print axioms RTwo.Chrono.integrated_speed
+#print axioms RTwo.Chrono.literal_drive
+#print axioms RTwo.Edge.priced
+#print axioms RTwo.Edge.cheapest
+#print axioms RTwo.Edge.linear_loss
+#print axioms RTwo.Trap.expand
+#print axioms RTwo.Trap.measured
+#print axioms RTwo.Trap.channel
+#print axioms RTwo.Trap.energy
+#print axioms RTwo.Trap.restrained
+#print axioms RTwo.Trap.cutoff
+#print axioms RTwo.Trap.window_norm
+#print axioms RTwo.Trap.extremizer
+#print axioms RTwo.Trap.sharp
+#print axioms RTwo.CAR.uniform_full_order
+#print axioms RTwo.Chrono.lay
+#print axioms RTwo.Chrono.cell_end
+#print axioms RTwo.Chrono.from_cell
+#print axioms RTwo.Chrono.constant_cell
+#print axioms RTwo.Chrono.cell_pieces
+#print axioms RTwo.Chrono.integrate_cells
+#print axioms RTwo.Chrono.cell_step
+#print axioms RTwo.Chrono.endpoint
+#print axioms RTwo.Chrono.path_product
+#print axioms RTwo.Chrono.native_neg
+#print axioms RTwo.Chrono.native_reverse
+#print axioms RTwo.Chrono.cost_reverse
+#print axioms RTwo.Chrono.march_append
+#print axioms RTwo.Chrono.march_back
+#print axioms RTwo.Chrono.march_full
+#print axioms RTwo.Chrono.march_mem
+#print axioms RTwo.Chrono.actual_cont
+#print axioms RTwo.Chrono.realize
+#print axioms RTwo.Chrono.finite_lr
+#print axioms RTwo.Chrono.finite_back
+#print axioms RTwo.Chrono.station_field
+#print axioms RTwo.Chrono.station_price
+#print axioms RTwo.Chrono.initial_price
+#print axioms RTwo.Chrono.train_step
+#print axioms RTwo.Chrono.train_product
+#print axioms RTwo.Chrono.train_price
+#print axioms RTwo.Chrono.scheduled
+#print axioms RTwo.Chrono.restricted_size
+#print axioms RTwo.Chrono.march_unit
+#print axioms RTwo.Chrono.march_limit
+#print axioms RTwo.Chrono.march_sym
+#print axioms RTwo.Chrono.pass_bound
+#print axioms RTwo.Chrono.local_limits
+#print axioms RTwo.Chrono.split_cells
+#print axioms RTwo.Chrono.agree_cells
+#print axioms RTwo.Chrono.change_cells
+#print axioms RTwo.Chrono.train_length
+#print axioms RTwo.Chrono.horizon
+#print axioms RTwo.Chrono.common_cells
+#print axioms RTwo.Chrono.right_pieces
+#print axioms RTwo.Chrono.Path.left
+#print axioms RTwo.Chrono.global_path
+#print axioms RTwo.Chrono.actual_nn
+#print axioms RTwo.Chrono.whole_cost
+#print axioms RTwo.Chrono.full_size
+#print axioms RTwo.Chrono.spent
+#print axioms RTwo.Chrono.limit_all_times
+#print axioms RTwo.Chrono.arrive
+#print axioms RTwo.Chrono.literal_generation
+#print axioms RTwo.CAR.high_path
+#print axioms RTwo.CAR.uniform_integrated
+#print axioms RTwo.CAR.uniform_integrated_order
+#print axioms RTwo.StepIntegral.tangent
+#print axioms RTwo.StepIntegral.second_eq
+#print axioms RTwo.StepIntegral.shifted_eq
+#print axioms RTwo.StepIntegral.updated_eq
+#print axioms RTwo.Columns.extract_even
+#print axioms RTwo.Columns.extract_symmetry
+#print axioms RTwo.Columns.extract_series
+#print axioms RTwo.Columns.integrated_transfer
+#print axioms RTwo.CAR.perm_sign
+#print axioms RTwo.CAR.Relations.replace_sign
+#print axioms RTwo.CAR.Relations.order_sign
+#print axioms RTwo.CAR.Relations.same_channel
+#print axioms RTwo.CAR.different_slot
+#print axioms RTwo.CAR.Relations.distinct_copy
+#print axioms RTwo.CAR.Relations.reset_invariant
+#print axioms RTwo.CAR.Relations.entropy_any
 set_option pp.deepTerms true
 set_option pp.maxSteps 4000000
 #check ROne.Restricted.reference
@@ -3624,6 +3986,241 @@ set_option pp.maxSteps 4000000
 #check RTwo.CAR.graded_order
 #check RTwo.CAR.raw_order
 #check RTwo.CAR.uniform_order
+#check RTwo.SpinRing.chi_add
+#check RTwo.SpinRing.orthogonal
+#check RTwo.SpinRing.soft_mode
+#check RTwo.SpinRing.reconstruct
+#check RTwo.SpinRing.diagonal_walk
+#check RTwo.SpinRing.walk_measure
+#check RTwo.SpinRing.local_ket
+#check RTwo.SpinRing.exchange_ket
+#check RTwo.SpinRing.move_qubit
+#check RTwo.SpinRing.turn_unit
+#check RTwo.SpinRing.exchange_turn
+#check RTwo.SpinRing.through
+#check RTwo.SpinRing.paid_sum
+#check RTwo.SpinRing.diagonal
+#check RTwo.SpinRing.rotate
+#check RTwo.SpinRing.normal_positive
+#check RTwo.SpinRing.raw_ground
+#check RTwo.SpinRing.polarized_state
+#check RTwo.SpinRing.lap_action
+#check RTwo.SpinRing.lower_walk
+#check RTwo.SpinRing.upper_walk
+#check RTwo.SpinRing.actual_mode
+#check RTwo.SpinRing.retained_spin
+#check RTwo.SpinRing.reduced_walk
+#check RTwo.SpinRing.probe_unit
+#check RTwo.SpinRing.probe_comm
+#check RTwo.SpinRing.physical_pulse
+#check RTwo.SpinRing.reduced_pulse
+#check RTwo.SpinRing.effective_lines
+#check RTwo.SpinRing.physical_lines
+#check RTwo.SpinRing.split_bands
+#check RTwo.SpinRing.sharp_test
+#check RTwo.SpinRing.variation
+#check RTwo.SpinRing.first_excitation
+#check RTwo.SpinRing.no_gap
+#check RTwo.SpinRing.broad
+#check RTwo.SpinRing.line_complex
+#check RTwo.SpinRing.complex_variation
+#check RTwo.CAR.exchange_unit
+#check RTwo.CAR.disk_in_fill
+#check RTwo.CAR.far_true_balls
+#check RTwo.CAR.row_apart
+#check RTwo.CAR.row_count
+#check RTwo.CAR.mixed.widen
+#check RTwo.CAR.mixed.sum
+#check RTwo.CAR.parityPart_sub
+#check RTwo.CAR.parityPart_bound
+#check RTwo.CAR.parityPart_fixed
+#check RTwo.CAR.parityPart_word
+#check RTwo.CAR.series_prefix
+#check RTwo.CAR.series_tail
+#check RTwo.CAR.lowers.decreases
+#check RTwo.CAR.rough_series
+#check RTwo.CAR.localSign_unit
+#check RTwo.CAR.localSign_same
+#check RTwo.CAR.localSign_list
+#check RTwo.CAR.totalSign_unit
+#check RTwo.CAR.totalSign_word
+#check RTwo.CAR.rough_physical
+#check RTwo.Columns.fold_total
+#check RTwo.Columns.fold_tail
+#check RTwo.Columns.fold_bound
+#check RTwo.Columns.fold_inside
+#check RTwo.Columns.series_seed
+#check RTwo.Columns.eventual_far
+#check RTwo.Columns.stops_limit
+#check RTwo.Columns.transfer_at
+#check RTwo.Columns.generated_mem
+#check RTwo.Columns.transfer
+#check RTwo.Columns.transfer_physical
+#check RTwo.ShellAudit.seq_next
+#check RTwo.ShellAudit.last_jump
+#check RTwo.ShellAudit.true_increment
+#check RTwo.ShellAudit.sum_shell
+#check RTwo.ShellAudit.tail_shell
+#check RTwo.ShellAudit.minus
+#check RTwo.ShellAudit.filter_word
+#check RTwo.ShellAudit.atSet_full
+#check RTwo.ShellAudit.atSet_word
+#check RTwo.ShellAudit.atSet_zero
+#check RTwo.ShellAudit.expense.fill
+#check RTwo.ShellAudit.paired_price
+#check RTwo.ShellAudit.outside
+#check RTwo.ShellAudit.base_pos
+#check RTwo.ShellAudit.graded_increments
+#check RTwo.ShellAudit.home
+#check RTwo.ShellAudit.nest
+#check RTwo.ShellAudit.shell_word
+#check RTwo.ShellAudit.shell_kill
+#check RTwo.ShellAudit.reference_layers
+#check RTwo.ShellAudit.error_layers
+#check RTwo.ShellAudit.both
+#check RTwo.ShellAudit.row_word
+#check RTwo.ShellAudit.whole_star
+#check RTwo.ShellAudit.matrix_rows
+#check RTwo.Chrono.map_pieces
+#check RTwo.Chrono.left_pieces
+#check RTwo.Chrono.approx_skew
+#check RTwo.Chrono.construct
+#check RTwo.Chrono.Path.unit
+#check RTwo.Chrono.act_deriv
+#check RTwo.Chrono.pull_deriv
+#check RTwo.Chrono.pull_cont
+#check RTwo.Chrono.pull_left
+#check RTwo.Chrono.pull_right
+#check RTwo.Chrono.act_bound
+#check RTwo.Chrono.pull_bound
+#check RTwo.Chrono.paired
+#check RTwo.Chrono.integrable
+#check RTwo.Chrono.primitive_cont
+#check RTwo.Chrono.primitive_deriv
+#check RTwo.Chrono.fundamental
+#check RTwo.Chrono.source_pieces
+#check RTwo.Chrono.second_pieces
+#check RTwo.Chrono.second_inner
+#check RTwo.Chrono.duhamel
+#check RTwo.Chrono.ordered_expansion
+#check RTwo.Chrono.rises
+#check RTwo.Chrono.variation
+#check RTwo.Chrono.comparison
+#check RTwo.Chrono.paid_zero
+#check RTwo.Chrono.paid_pos
+#check RTwo.Chrono.spend_pieces
+#check RTwo.Chrono.paid_cont
+#check RTwo.Chrono.paid_deriv
+#check RTwo.Chrono.price_cont
+#check RTwo.Chrono.price_valid
+#check RTwo.Chrono.price_min
+#check RTwo.Chrono.total_cont
+#check RTwo.Chrono.touch_identity
+#check RTwo.Chrono.source_bound
+#check RTwo.Chrono.test_bound
+#check RTwo.Chrono.instant
+#check RTwo.Chrono.growth_bound
+#check RTwo.Chrono.instant_mass
+#check RTwo.Chrono.accumulated
+#check RTwo.Chrono.omitted
+#check RTwo.Chrono.truncation
+#check RTwo.Chrono.radial
+#check RTwo.Chrono.depth_left
+#check RTwo.Chrono.depth_shift
+#check RTwo.Chrono.depth_extent
+#check RTwo.Chrono.depth_charge
+#check RTwo.Chrono.depth_cover
+#check RTwo.Chrono.depth_price
+#check RTwo.Chrono.constant_orbit
+#check RTwo.Chrono.neighborhood
+#check RTwo.Chrono.piecewise_lr
+#check RTwo.Chrono.actual_price
+#check RTwo.Chrono.intrinsic
+#check RTwo.Chrono.difference
+#check RTwo.Chrono.small_source
+#check RTwo.Chrono.integrated_speed
+#check RTwo.Chrono.literal_drive
+#check RTwo.Edge.priced
+#check RTwo.Edge.cheapest
+#check RTwo.Edge.linear_loss
+#check RTwo.Trap.expand
+#check RTwo.Trap.measured
+#check RTwo.Trap.channel
+#check RTwo.Trap.energy
+#check RTwo.Trap.restrained
+#check RTwo.Trap.cutoff
+#check RTwo.Trap.window_norm
+#check RTwo.Trap.extremizer
+#check RTwo.Trap.sharp
+#check RTwo.CAR.uniform_full_order
+#check RTwo.Chrono.lay
+#check RTwo.Chrono.cell_end
+#check RTwo.Chrono.from_cell
+#check RTwo.Chrono.constant_cell
+#check RTwo.Chrono.cell_pieces
+#check RTwo.Chrono.integrate_cells
+#check RTwo.Chrono.cell_step
+#check RTwo.Chrono.endpoint
+#check RTwo.Chrono.path_product
+#check RTwo.Chrono.native_neg
+#check RTwo.Chrono.native_reverse
+#check RTwo.Chrono.cost_reverse
+#check RTwo.Chrono.march_append
+#check RTwo.Chrono.march_back
+#check RTwo.Chrono.march_full
+#check RTwo.Chrono.march_mem
+#check RTwo.Chrono.actual_cont
+#check RTwo.Chrono.realize
+#check RTwo.Chrono.finite_lr
+#check RTwo.Chrono.finite_back
+#check RTwo.Chrono.station_field
+#check RTwo.Chrono.station_price
+#check RTwo.Chrono.initial_price
+#check RTwo.Chrono.train_step
+#check RTwo.Chrono.train_product
+#check RTwo.Chrono.train_price
+#check RTwo.Chrono.scheduled
+#check RTwo.Chrono.restricted_size
+#check RTwo.Chrono.march_unit
+#check RTwo.Chrono.march_limit
+#check RTwo.Chrono.march_sym
+#check RTwo.Chrono.pass_bound
+#check RTwo.Chrono.local_limits
+#check RTwo.Chrono.split_cells
+#check RTwo.Chrono.agree_cells
+#check RTwo.Chrono.change_cells
+#check RTwo.Chrono.train_length
+#check RTwo.Chrono.horizon
+#check RTwo.Chrono.common_cells
+#check RTwo.Chrono.right_pieces
+#check RTwo.Chrono.Path.left
+#check RTwo.Chrono.global_path
+#check RTwo.Chrono.actual_nn
+#check RTwo.Chrono.whole_cost
+#check RTwo.Chrono.full_size
+#check RTwo.Chrono.spent
+#check RTwo.Chrono.limit_all_times
+#check RTwo.Chrono.arrive
+#check RTwo.Chrono.literal_generation
+#check RTwo.CAR.high_path
+#check RTwo.CAR.uniform_integrated
+#check RTwo.CAR.uniform_integrated_order
+#check RTwo.StepIntegral.tangent
+#check RTwo.StepIntegral.second_eq
+#check RTwo.StepIntegral.shifted_eq
+#check RTwo.StepIntegral.updated_eq
+#check RTwo.Columns.extract_even
+#check RTwo.Columns.extract_symmetry
+#check RTwo.Columns.extract_series
+#check RTwo.Columns.integrated_transfer
+#check RTwo.CAR.perm_sign
+#check RTwo.CAR.Relations.replace_sign
+#check RTwo.CAR.Relations.order_sign
+#check RTwo.CAR.Relations.same_channel
+#check RTwo.CAR.different_slot
+#check RTwo.CAR.Relations.distinct_copy
+#check RTwo.CAR.Relations.reset_invariant
+#check RTwo.CAR.Relations.entropy_any
 #print ROne.Restricted
 #print ROne.Shells
 #print ROne.BallPropagation
@@ -4023,3 +4620,86 @@ set_option pp.maxSteps 4000000
 #print RTwo.Triad.correlation
 #print RTwo.Triad.delay
 #print RTwo.Triad.loss
+#print RTwo.SpinRing.momentum
+#print RTwo.SpinRing.freq
+#print RTwo.SpinRing.wave
+#print RTwo.SpinRing.Walk
+#print RTwo.SpinRing.vacuum
+#print RTwo.SpinRing.defect
+#print RTwo.SpinRing.qubit
+#print RTwo.SpinRing.shuffle
+#print RTwo.SpinRing.exchange
+#print RTwo.SpinRing.layer
+#print RTwo.SpinRing.turn
+#print RTwo.SpinRing.lap
+#print RTwo.SpinRing.raw
+#print RTwo.SpinRing.normal
+#print RTwo.SpinRing.paid
+#print RTwo.SpinRing.polarized
+#print RTwo.SpinRing.keep
+#print RTwo.SpinRing.reduced
+#print RTwo.SpinRing.read
+#print RTwo.SpinRing.readP
+#print RTwo.SpinRing.average
+#print RTwo.SpinRing.mass
+#print RTwo.SpinRing.original
+#print RTwo.SpinRing.effective
+#print RTwo.SpinRing.alternating
+#print RTwo.SpinRing.integrate
+#print RTwo.CAR.rowSpace
+#print RTwo.CAR.exchangeSign
+#print RTwo.CAR.mixed
+#print RTwo.CAR.parityPart
+#print RTwo.CAR.localSeries
+#print RTwo.CAR.lowers
+#print RTwo.CAR.localSign
+#print RTwo.CAR.totalSign
+#print RTwo.roughFee
+#print RTwo.gradeFee
+#print RTwo.Columns.foldAt
+#print RTwo.Columns.series
+#print RTwo.Columns.intrinsicStops
+#print RTwo.Columns.cost
+#print RTwo.Columns.loss
+#print RTwo.Islands.net_intrinsic
+#print RTwo.Islands.bill
+#print RTwo.Islands.row
+#print RTwo.chooseSchedule
+#print RTwo.entryFee
+#print RTwo.stopFactor
+#print RTwo.flowFee
+#print RTwo.ShellAudit.seq
+#print RTwo.ShellAudit.shell
+#print RTwo.ShellAudit.atSet
+#print RTwo.ShellAudit.expense
+#print RTwo.ShellAudit.slope
+#print RTwo.ShellAudit.base
+#print RTwo.ShellAudit.price
+#print RTwo.ShellAudit.grade
+#print RTwo.Chrono.Path
+#print RTwo.Chrono.act
+#print RTwo.Chrono.pull
+#print RTwo.Chrono.first
+#print RTwo.Chrono.second
+#print RTwo.Chrono.spend
+#print RTwo.Chrono.paid
+#print RTwo.Chrono.price
+#print RTwo.Chrono.total
+#print RTwo.Chrono.depth
+#print RTwo.Chrono.levels
+#print RTwo.Chrono.s4
+#print RTwo.Chrono.actual
+#print RTwo.Trap.diag
+#print RTwo.Trap.row
+#print RTwo.Trap.block
+#print RTwo.Chrono.cells
+#print RTwo.Chrono.march
+#print RTwo.Chrono.nativeField
+#print RTwo.Chrono.account
+#print RTwo.Chrono.backwards
+#print RTwo.Chrono.stationed
+#print RTwo.Chrono.train
+#print RTwo.Chrono.arrival
+#print RTwo.Chrono.integrated
+#print RTwo.Columns.mixedSeries
+#print RTwo.CAR.inOrder

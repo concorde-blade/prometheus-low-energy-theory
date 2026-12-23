@@ -2,9 +2,7 @@
 
 [中文首页](README.zh-CN.md) · [English overview](README.md) · [形式化范围](VERIFICATION.md) · [原始预印本归档](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/tag/v0.1.0-preview.1)
 
-**Lean M33 · 论文 R2–M08。** 本次更新保留署名阅读版及其公式编号。请在同一版本的仓库或下载包根目录运行，使用随附清单。复算输出写入 `work/`，不覆盖归档记录。
-
-**Lean M33 · paper R2–M08.** Run from the root of one checkout or release archive, with its own manifest. This release updates the Lean project and the equation index, not the mathematical text of the public reading edition. Generated files go to `work/`.
+**M41 · research preview.** Run from the root of a fresh checkout or extracted release. The numerical and formal scripts write to `work/`; leave archived evidence intact. 以同一预发布版的源码、依赖锁和清单为准。请勿混用不同版本的构建产物。
 
 ## 1. 文件一致性 / Integrity and recorded evidence
 
@@ -47,7 +45,7 @@ The reference interpreter is CPython 3.13.7. Do not use optimized Python: assert
 
 Figures 1–3 are schematics, not numerical spectra. Figure 4a uses the exchange ring of (S43) with even sizes 4 through 256 in powers of two. Figure 4b checks all 21 archived pulse probabilities against (S45). Both use unit on-site gap and positive coupling 0.08. The script writes four vector PDFs, monochrome light/dark PNGs, narrow layouts for Figures 2–4 and a ring table under `work/results/`. The full reproduction command also checks the ring table against the archived values. The first anonymous archive predates these overview figures.
 
-离线图版：[下载 M33 资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.2/prometheus-low-energy-theory-v0.1.0-preview.2.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
+离线图版：[下载 M41 资料包](https://github.com/concorde-blade/prometheus-low-energy-theory/releases/download/v0.1.0-preview.3/prometheus-low-energy-theory-v0.1.0-preview.3.zip)，解压后用浏览器打开 `exhibit/index.html`。公式全部在本机计算，无外部脚本。
 
 For interactive plots, extract the archive and open `exhibit/index.html` locally. No server or network is required.
 
@@ -55,13 +53,9 @@ For interactive plots, extract the archive and open `exhibit/index.html` locally
 
 `bash tools/build_paper.sh`
 
-需要 Bash、pdfLaTeX、BibTeX、REVTeX 4.2、AMS 宏包及 `standalone` 文档类。输出位于 `work/paper/`。两版均引用相同的 LaTeX 正文、证明、图和参考文献；只有署名和 PDF 元数据不同。
+需要 Bash、pdfLaTeX、BibTeX、REVTeX 4.2、AMS 宏包及 `standalone`。本次匿名阅读版为[正文](paper/m41/main.pdf) 4 页及[补充材料](paper/m41/supplement.pdf) 18 页。排印入口为 [main.tex](paper/m41/main.tex) 和 [supplement.tex](paper/m41/supplement.tex)，输出在 `work/paper/m41/`。
 
-- **署名版 / Credited edition:** [preprint.pdf](paper/preprint.pdf) · [preprint-supplement.pdf](paper/preprint-supplement.pdf)
-- **原匿名稿 / Anonymous archive:** [main.pdf](paper/main.pdf) · [supplement.pdf](paper/supplement.pdf)
-- **独立公式图 / Stand-alone Eq. (3):** [LaTeX](figures/dressed-energy.tex) · [PDF](figures/dressed-energy.pdf) · [PNG](figures/dressed-energy.png)
-
-The script runs pdfLaTeX and BibTeX for each entry point under `work/paper/`. Both editions have a four-page letter and a fifteen-page supplement. The overview now uses native math throughout. For separate reuse the script also compiles Eq. (3) with `standalone`; `pdftocairo`, if available, produces the PNG. Fonts, timestamps and tool versions can affect binary hashes.
+The script builds the current M41 reading revision (4 + 18 pages) under `work/paper/m41/`. It also rebuilds the older [credited R2 paper](paper/preprint.pdf), its [supplement](paper/preprint-supplement.pdf), the earlier anonymous edition, and the [stand-alone energy inequality](figures/dressed-energy.tex) under `work/paper/`. The two editions have different supplemental pagination. Fonts and toolchain versions can change PDF bytes.
 
 ## 4. 形式化复编与内核回放 / Lean rebuild and kernel replay
 
@@ -85,10 +79,8 @@ Preload the exact Git checkouts and dependency caches in `work/lean-replay/.lake
 
 `python3 -B tools/audit_lean.py`
 
-该方式已在预载依赖副本上执行。脚本要求空项目构建目录，依次执行 `lake --no-cache build Checks`、`lake env lean -DwarningAsError=true Audit.lean` 和 `lake env leanchecker --verbose`（附全部模块列表）。输出位于 `work/lean-replay/`。复跑请另用新副本。
+两种方式均先在 `work/lean-replay/` 编译 551 个主体模块，执行 [Audit.lean](verification/Audit.lean) 与 [ReplayRoots.lean](verification/ReplayRoots.lean)，再以 [build_range.py](tools/build_range.py) 在 `work/range-replay/` 构建 17 个外接模块并检查公理、入口类型与回放记录。需要开启 Python 断言。每次从新副本开始，不复用本项目的编译对象。
 
-The script checks that every project module is newly built, compares printed axiom sets against the index and checks the complete project replay list. Upstream libraries are not replayed. See [verification scope](VERIFICATION.md) for the precise model inputs and manuscript correspondence.
+Both options use `lake --no-cache build Checks`, followed by the axiom driver and `lake env lean -j2 -DwarningAsError=true ReplayRoots.lean`. The range driver compiles the additional modules against that build, tests type recovery and replays them. Keep Python assertions enabled. Use a fresh checkout for each run. The exact dependency revisions and Lean version are checked. Upstream libraries are not replayed.
 
-The source digest covers the 482 modules and the three build inputs under `Lean/`. The audit driver is separate. Its index includes two same-line `@[simp]` theorem declarations omitted by the previous scanner; see [snapshot metadata](verification/snapshot.json). This correction changes neither the project modules nor the theorem statements.
-
-`Lean/` 的源集合摘要覆盖 482 个模块和 3 个构建输入。核验驱动单独计入清单。公开索引补录了两条与 `@[simp]` 同行的定理声明；这不改变任何项目模块或定理陈述。
+The [snapshot digest](verification/snapshot.json) hashes the concatenated lowercase SHA-256 digests of the 551 modules and three build inputs, sorted by file name. The [range manifest](Range/sources.sha256) lists the 17 additional modules in build order. The entry points and private work directories of the original build were adapted to this public layout; the mathematical source files are unchanged. `tools/verify.py` checks the archived export summaries; it does not regenerate the original proof stream or invoke the five checker configurations.

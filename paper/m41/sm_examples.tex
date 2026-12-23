@@ -1,0 +1,27 @@
+\section{Solvable tests and limits of the statement}\label{sec:examples}
+\paragraph{An interacting family with no uniform many-body gap.} Take two qubits per site on a periodic chain of $N\ge3$ sites, called the spin and the flag. Write $Q=\ket1\bra1$ on the flag, $X_f,Z_f$ for flag Pauli matrices and $\mathsf S$ for the swap of the \emph{whole} four-state site. For $l>0$ set
+\begin{equation}\label{eq:ring}
+ H=\sum_i(Q_i+l X_{f,i})+\frac l2\sum_i(1-\mathsf S_{i,i+1}).
+\end{equation}
+The leading perturbation mixes the two flag sectors. Put $r=\sqrt{1+4l^2}$, $2\theta=\arctan(2l)$, $e_-=(1-r)/2$. The lower and upper flag eigenvectors are $\ket -=\cos\theta\ket0-\sin\theta\ket1$ and $\ket +=\sin\theta\ket0+\cos\theta\ket1$. The product of identical basis changes commutes with every swap. It gives a direct realization of the hypotheses of Sec.~\ref{sec:words}; we need not identify it with the output of the iteration. After subtracting $Ne_-$ the flag cost is $r$ and the compressed Hamiltonian is $l\sum_i(1-\mathsf S^{\rm spin}_{i,i+1})/2$. The all-up spin state with lower flags minimizes every shifted term. Replacing one site by an orthogonal color gives a discrete Laplacian: the exchange acts on the position basis as $l(\ket j-(\ket{j-1}+\ket{j+1})/2)$. Hence a lower-flag spin wave has energies $\omega_k=l(1-\cos k)$, $k=2\pi j/N$. In particular the first positive energy is at most $l(1-\cos(2\pi/N))$. Even at fixed $l$ the many-body gap is not uniform. On even rings an alternating spin product has exchange expectation $Nl/2$, so the retained space is not a narrow isolated band.
+
+The bare probe $O=X_{\rm spin}Z_f$ on one site preserves $P$. Since $Z_f\ket -=r^{-1}\ket -+(2l/r)\ket +$, its spectral measure on the polarized ground vector and the compressed one are
+\begin{equation}\label{eq:lines}
+ \mu=r^{-2}\mu_P+(1-r^{-2})\,\mathsf T_r\mu_P,\quad
+ \mu_P=N^{-1}\sum_k\delta_{\omega_k},\quad \mathsf T_r\delta_x=\delta_{x+r}.
+\end{equation}
+The supports are disjoint since $r>2l$. In the convention $\sup_{|f|\le1}|\int f\dd(\mu-\mu_P)|$ the error is $2(1-r^{-2})=8l^2/(1+4l^2)$, not half this value. A count of the low-frequency levels alone would miss the change in weight.
+
+\paragraph{Coherent accumulation.} On a single flag with Hamiltonian $Q+lX_f$, let $K$ be shifted by $e_-$, start in $\ket -$, and repeat a bare $Z_f$ pulse followed by a wait of length $\pi/r$. In the ordered basis $(-,+)$ the wait is $\mathrm{diag}(1,-1)$ and the pulse has rows $(\cos 2\theta,\sin 2\theta)$ and $(\sin 2\theta,-\cos 2\theta)$. Their product rotates by $-2\theta$. In the reduced one-dimensional theory the cycle is the identity. Thus the difference in probabilities for detecting a positive energy after $n$ cycles is
+\begin{equation}\label{eq:sharp}
+ p_n=\sin^2(n\arctan(2l)).
+\end{equation}
+For $n\ge1$, $l>0$ and $nl\to0$, $p_n/(n^2l^2)\to4$. Taking $n$ nearest to $\pi/(2\arctan(2l))$ makes $p_n\to1$. The final test uses $2n$ pulses in a matrix element. This excludes a general linear-in-$n$ replacement, even for one site. In contrast, a single $X_f$ probe, which does not preserve $P$, has high weight $r^{-2}\to1$ although its bare compression is zero.
+
+\paragraph{One-sided invariance is insufficient.}
+On the same single flag, $O=\ket0\bra1$ is a contraction and $OP=0$, but $PO=O$. Its bare compression vanishes, whereas $\bra - O\ket -=-\sin\theta\cos\theta=-l/r$. Thus even the one-letter comparison need not be quadratic if $OP=POP$ replaces $[P,O]=0$.
+
+\paragraph{The first-order gauge matters.}
+Take $H_0=\ket2\bra2$, $T=\ket1\bra1$ on one three-level site and $0<\lambda=l\ll1$. Both retained levels are in a fixed interior window, say $[0,1/2]$. The identity suffices here. In its place take $U'=\exp(\ii l\ket1\bra1)$. The spectral inclusion, excitation cost and compressed partition function are unchanged. This rotation commutes with all common on-site symmetries of the two terms. Yet for the contraction $O=\ket0\bra1$ commuting with $P$, the norm of the windowed difference between $O$ and $U'^* P O P U'$ is $|1-e^{\ii l}|$, of first order. This adds a forbidden first-order block inside $P$; spectral data alone do not select the gauge.
+
+\paragraph{Truncation can change phases.} On a three-state site take $l>0$ and $H=\ket2\bra2+l(\ket0\bra2+\ket2\bra0)$ with $P$ spanned by $0,1$. For the probe $\ket0\bra1+\ket1\bra0$ the ground-state line has weight $w=(1+1/r)/2$ and frequency $\Delta=(r-1)/2$. Rotate the $0,2$ block by the same angle as the flag, leaving state $1$ fixed. In the ground state, the probe produces $\cos\theta\ket1$. With the convention $e^{\ii tK}$ the physical correlation is $w e^{\ii t\Delta}$. The full compression with the bare probe gives $e^{\ii t\Delta}$, an error $1-w=2l^2/[r(r+1)]$ at every time. Replacing the shifted compression $\Delta\ket1\bra1$ by $l^2\ket1\bra1$ costs only $l^2-\Delta=4l^4/(r+1)^2$ in operator norm. Yet at $t_*=\pi/(l^2-\Delta)$ the phases are opposite and the correlation error is $1+w\to2$. There is no uniform-in-time conclusion for a fixed perturbative truncation from a small energy error alone.

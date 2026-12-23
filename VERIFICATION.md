@@ -1,26 +1,26 @@
-# Lean 4 verification · M33 / 形式化核验
+# Lean 4 verification · M41 / 形式化核验
 
 [English overview](README.md) · [中文首页](README.zh-CN.md) · [Equation index](verification/correspondence.csv) · [Declaration catalogue](verification/declarations.csv) · [Reproduction](REPRODUCE.md)
 
 ## Joint theorem / 联合定理
 
-Start with [RTwo.CAR.uniform_graded](Lean/CARUniform.lean#L17-L61). Its eight constants are quantified **before** the finite system. Once the model and coupling are fixed, the theorem supplies a ground energy and **one unitary**. The vector, spectral set, sector, temperature and response experiment are quantified inside the conclusions. No gap of the interacting many-body Hamiltonian appears in the hypotheses.
+Start with [RTwo.CAR.uniform_integrated](Lean/CARLiteral.lean#L30-L84). Its eight constants are quantified **before** the finite system. Once the model and coupling are fixed, the theorem supplies a ground energy and **one unitary**. The vector, spectral set, sector, temperature and response experiment are quantified inside the conclusions. No gap of the interacting many-body Hamiltonian appears in the hypotheses.
 
-[分级体系联合定理](Lean/CARUniform.lean#L17-L61)在有限系统之前选定八个常数。指定模型和耦合后，定理给出基态能量及**同一个酉变换**。向量、谱集、扇区、温度与响应实验均在结论中量化。前提不含相互作用多体哈密顿量的谱隙。
+[分级体系联合定理](Lean/CARLiteral.lean#L30-L84)在有限系统之前选定八个常数。指定模型和耦合后，定理给出基态能量及**同一个酉变换**。向量、谱集、扇区、温度与响应实验均在结论中量化。前提不含相互作用多体哈密顿量的谱隙。
 
 | Result | Lean statement | Scope / 适用范围 |
 |---|---|---|
-| I · Energy / 能量 | [All vectors](Lean/CARUniform.lean#L52) | Quadratic forms, including energy superpositions / 含跨能量叠加态 |
-| II · Embedding / 嵌入 | [Zero leakage](Lean/CARUniform.lean#L53) | Strict upper endpoint, not inferred from I / 上端点严格开，不由 I 单独推出 |
-| III · Spectrum / 谱对应 | [Projectors](Lean/CARUniform.lean#L54-L56) · [Sectors](Lean/SectorExact.lean#L14-L22) | Subsets below the cutoff; sector projectors in the generated symmetry algebra / 阈值以下的谱集；扇区投影属于对称性生成的代数 |
+| I · Energy / 能量 | [All vectors](Lean/CARLiteral.lean#L75) | Quadratic forms, including energy superpositions / 含跨能量叠加态 |
+| II · Embedding / 嵌入 | [Zero leakage](Lean/CARLiteral.lean#L76) | Strict upper endpoint, not inferred from I / 上端点严格开，不由 I 单独推出 |
+| III · Spectrum / 谱对应 | [Projectors](Lean/CARLiteral.lean#L77-L79) · [Sectors](Lean/SectorExact.lean#L14-L22) | Subsets below the cutoff; sector projectors in the generated symmetry algebra / 阈值以下的谱集；扇区投影属于对称性生成的代数 |
 | IV · Thermodynamics / 热力学 | [Ratio](Lean/AbsorbRatio.lean#L15-L19) · [Density](Lean/SpinActivity.lean#L44-L49) | Full traces, $`\beta\ge 1`$; density for nonempty systems / 全空间热迹，密度要求系统非空 |
 | V · Response / 响应 | [Response predicate](Lean/FullWindows.lean#L38-L45) · [Word bound](Lean/UniformWords.lean#L34-L46) | Valid probes and a strict spectral margin; quantitative dependence on the margin / 探针须合规，误差显含正谱裕量 |
 
 The two model interfaces and the order of construction are distinct:
 
 - **Spins.** [RTwo.Spin.uniform_graph](Lean/UniformGraph.lean#L17-L58) uses product coordinates, one-site form bounds and self-adjoint finite-range blocks. The [geometry](Lean/IslandMetric.lean#L10-L28) permits disconnected finite systems with the prescribed ball growth.
-- **Graded systems.** [Inputs](Lean/CARUniform.lean#L19-L33) include the product dimension, local unital star-algebra maps, parity projections and [graded commutation](Lean/CARWords.lean#L13-L24). Perturbations are even and have bounded per-site interaction strength. This interface takes a representation as input; it does not construct a Fock representation from generators. The [generator estimate](Lean/NetGeneration.lean#L14-L26) controls a finite list of rotations and a summable sequence of local layers at each volume.
-- **Construction order.** [RTwo.CAR.uniform_order](Lean/CAROrderUniform.lean#L17-L61) takes an arbitrary fixed integer $`k\ge 2`$ before choosing the constants. [The factorization](Lean/CAROrderRaw.lean#L48-L61) specifies the physical first turn at nonzero coupling and bounds the final rotation at order $`|\lambda|^k`$. For the joint conclusion including IV, [the order is chosen as a function of the growth exponent](Lean/CARUniform.lean#L62-L63). The fixed-order theorem makes no thermal assertion. The two theorems do not require identical witnesses across different orders.
+- **Graded systems.** [Inputs](Lean/CARLiteral.lean#L30-L52) include the product dimension, local unital star-algebra maps, parity projections and [graded commutation](Lean/CARWords.lean#L13-L24). Perturbations are even and have bounded per-site interaction strength. This interface takes a representation as input; it does not construct a Fock representation from generators. The [generator estimate](Lean/IntegratedNet.lean#L34-L44) controls the integrated local norm on the half-line and the limits of regional evolutions in both directions.
+- **Construction order.** [RTwo.CAR.uniform_integrated_order](Lean/CARLiteralOrder.lean#L17-L71) takes an arbitrary fixed integer $`k\ge 2`$ before choosing the constants. [The factorization](Lean/CARLiteralOrder.lean#L49-L57) specifies the physical first turn at nonzero coupling and bounds the final rotation at order $`|\lambda|^k`$. For the joint conclusion including IV, the input order satisfies $`k\ge\max(3,p+1)`$ with [the degree $`p`$ fixed by growth](Lean/HeatDegree.lean#L12). The fixed-order theorem makes no thermal assertion. The two theorems do not require identical witnesses across different orders.
 
 自旋版本采用乘积坐标、单站二次型界及有限程自伴相互作用。分级版本要求总维数为各站维数之积，并给定局域保幺星代数映射、奇偶投影及分级对易关系；它不从生成元另行构造 Fock 表示。两者均允许满足球增长条件的非连通有限系统。固定阶版本先给定 $`k\ge 2`$，再选择常数，给出 I–III 和 V；含 IV 的联合结论按增长指数另选较高阶数。不同阶数之间不要求选出相同的酉变换。扇区谱等式不蕴含固定电荷热迹界。
 
@@ -37,21 +37,31 @@ The two model interfaces and the order of construction are distinct:
 | [Full compression vs. truncation](Lean/TriadContrast.lean#L25-L42) | An order-four Hamiltonian discrepancy can yield a correlation error tending to 2 at coupling-dependent times. / 四阶哈密顿量误差不保证长时间相关函数一致逼近。 |
 | [Coherent pulse train](Lean/FlagComparison.lean#L36-L47) | For positive pulse counts with $`n\ell\to0`$, the normalized error tends to 4 as $`\ell\downarrow0`$; another sequence reaches unit error. / 二次累积可达到饱和。 |
 
-## Manuscript correspondence / 论文对应
+## Compression on the retained space / 保留子空间上的压缩
 
-[The index](verification/correspondence.csv) uses equations (1)–(17) and (S1)–(S50) of the **public R2–M08 reading edition**. The [credited letter](paper/preprint.pdf) and [supplement](paper/preprint-supplement.pdf) retain the mathematics and numbering of the [anonymous letter](paper/main.pdf) and [supplement](paper/supplement.pdf). **M33 identifies the Lean project**, not a new edition of those PDFs.
+The [range formulation](Range/RangeModel.lean#L70-L110) identifies the retained space with the kernel of the bare Hamiltonian and computes the compressed operators on that space. It proves the projector and rank equalities inside the strict window, the rescaled counting bound for all energies, and full-trace inequalities for the actual compressed exponential. [Padding the complement by zero](Range/RangeSharp.lean#L28-L35) would add spurious weight to the partition function. [Removing the energy rescaling](Range/RangeSharp.lean#L37-L46) already fails on one site.
 
-`model` identifies hypotheses. `result` points to a formal conclusion, sometimes through a predicate and an elimination lemma. `component` identifies related steps only. `alternative` marks a different argument, such as mesh filters in place of the continuous Fourier calculation or a divided-difference bound in place of the integral cutoff proof. `example` distinguishes models with explicit Lean links from the ring calculation, which is not formalized here.
+[固定阶版本](Range/RangeOrder.lean#L15-L119)只含非热结论。保留空间的配分函数不能以全空间零延拓后的指数迹代替。两条恢复定理的类型与主体入口在对齐宇宙参数后相同，见[环境输出](verification/range/environment.log#L1-L2)。外接证明依赖主体，主体不依赖外接证明。
 
-正文与附录仍为公开的 R2–M08 阅读版；M33 为形式化工程版本。索引中 `model`、`result`、`component`、`alternative`、`example` 分别标记模型前提、对应结论、组成引理、替代论证和算例。部分推导采用有限网格滤波或差商估计，不逐行复现连续积分论证。周期链的数值与解析检验不计作本版 Lean 证明。索引用于逐项复核，不构成自然语言与形式命题等价的认证。论文与形式化工程的同版独立终审尚未完成。
+## Manuscript review and formal scope / 论文审查与形式化范围
 
-**Review boundary.** Kernel replay checks the formal declarations under their typed hypotheses. A source pointer is not a proof of equivalence to prose. A joint independent review of the complete manuscript and the matching formalization remains outstanding.
+- **Earlier manuscripts.** Separate model-based reviews of the earlier manuscripts examined the construction and searched for counterexamples. The R1 review supported the main finite-volume results under their stated hypotheses. It identified the two response pitfalls above. The [current statement](paper/m41/letter.tex#L61-L69) specifies both commutation and the first-order gauge; [SM S6](paper/m41/sm_examples.tex#L21-L25) gives both examples. R1 review did not examine the M41 code.
+- **M41.** A single model examined 63 segments, followed by author responses. No independent sign-off on correspondence between the complete current manuscript and its Lean formulation is recorded. These reviews are not journal peer review.
+- **Reading revision.** The [relative-form comparison and reverse-bound example](paper/m41/sm_energy.tex#L37-L45) were added after the formal run. They are mathematical discussion, not additional claims checked by that run.
 
-## Evidence / 核验记录
+早期稿已有模型独立复推和反例检验。R1 的结论支持其明示假设下的主要定理，指出了放宽探针条件和任意更换一阶规范的风险；它没有审核 M41 代码。M41 的 63 份分段意见来自同一模型，已有逐项作者回应。当前全文与 Lean 命题是否逐项对应，尚未取得独立终审认可。S4 新增的文献对照与反向界反例晚于本次形式化核验。
 
-- **482 project modules.** [Clean build](verification/build.log) · [kernel replay](verification/replay.log) · [locked revisions](verification/versions.txt) · [Lake manifest](Lean/lake-manifest.json). The build started without project objects, using pinned dependencies. The replay covers the project, not upstream libraries.
-- **2,459 named theorem and lemma declarations.** [Driver](verification/Audit.lean) · [output](verification/signatures.log) · [source locations and axiom sets](verification/declarations.csv). Each printed dependency set is contained in `propext`, `Classical.choice`, `Quot.sound`. These are not counts of independent physical theorems.
-- **Inventory correction.** The previous scan missed [ROne.mem_ball](Lean/BallLayers.lean#L14) and [RTwo.mem_cell](Lean/FiberClusters.lean#L124) because `@[simp]` precedes `theorem` on the same line. Both were already in the replayed modules. The release driver includes both; the 482 project modules are unchanged.
-- **Provenance.** [Snapshot and source digest](verification/snapshot.json) · [archive checksums](SHA256SUMS.txt) · [fresh-build protocol](REPRODUCE.md). The source digest covers `Lean/`, not the separate audit driver.
+The [bilingual index](verification/correspondence.csv) links 67 numbered equations to 374 declaration references. `model`, `result`, `component`, `alternative` and `example` distinguish hypotheses, formal conclusions, proof ingredients, alternative routes and model calculations. For example, the [shifted denominator](Lean/Rayleigh.lean#L83) is an alternative implementation of the extremal argument. The [exchange ring](Lean/RingComplex.lean#L36) is now included. The index is a navigation aid rather than a proof of translation.
 
-从空项目构建目录复编，依赖按锁定版本预载。内核回放覆盖 482 个项目模块，不含上游库。逐条打印公理依赖时补入原扫描遗漏的两条同一行带属性的引理，索引由 2,457 条修正为 2,459 条。三项标准公理的依赖集合不等同于物理前提清单；声明数不等同于独立物理定理数。
+## Rebuild and evidence / 构建与核验记录
+
+| Layer | Kernel replay | Explicit declarations | Inputs |
+|---|---|---|---|
+| Core / 主体 | [551 modules](verification/replay.log) | [2,752 named proofs](verification/declarations.csv) · [axiom output](verification/signatures.log) | [Source digest](verification/snapshot.json) · [lockfile](Lean/lake-manifest.json) · [revisions](verification/dependencies.csv) |
+| Retained space / 保留空间 | [17 modules](verification/range/replay.log) | [107 proofs and 22 definitions or abbreviations](verification/range/inventory.csv) · [signatures](verification/range/signatures.log) | [Source digests](Range/sources.sha256) |
+
+The [core build](verification/build.log) started without project objects and used pinned upstream dependencies and caches. The [add-on](verification/range/build.csv) was built against that core. The source inventory includes `ROne.mem_ball` and `RTwo.mem_cell`. The recorded axiom sets are contained in `propext`, `Classical.choice`, `Quot.sound`. These sets do not replace the model hypotheses in the theorem statements.
+
+The [export catalogue](verification/export/logic.csv) covers 6,957 project logical declarations. Columns H through RL give dependency distances from [seven named roots](verification/export/roots.csv); an empty field means unreachable. The [readback](verification/export/readback.log) compared the export to the original environment, including 55,889 constants in total. [Eight generated runtime implementations](verification/export/runtime.csv) have no incoming logical references. [Five checker runs](verification/export/checkers.csv) accepted the same proof stream. [Substitution controls](verification/export/substitutions.csv) distinguish type rejection from the separate [identity check](verification/export/identity.csv). Binary checkers and the full export stream are not part of this distribution.
+
+主体在锁定上游依赖及缓存下从空项目构建。外接模块另行构建并逐模块回放。共 2,859 条具名证明，连同定义、自动生成的逻辑项等共 6,957 项。五种检查程序配置处理的是同一证明流；它们不代表五名独立审稿人。导出核对和替换试验为归档记录；公开复现脚本执行的是源码构建、公理检查与项目内核回放。详见[复现协议](REPRODUCE.md)。
